@@ -1,4 +1,4 @@
-// gunlook.zs: GUN LOOK (owner 2026-12-16: the cube look as a menu option in every set, Cube by default).
+// gunlook.zs: GUN LOOK (owner 2026-12-16: the cube look as a menu option in every set; 2026-12-21: Original by default, Cube opt-in).
 //
 // tools/gunlook.py gives every gun mesh a cube twin that lies and moves exactly as the mesh does, and its own model slot in
 // every MODELDEF block that draws it. This handler swaps that slot's model to the twin, per actor, with A_ChangeModel
@@ -38,9 +38,9 @@ class RSQWS_GunLook : EventHandler
 
 	static int LookOf(PlayerInfo p)
 	{
-		if (!p) return 1;
+		if (!p) return 0;
 		let c = CVar.GetCVar('rsqws_gun_look', p);
-		return c ? clamp(c.GetInt(), 0, 1) : 1;
+		return c ? clamp(c.GetInt(), 0, 1) : 0;	// owner 2026-12-21: Original by default, Cube opt-in
 	}
 
 	void Wear(Actor a, int look)

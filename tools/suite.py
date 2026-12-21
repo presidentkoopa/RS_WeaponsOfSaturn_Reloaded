@@ -89,8 +89,8 @@ def script(cls, g):
         s += mark('ALT') + 'netevent probe_ammo; wait 2; +altattack; wait %d; -altattack; wait 90; netevent probe_ammo; wait 2; ' % (40 if 'RotaryPlasma' in str(g['alt']) else g.get('althold', 3)) + pumpit
     s += mark('KICK') + 'netevent rsqws_kick; wait 30; '
     if g['kind']:
-        s += mark('STOCK') + 'give ammo; set rsr_reload 0; netevent probe_empty 0; wait 2; netevent probe_ammo; wait 2; +reload; wait 4; -reload; wait 250; netevent probe_ammo; wait 2; '
-        s += mark('HAND') + ('set rsr_shell_credit 4; ' if g['kind'] == 'pump' else '') + 'give ammo; set rsr_reload 1; netevent probe_empty 0; wait 2; netevent probe_ammo; wait 2; set rsprobe_robot %d; +reload; wait 4; -reload; wait %d; set rsprobe_robot 0; wait 30; ' % (ROBOT[g['kind']], 3300 if g['kind'] == 'pump' else 1100)	# the pump: 9 shells one at a time
+        s += mark('STOCK') + 'give ammo; set rsr_reload 0; netevent probe_empty 0; wait 2; netevent probe_ammo; wait 2; +reload; wait 10; -reload; wait 250; netevent probe_ammo; wait 2; '
+        s += mark('HAND') + ('set rsr_shell_credit 4; ' if g['kind'] == 'pump' else '') + 'give ammo; set rsr_reload 1; netevent probe_empty 0; wait 2; netevent probe_ammo; wait 2; set rsprobe_robot %d; +reload; wait 10; -reload; wait %d; set rsprobe_robot 0; wait 30; ' % (ROBOT[g['kind']], 3300 if g['kind'] == 'pump' else 1100)	# the pump: 9 shells one at a time
         if g['kind'] == 'break':	# shut by a flick of the gun, BD22 VR's way
             s += RH + '; ' + LAWAY + '; wait 20; ' + FLICK + 'wait 30; '
         s += 'netevent probe_ammo; wait 2; ' + RH + '; ' + LH + '; wait 20; '

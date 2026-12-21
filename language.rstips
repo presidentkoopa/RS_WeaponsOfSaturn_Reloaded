@@ -4,6 +4,9 @@
 
 RSTIP_RSQ_Options__ACCENT = "C878E8";
 RSTIP_RSQ_Options__ICON = "graphics/rstip/RSQ_Options.png";
+RSTIP_RSQ_Options_GunLook = "Shows your guns built from cubes in Weapons of Saturn's colors, or as their own models.";
+RSTIP_RSQ_Options_GunLook_D = "Original";
+RSTIP_RSQ_Options_GunLook_V = "0";
 RSTIP_RSQ_Options_VRHands = "Shows your VR hands on the controllers.";
 RSTIP_RSQ_Options_VRHands_D = "On";
 RSTIP_RSQ_Options_VRHands_V = "1";

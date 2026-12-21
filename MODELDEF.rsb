@@ -3,14 +3,14 @@
 Model RSQWS_Coachgun
 {
 	Path "models/bd/SSG"
-	Model 0 "SSG.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "ssg.png"
-	SurfaceSkin 0 2 "rsr_clear.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "ssg.png"
-	SurfaceSkin 0 5 "ssg.png"
-	SurfaceSkin 0 6 "ssg.png"
+	Model 6 "SSG.md3"
+	SurfaceSkin 6 0 "rsr_clear.png"
+	SurfaceSkin 6 1 "ssg.png"
+	SurfaceSkin 6 2 "rsr_clear.png"
+	SurfaceSkin 6 3 "rsr_clear.png"
+	SurfaceSkin 6 4 "ssg.png"
+	SurfaceSkin 6 5 "ssg.png"
+	SurfaceSkin 6 6 "ssg.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.813 -3.959 0.0
 	ZOffset -12.773
@@ -18,20 +18,20 @@ Model RSQWS_Coachgun
 	PitchOffset 3.363
 	RollOffset 10.974	// r11 port (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RBSG A 0 1
+	FrameIndex RBSG A 6 1
 }
 
 Model RSB_GunParts
 {
 	Path "models/bd/SSG"
-	Model 0 "SSG.md3"
-	SurfaceSkin 0 0 "ssg.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "rsr_clear.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 6 "SSG.md3"
+	SurfaceSkin 6 0 "ssg.png"
+	SurfaceSkin 6 1 "rsr_clear.png"
+	SurfaceSkin 6 2 "rsr_clear.png"
+	SurfaceSkin 6 3 "rsr_clear.png"
+	SurfaceSkin 6 4 "rsr_clear.png"
+	SurfaceSkin 6 5 "rsr_clear.png"
+	SurfaceSkin 6 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.813 -3.959 0.0
 	ZOffset -12.773
@@ -39,20 +39,20 @@ Model RSB_GunParts
 	PitchOffset 3.363
 	RollOffset 10.974	// r11 port (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RBSP A 0 1
+	FrameIndex RBSP A 6 1
 }
 
 Model RSB_GunParts
 {
 	Path "models/bd/SSG"
-	Model 0 "SSG.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "ssg.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 6 "SSG.md3"
+	SurfaceSkin 6 0 "rsr_clear.png"
+	SurfaceSkin 6 1 "rsr_clear.png"
+	SurfaceSkin 6 2 "ssg.png"
+	SurfaceSkin 6 3 "rsr_clear.png"
+	SurfaceSkin 6 4 "rsr_clear.png"
+	SurfaceSkin 6 5 "rsr_clear.png"
+	SurfaceSkin 6 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.813 -3.959 0.0
 	ZOffset -12.773
@@ -60,20 +60,20 @@ Model RSB_GunParts
 	PitchOffset 3.363
 	RollOffset 10.974	// r11 port (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RBSP B 0 1
+	FrameIndex RBSP B 6 1
 }
 
 Model RSQ_Hands
 {
 	Path "models/bd/SSG"
-	Model 0 "SSG.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "ssg.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 6 "SSG.md3"
+	SurfaceSkin 6 0 "rsr_clear.png"
+	SurfaceSkin 6 1 "rsr_clear.png"
+	SurfaceSkin 6 2 "ssg.png"
+	SurfaceSkin 6 3 "rsr_clear.png"
+	SurfaceSkin 6 4 "rsr_clear.png"
+	SurfaceSkin 6 5 "rsr_clear.png"
+	SurfaceSkin 6 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.813 -3.959 0.0
 	ZOffset -12.773
@@ -81,39 +81,39 @@ Model RSQ_Hands
 	PitchOffset 3.363
 	RollOffset 10.974	// r11 port (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RBSP H 0 1
+	FrameIndex RBSP H 6 1
 }
 
 Model RSB_Round
 {
 	Path "models/bd/SSG"
-	Model 0 "SSG.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "ssg.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 6 "SSG.md3"
+	SurfaceSkin 6 0 "rsr_clear.png"
+	SurfaceSkin 6 1 "rsr_clear.png"
+	SurfaceSkin 6 2 "ssg.png"
+	SurfaceSkin 6 3 "rsr_clear.png"
+	SurfaceSkin 6 4 "rsr_clear.png"
+	SurfaceSkin 6 5 "rsr_clear.png"
+	SurfaceSkin 6 6 "rsr_clear.png"
 	Scale 0.3468 0.3468 0.3468
 	Offset -13.1917 -0.4859 0.0
 	ZOffset -0.3264
 	USEACTORPITCH
 	USEACTORROLL
-	FrameIndex RBSW A 0 1
+	FrameIndex RBSW A 6 1
 }
 
 Model RSB_GunParts
 {
 	Path "models/bd/SSG"
-	Model 0 "SSG.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "rsr_clear.png"
-	SurfaceSkin 0 3 "ssg.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 6 "SSG.md3"
+	SurfaceSkin 6 0 "rsr_clear.png"
+	SurfaceSkin 6 1 "rsr_clear.png"
+	SurfaceSkin 6 2 "rsr_clear.png"
+	SurfaceSkin 6 3 "ssg.png"
+	SurfaceSkin 6 4 "rsr_clear.png"
+	SurfaceSkin 6 5 "rsr_clear.png"
+	SurfaceSkin 6 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.813 -3.959 0.0
 	ZOffset -12.773
@@ -121,7 +121,7 @@ Model RSB_GunParts
 	PitchOffset 3.363
 	RollOffset 10.974	// r11 port (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RBSP C 0 1
+	FrameIndex RBSP C 6 1
 }
 
 Model RSQ_Hands

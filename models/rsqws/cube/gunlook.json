@@ -1,0 +1,338 @@
+{
+ "heights": {
+  "models/bd/BrutalPistol/BrutalPistol.png": 512,
+  "models/rsqws/1911/1911.png": 512,
+  "models/bd/MP40/MP40.png": 512,
+  "models/bd/ShotGun/Shotgun.png": 512,
+  "models/bd/SSG/ssg.png": 512,
+  "models/bd/Rifle/Rifle.png": 512,
+  "models/bd/Rifle/M203.png": 512,
+  "models/bd/Rifle/m203_round.png": 16,
+  "models/bd/Rifle/m203_spent.png": 16,
+  "models/bd/Minigun/Minigun.png": 512,
+  "models/rsqws/ammobox/ammoa.png": 64,
+  "models/rsqws/ammobox/ammoa_empty.png": 64,
+  "models/bd/RPG/RPG.png": 512,
+  "models/bd/RailGun/RailGun.png": 512,
+  "models/bd/Nuker/Nuker.png": 512,
+  "models/bd/Chain_saw/Chain_saw.png": 512,
+  "models/bd/FIST/fist.png": 512,
+  "models/bd/Grenade/nade.png": 512,
+  "models/rsqgn/nade.png": 512,
+  "models/rsqgn/nade_amber.png": 512,
+  "models/rsqgn/nade_red.png": 512,
+  "models/rsqgn/rsqgn_clear.png": 64,
+  "models/rsqm203/nade_impact.png": 512,
+  "models/rsqm203/rsqgn_clear.png": 64
+ },
+ "uvscale": {
+  "models/bd/BrutalPistol/BrutalPistol.md3": 0.9922480620155039,
+  "models/rsqws/1911/bw_1911.md3": 0.9922480620155039,
+  "models/bd/MP40/MP40.md3": 0.9922480620155039,
+  "models/bd/ShotGun/Shotgun.md3": 0.9922480620155039,
+  "models/bd/SSG/SSG.md3": 0.9922480620155039,
+  "models/bd/Rifle/Rifle.md3": 0.9922480620155039,
+  "models/bd/Rifle/M203.md3": 0.9922480620155039,
+  "models/bd/Rifle/m203_round.md3": 0.8,
+  "models/bd/Rifle/m203_spent.md3": 0.8,
+  "models/bd/Minigun/Minigun.md3": 0.9922480620155039,
+  "models/bd/Minigun/Minigun_rsr.md3": 0.9922480620155039,
+  "models/rsqws/ammobox/ammobox.md3": 0.8,
+  "models/bd/RPG/RPG.md3": 0.9922480620155039,
+  "models/bd/RailGun/RailGun.md3": 0.9922480620155039,
+  "models/bd/Nuker/Nuker.md3": 0.9922480620155039,
+  "models/bd/Nuker/Nuker_rsr.md3": 0.9922480620155039,
+  "models/bd/Chain_saw/Chain_saw.md3": 0.9922480620155039,
+  "models/bd/FIST/fistclosed.md3": 0.9481481481481482,
+  "models/bd/Grenade/nade.md3": 0.9922480620155039,
+  "models/rsqgn/nade.md3": 0.9922480620155039,
+  "models/rsqm203/nade.md3": 0.9922480620155039
+ },
+ "upscaled": {
+  "models/bd/Rifle/m203_round.png": [
+   4,
+   1
+  ],
+  "models/bd/Rifle/m203_spent.png": [
+   4,
+   1
+  ],
+  "models/rsqws/ammobox/ammoa.png": [
+   16,
+   16
+  ],
+  "models/rsqws/ammobox/ammoa_empty.png": [
+   16,
+   16
+  ],
+  "models/rsqgn/rsqgn_clear.png": [
+   8,
+   8
+  ],
+  "models/rsqm203/rsqgn_clear.png": [
+   8,
+   8
+  ]
+ },
+ "meshes": {
+  "models/bd/BrutalPistol/BrutalPistol.md3": {
+   "twin": "models/rsqws/cube/models__bd__BrutalPistol__BrutalPistol.md3",
+   "slot": 2,
+   "faces": 11683,
+   "frames": 24,
+   "rest": 1,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/bd/BrutalPistol/BrutalPistol.png"
+   ],
+   "glass": []
+  },
+  "models/rsqws/1911/bw_1911.md3": {
+   "twin": "models/rsqws/cube/models__rsqws__1911__bw_1911.md3",
+   "slot": 3,
+   "faces": 8550,
+   "frames": 10,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/rsqws/1911/1911.png"
+   ],
+   "glass": []
+  },
+  "models/bd/MP40/MP40.md3": {
+   "twin": "models/rsqws/cube/models__bd__MP40__MP40.md3",
+   "slot": 4,
+   "faces": 15055,
+   "frames": 14,
+   "rest": 2,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/bd/MP40/MP40.png"
+   ],
+   "glass": []
+  },
+  "models/bd/ShotGun/Shotgun.md3": {
+   "twin": "models/rsqws/cube/models__bd__ShotGun__Shotgun.md3",
+   "slot": 5,
+   "faces": 10728,
+   "frames": 30,
+   "rest": 3,
+   "cube_mm": 3.93,
+   "textures": [
+    "models/bd/ShotGun/Shotgun.png"
+   ],
+   "glass": []
+  },
+  "models/bd/SSG/SSG.md3": {
+   "twin": "models/rsqws/cube/models__bd__SSG__SSG.md3",
+   "slot": 6,
+   "faces": 8006,
+   "frames": 46,
+   "rest": 42,
+   "cube_mm": 4.42,
+   "textures": [
+    "models/bd/SSG/ssg.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Rifle/Rifle.md3": {
+   "twin": "models/rsqws/cube/models__bd__Rifle__Rifle.md3",
+   "slot": 8,
+   "faces": 12177,
+   "frames": 29,
+   "rest": 3,
+   "cube_mm": 4.96,
+   "textures": [
+    "models/bd/Rifle/Rifle.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Rifle/M203.md3": {
+   "twin": "models/rsqws/cube/models__bd__Rifle__M203.md3",
+   "slot": 1,
+   "faces": 12061,
+   "frames": 29,
+   "rest": 7,
+   "cube_mm": 2.19,
+   "textures": [
+    "models/bd/Rifle/M203.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Rifle/m203_round.md3": {
+   "twin": "models/rsqws/cube/models__bd__Rifle__m203_round.md3",
+   "slot": 0,
+   "faces": 965,
+   "frames": 1,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/bd/Rifle/m203_round.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Rifle/m203_spent.md3": {
+   "twin": "models/rsqws/cube/models__bd__Rifle__m203_spent.md3",
+   "slot": 0,
+   "faces": 226,
+   "frames": 1,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/bd/Rifle/m203_spent.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Minigun/Minigun.md3": {
+   "twin": "models/rsqws/cube/models__bd__Minigun__Minigun.md3",
+   "slot": 1,
+   "faces": 28614,
+   "frames": 12,
+   "rest": 4,
+   "cube_mm": 3.31,
+   "textures": [
+    "models/bd/Minigun/Minigun.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Minigun/Minigun_rsr.md3": {
+   "twin": "models/rsqws/cube/models__bd__Minigun__Minigun_rsr.md3",
+   "slot": 2,
+   "faces": 29395,
+   "frames": 12,
+   "rest": 4,
+   "cube_mm": 3.29,
+   "textures": [
+    "models/bd/Minigun/Minigun.png"
+   ],
+   "glass": []
+  },
+  "models/rsqws/ammobox/ammobox.md3": {
+   "twin": "models/rsqws/cube/models__rsqws__ammobox__ammobox.md3",
+   "slot": 9,
+   "faces": 6355,
+   "frames": 1,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/rsqws/ammobox/ammoa.png",
+    "models/rsqws/ammobox/ammoa_empty.png"
+   ],
+   "glass": []
+  },
+  "models/bd/RPG/RPG.md3": {
+   "twin": "models/rsqws/cube/models__bd__RPG__RPG.md3",
+   "slot": 10,
+   "faces": 12336,
+   "frames": 30,
+   "rest": 4,
+   "cube_mm": 7.66,
+   "textures": [
+    "models/bd/RPG/RPG.png"
+   ],
+   "glass": []
+  },
+  "models/bd/RailGun/RailGun.md3": {
+   "twin": "models/rsqws/cube/models__bd__RailGun__RailGun.md3",
+   "slot": 11,
+   "faces": 11441,
+   "frames": 32,
+   "rest": 3,
+   "cube_mm": 2.92,
+   "textures": [
+    "models/bd/RailGun/RailGun.png"
+   ],
+   "glass": [
+    1
+   ]
+  },
+  "models/bd/Nuker/Nuker.md3": {
+   "twin": "models/rsqws/cube/models__bd__Nuker__Nuker.md3",
+   "slot": 1,
+   "faces": 58169,
+   "frames": 6,
+   "rest": 0,
+   "cube_mm": 3.68,
+   "textures": [
+    "models/bd/Nuker/Nuker.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Nuker/Nuker_rsr.md3": {
+   "twin": "models/rsqws/cube/models__bd__Nuker__Nuker_rsr.md3",
+   "slot": 12,
+   "faces": 57630,
+   "frames": 6,
+   "rest": 0,
+   "cube_mm": 3.7,
+   "textures": [
+    "models/bd/Nuker/Nuker.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Chain_saw/Chain_saw.md3": {
+   "twin": "models/rsqws/cube/models__bd__Chain_saw__Chain_saw.md3",
+   "slot": 1,
+   "faces": 7910,
+   "frames": 49,
+   "rest": 3,
+   "cube_mm": 7.66,
+   "textures": [
+    "models/bd/Chain_saw/Chain_saw.png"
+   ],
+   "glass": []
+  },
+  "models/bd/FIST/fistclosed.md3": {
+   "twin": "models/rsqws/cube/models__bd__FIST__fistclosed.md3",
+   "slot": 9,
+   "faces": 6368,
+   "frames": 54,
+   "rest": 7,
+   "cube_mm": 7.53,
+   "textures": [
+    "models/bd/FIST/fist.png"
+   ],
+   "glass": []
+  },
+  "models/bd/Grenade/nade.md3": {
+   "twin": "models/rsqws/cube/models__bd__Grenade__nade.md3",
+   "slot": 13,
+   "faces": 6435,
+   "frames": 27,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/bd/Grenade/nade.png"
+   ],
+   "glass": []
+  },
+  "models/rsqgn/nade.md3": {
+   "twin": "models/rsqws/cube/models__rsqgn__nade.md3",
+   "slot": 1,
+   "faces": 7032,
+   "frames": 27,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/rsqgn/nade.png",
+    "models/rsqgn/nade_amber.png",
+    "models/rsqgn/nade_red.png",
+    "models/rsqgn/rsqgn_clear.png"
+   ],
+   "glass": []
+  },
+  "models/rsqm203/nade.md3": {
+   "twin": "models/rsqws/cube/models__rsqm203__nade.md3",
+   "slot": 0,
+   "faces": 6487,
+   "frames": 27,
+   "rest": 0,
+   "cube_mm": 2.0,
+   "textures": [
+    "models/rsqm203/nade_impact.png",
+    "models/rsqm203/rsqgn_clear.png"
+   ],
+   "glass": []
+  }
+ }
+}

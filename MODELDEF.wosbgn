@@ -15,8 +15,8 @@
 Model WOSB_GN_Grenade
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	Skin 0 "nade.png"
+	Model 1 "nade.md3"
+	Skin 1 "nade.png"
 	Scale -0.92 0.92 0.92
 	Offset -12.075 -8.898 0.0
 	NoInterpolation
@@ -24,17 +24,17 @@ Model WOSB_GN_Grenade
 	AngleOffset -18.317
 	PitchOffset -17.735
 	RollOffset 3.457
-	FrameIndex QGNH A 0 2
+	FrameIndex QGNH A 1 2
 }
 Model WOSB_GN_Grenade
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade.png"
-	SurfaceSkin 0 1 "nade.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "nade.png"
-	SurfaceSkin 0 4 "nade.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade.png"
+	SurfaceSkin 1 1 "nade.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "nade.png"
+	SurfaceSkin 1 4 "nade.png"
 	Scale -0.92 0.92 0.92
 	Offset -12.075 -8.898 0.0
 	NoInterpolation
@@ -42,17 +42,17 @@ Model WOSB_GN_Grenade
 	AngleOffset -18.317
 	PitchOffset -17.735
 	RollOffset 3.457
-	FrameIndex QGNH B 0 2
+	FrameIndex QGNH B 1 2
 }
 Model WOSB_GN_Grenade
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade.png"
-	SurfaceSkin 0 1 "nade.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "rsqgn_clear.png"
-	SurfaceSkin 0 4 "rsqgn_clear.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade.png"
+	SurfaceSkin 1 1 "nade.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "rsqgn_clear.png"
+	SurfaceSkin 1 4 "rsqgn_clear.png"
 	Scale -0.92 0.92 0.92
 	Offset -12.075 -8.898 0.0
 	NoInterpolation
@@ -60,17 +60,17 @@ Model WOSB_GN_Grenade
 	AngleOffset -18.317
 	PitchOffset -17.735
 	RollOffset 3.457
-	FrameIndex QGNH C 0 2
+	FrameIndex QGNH C 1 2
 }
 Model WOSB_GN_Grenade
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade_red.png"
-	SurfaceSkin 0 1 "nade_red.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "rsqgn_clear.png"
-	SurfaceSkin 0 4 "rsqgn_clear.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade_red.png"
+	SurfaceSkin 1 1 "nade_red.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "rsqgn_clear.png"
+	SurfaceSkin 1 4 "rsqgn_clear.png"
 	Scale -0.92 0.92 0.92
 	Offset -12.075 -8.898 0.0
 	NoInterpolation
@@ -78,18 +78,18 @@ Model WOSB_GN_Grenade
 	AngleOffset -18.317
 	PitchOffset -17.735
 	RollOffset 3.457
-	FrameIndex QGNH D 0 2
+	FrameIndex QGNH D 1 2
 }
 // QGNH E: cooking, the AMBER flash (Cook Sense 2, Gun Bonsai VR patch: the first half of the fuse; tools/gen_red.py)
 Model WOSB_GN_Grenade
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade_amber.png"
-	SurfaceSkin 0 1 "nade_amber.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "rsqgn_clear.png"
-	SurfaceSkin 0 4 "rsqgn_clear.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade_amber.png"
+	SurfaceSkin 1 1 "nade_amber.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "rsqgn_clear.png"
+	SurfaceSkin 1 4 "rsqgn_clear.png"
 	Scale -0.92 0.92 0.92
 	Offset -12.075 -8.898 0.0
 	NoInterpolation
@@ -97,7 +97,7 @@ Model WOSB_GN_Grenade
 	AngleOffset -18.317
 	PitchOffset -17.735
 	RollOffset 3.457
-	FrameIndex QGNH E 0 2
+	FrameIndex QGNH E 1 2
 }
 
 // THROWN: RS_Grenade's world size, 0.3 (the body 2.4 units across, 5.1 tall), which is the ACTOR's Scale (thrown.zs;
@@ -110,12 +110,12 @@ Model WOSB_GN_Grenade
 Model WOSB_GN_Thrown
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade.png"
-	SurfaceSkin 0 1 "nade.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "rsqgn_clear.png"
-	SurfaceSkin 0 4 "rsqgn_clear.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade.png"
+	SurfaceSkin 1 1 "nade.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "rsqgn_clear.png"
+	SurfaceSkin 1 4 "rsqgn_clear.png"
 	Scale 1.0 1.0 1.0
 	Offset -28.53 0.02 5.947
 	NoInterpolation
@@ -123,17 +123,17 @@ Model WOSB_GN_Thrown
 	USEACTORROLL
 	UseRotationCenter
 	Rotation-Center 0 0 1.4
-	FrameIndex QGNT A 0 2
+	FrameIndex QGNT A 1 2
 }
 Model WOSB_GN_Thrown
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade_red.png"
-	SurfaceSkin 0 1 "nade_red.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "rsqgn_clear.png"
-	SurfaceSkin 0 4 "rsqgn_clear.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade_red.png"
+	SurfaceSkin 1 1 "nade_red.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "rsqgn_clear.png"
+	SurfaceSkin 1 4 "rsqgn_clear.png"
 	Scale 1.0 1.0 1.0
 	Offset -28.53 0.02 5.947
 	NoInterpolation
@@ -141,18 +141,18 @@ Model WOSB_GN_Thrown
 	USEACTORROLL
 	UseRotationCenter
 	Rotation-Center 0 0 1.4
-	FrameIndex QGNT B 0 2
+	FrameIndex QGNT B 1 2
 }
 // QGNT C: the amber flash (Cook Sense 2)
 Model WOSB_GN_Thrown
 {
 	Path "models/rsqgn"
-	Model 0 "nade.md3"
-	SurfaceSkin 0 0 "nade_amber.png"
-	SurfaceSkin 0 1 "nade_amber.png"
-	SurfaceSkin 0 2 "rsqgn_clear.png"
-	SurfaceSkin 0 3 "rsqgn_clear.png"
-	SurfaceSkin 0 4 "rsqgn_clear.png"
+	Model 1 "nade.md3"
+	SurfaceSkin 1 0 "nade_amber.png"
+	SurfaceSkin 1 1 "nade_amber.png"
+	SurfaceSkin 1 2 "rsqgn_clear.png"
+	SurfaceSkin 1 3 "rsqgn_clear.png"
+	SurfaceSkin 1 4 "rsqgn_clear.png"
 	Scale 1.0 1.0 1.0
 	Offset -28.53 0.02 5.947
 	NoInterpolation
@@ -160,5 +160,5 @@ Model WOSB_GN_Thrown
 	USEACTORROLL
 	UseRotationCenter
 	Rotation-Center 0 0 1.4
-	FrameIndex QGNT C 0 2
+	FrameIndex QGNT C 1 2
 }

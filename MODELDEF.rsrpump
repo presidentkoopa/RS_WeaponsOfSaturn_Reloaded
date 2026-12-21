@@ -3,14 +3,14 @@
 Model RSQWS_Riotgun
 {
 	Path "models/bd/ShotGun"
-	Model 0 "Shotgun.md3"
-	SurfaceSkin 0 0 "Shotgun.png"
-	SurfaceSkin 0 1 "Shotgun.png"
-	SurfaceSkin 0 2 "Shotgun.png"
-	SurfaceSkin 0 3 "Shotgun.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "Shotgun.png"
+	Model 5 "Shotgun.md3"
+	SurfaceSkin 5 0 "Shotgun.png"
+	SurfaceSkin 5 1 "Shotgun.png"
+	SurfaceSkin 5 2 "Shotgun.png"
+	SurfaceSkin 5 3 "Shotgun.png"
+	SurfaceSkin 5 4 "rsr_clear.png"
+	SurfaceSkin 5 5 "rsr_clear.png"
+	SurfaceSkin 5 6 "Shotgun.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.502 -4.257 0.0
 	ZOffset -8.973
@@ -18,20 +18,20 @@ Model RSQWS_Riotgun
 	PitchOffset 3.363
 	RollOffset 10.974	// shotguns (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RQUG A 0 4
+	FrameIndex RQUG A 5 4
 }
 
 Model RSR_GunParts
 {
 	Path "models/bd/ShotGun"
-	Model 0 "Shotgun.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "rsr_clear.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "Shotgun.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 5 "Shotgun.md3"
+	SurfaceSkin 5 0 "rsr_clear.png"
+	SurfaceSkin 5 1 "rsr_clear.png"
+	SurfaceSkin 5 2 "rsr_clear.png"
+	SurfaceSkin 5 3 "rsr_clear.png"
+	SurfaceSkin 5 4 "Shotgun.png"
+	SurfaceSkin 5 5 "rsr_clear.png"
+	SurfaceSkin 5 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.502 -4.257 0.0
 	ZOffset -8.973
@@ -39,20 +39,20 @@ Model RSR_GunParts
 	PitchOffset 3.363
 	RollOffset 10.974	// shotguns (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RQUP A 0 4
+	FrameIndex RQUP A 5 4
 }
 
 Model RSR_GunParts
 {
 	Path "models/bd/ShotGun"
-	Model 0 "Shotgun.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "rsr_clear.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "Shotgun.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 5 "Shotgun.md3"
+	SurfaceSkin 5 0 "rsr_clear.png"
+	SurfaceSkin 5 1 "rsr_clear.png"
+	SurfaceSkin 5 2 "rsr_clear.png"
+	SurfaceSkin 5 3 "rsr_clear.png"
+	SurfaceSkin 5 4 "rsr_clear.png"
+	SurfaceSkin 5 5 "Shotgun.png"
+	SurfaceSkin 5 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.502 -4.257 0.0
 	ZOffset -8.973
@@ -60,20 +60,20 @@ Model RSR_GunParts
 	PitchOffset 3.363
 	RollOffset 10.974	// shotguns (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RQUP B 0 4
+	FrameIndex RQUP B 5 4
 }
 
 Model RSR_GunParts
 {
 	Path "models/bd/ShotGun"
-	Model 0 "Shotgun.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "Shotgun.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 5 "Shotgun.md3"
+	SurfaceSkin 5 0 "rsr_clear.png"
+	SurfaceSkin 5 1 "rsr_clear.png"
+	SurfaceSkin 5 2 "Shotgun.png"
+	SurfaceSkin 5 3 "rsr_clear.png"
+	SurfaceSkin 5 4 "rsr_clear.png"
+	SurfaceSkin 5 5 "rsr_clear.png"
+	SurfaceSkin 5 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset -3.502 -4.257 0.0
 	ZOffset -8.973
@@ -81,44 +81,44 @@ Model RSR_GunParts
 	PitchOffset 3.363
 	RollOffset 10.974	// shotguns (lane B): gun to the FBX hand fitted from 1.92
 	NoInterpolation
-	FrameIndex RQUP C 0 4
+	FrameIndex RQUP C 5 4
 }
 
 Model RSQ_Hands
 {
 	Path "models/bd/ShotGun"
-	Model 0 "Shotgun.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "Shotgun.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 5 "Shotgun.md3"
+	SurfaceSkin 5 0 "rsr_clear.png"
+	SurfaceSkin 5 1 "rsr_clear.png"
+	SurfaceSkin 5 2 "Shotgun.png"
+	SurfaceSkin 5 3 "rsr_clear.png"
+	SurfaceSkin 5 4 "rsr_clear.png"
+	SurfaceSkin 5 5 "rsr_clear.png"
+	SurfaceSkin 5 6 "rsr_clear.png"
 	Scale -1.0000 1.0000 1.0000
 	Offset 0.0000 0.0000 0.0
 	ZOffset -5.0000
 	NoInterpolation
-	FrameIndex RQUP C 0 4
+	FrameIndex RQUP C 5 4
 }
 
 Model RSP_DroppedShell
 {
 	Path "models/bd/ShotGun"
-	Model 0 "Shotgun.md3"
-	SurfaceSkin 0 0 "rsr_clear.png"
-	SurfaceSkin 0 1 "rsr_clear.png"
-	SurfaceSkin 0 2 "Shotgun.png"
-	SurfaceSkin 0 3 "rsr_clear.png"
-	SurfaceSkin 0 4 "rsr_clear.png"
-	SurfaceSkin 0 5 "rsr_clear.png"
-	SurfaceSkin 0 6 "rsr_clear.png"
+	Model 5 "Shotgun.md3"
+	SurfaceSkin 5 0 "rsr_clear.png"
+	SurfaceSkin 5 1 "rsr_clear.png"
+	SurfaceSkin 5 2 "Shotgun.png"
+	SurfaceSkin 5 3 "rsr_clear.png"
+	SurfaceSkin 5 4 "rsr_clear.png"
+	SurfaceSkin 5 5 "rsr_clear.png"
+	SurfaceSkin 5 6 "rsr_clear.png"
 	Scale 0.3468 0.3468 0.3468
 	Offset -16.2756 -0.0080 0.0
 	ZOffset -0.0527
 	USEACTORPITCH
 	USEACTORROLL
-	FrameIndex RQUW A 0 4
+	FrameIndex RQUW A 5 4
 }
 
 Model RSQ_Hands

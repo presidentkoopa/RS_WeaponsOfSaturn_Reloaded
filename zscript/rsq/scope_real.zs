@@ -224,7 +224,7 @@ class RSQ_ScopeReal : EventHandler
 		//                    hide, which is -2 and only comes from CMDL_HIDEMODEL;
 		//   skin     'None'  stores a null texture id, which the same function treats as "fall
 		//                    through to the MODELDEF SurfaceSkin". That is the way back.
-		w.A_ChangeModel('None', 0, "", 'None', surface, "",
+		w.A_ChangeModel('None', RSQWS_GunLookTable.GlassSlot(w.GetClassName(), 0), "", 'None', surface, "",
 			on ? Name(TEXNAME) : Name("None"), CMDL_USESURFACESKIN);
 	}
 

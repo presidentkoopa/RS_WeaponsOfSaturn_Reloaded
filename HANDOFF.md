@@ -1,6 +1,22 @@
 # WoS_Reloaded handoff (2026-12-17)
 
 ## UNDONE (next session, 2026-12-17 05:00; owner's order: GNRC, WoS, then the rest)
+- 1.3.3 (2026-12-21, owner: carte blanche to polish the sets; rig launches authorized): pk3/WoS_Reloaded_1.3.3.pk3,
+  sha256 2d33ee9a7c63bfbf..., the full rig suite PASSED on its exact tree (b6d8b7491e4e4869; out/SUITE_REPORT.md copied to
+  docs/SUITE_REPORT_1.3.3.md). It replaces 1.3.2, which never loaded: "Register limit exceeded in
+  RSQWS_GunLookTable.row" (the 96-case switch tools/gunlook.py wrote). Changes:
+  - tools/gunlook.py writes the table as four static const arrays inside Row() (class-scope static const arrays are
+    "Unknown identifier" on QZD 17.3). Same file pushed to GNRC_Reloaded.
+  - GUN LOOK DEFAULT IS ORIGINAL, Cube is opt-in (owner 2026-12-21: "no cube defaults, they're opt-in from now on";
+    on 1.3.2's timing: "make whatever decision you think is best for the set"). tools/lib/CVARINFO.base, gunlook.zs
+    fallbacks, the tooltip default. Reason it went in now: in the Cube look the Beretta's stock (Reload key) reload does
+    nothing (rig: no Reload state in 250 tics, 3 runs); in Original it passes. OPEN: find why the Cube look breaks the
+    Beretta's stock reload (the 1911, same BD22 tables, is fine), so Cube works for those who pick it.
+  - tools/suite.py: the Reload presses are 10 tics (were 4; a press of a few tics can be lost while the rig is busy).
+  - Built from the 1.3.2 pack's own files (no inputs folder on this machine), so tools/build.py was not rerun.
+  Rig notes: the Machine Rifle's flick and dual checks and the Titan's 3-tic shot failed only while 3-4 rig jobs ran at
+  once; alone and on the final full run they pass. Not run: the headset, netplay, RSQ Wheel's card count.
+- LATER (owner 2026-12-21): every set's Gun Look default becomes Original, Cube opt-in. Done here in 1.3.3.
 - DONE (1.3.2, delivered unlaunched): Lego look for the fists, Chainsaw, both grenades and the M203's grenade (tools/gunlook_cfg.py, done)
   with GNRC's newer tools/gunlook.py (affine fit, copied). Not run yet: copy out/tree to /tmp/wos_tree,
   `python3 tools/gunlook_only.py /tmp/wos_tree` (do NOT run build.py: it clears out/tree and needs the parent mod), check
