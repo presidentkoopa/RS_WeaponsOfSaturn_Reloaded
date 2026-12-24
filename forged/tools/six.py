@@ -37,7 +37,7 @@ def tone(k):
 
 def gun(g, build):
     d = os.path.join(HERE, '..', g, 'whole_' + build)
-    z, t = np.load(d + '/parts.npz'), open(d + '/look.py').read()
+    z, t = np.load(d + ('/low.npz' if os.path.exists(d + '/low.npz') else '/parts.npz')), open(d + '/look.py').read()      # (the light copies, when it has been put together: far quicker)
     go, hid = dict(eval(re.search(r'^GO=(.*)$', t, re.M).group(1))), eval(re.search(r'^HID=(.*)$', t, re.M).group(1))
     out, body = [], []
     for k in json.load(open(d + '/weapon.json'))['parts']:

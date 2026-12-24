@@ -35,7 +35,7 @@ HR, LAND, EYE = 6.0, 7.0, 9.30                   # the housing, the flat its sig
 FX, T0 = 20.4, 3.4
 AT = dict(barrel=(J, 0, 0), front=(FX, 0, 0), stock=(BACK, 0, 0), top=(T0, 0, LAND))
 COUNTER = dict(look='Number in the Gun', at=(-6.85, 0, 7.02), size=1.50, says='120', face=((-8.35, 6.20), (-5.35, 7.90), 4.3), why='a machine this size has an instrument on its back: a wide black glass in the steel, three figures, under his eye all the time')
-SIX = dict(k=1.0, d=2, left=(3.0, 4.0), metal=((-8.35, 6.20), (-5.35, 7.90), 4.3), plate=(-5.0, 11.4, 4.2), side=(2.6, 1.4, 4.2, 1.9), tube=(-3.0, 6.6, 5.05, .42), arc=(16.0, 1.1, 24))
+SIX = dict(k=1.0, d=3, left=(3.0, 4.0), metal=((-8.35, 6.20), (-5.35, 7.90), 4.3), plate=(-5.0, 11.4, 4.2), side=(26.5, .3, 3.6, 1.6), tube=(-3.0, 6.6, 5.05, .42), arc=(10.0, .9, 24))
 way = lambda k, r=R, n=6: (r * math.sin(2 * math.pi * k / n), r * math.cos(2 * math.pi * k / n))
 CASE, LONG = .60, 5.12
 BX, BY, BZ = (6.6, 15.4), (-10.4, .6), (-20.6, -9.6)          # its box

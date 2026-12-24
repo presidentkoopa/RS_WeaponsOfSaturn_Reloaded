@@ -17,3 +17,6 @@ ROTARY = dict(PLUG=1.55, PLUG_L=1.3, DOWEL=2.45, HUB=5.75, IN=6.05, BAND=5.6, CA
 
 # The Saturn V, a class of its own. The barrel's plug goes into the nose; the front end is a band round the nose (IN across, BAND wide); behind, a flat face CAP across; the sights stand on the same foot as everyone's.
 LAUNCHER = dict(PLUG=2.40, PLUG_L=1.7, OUT=4.15, IN=4.20, BAND=4.6, CAP=3.45, FOOT_W=1.15, FOOT_L=4.6)
+
+# The Titan, a class of its own: the emitter's plug goes into the middle of its face, what stands round it is bolted to a ring on that face, the handle's loop hangs on a flat end CAP across; the sights stand on everyone's foot.
+TITAN = dict(PLUG=2.60, PLUG_L=2.0, SHANK_R=2.70, OUT=5.60, IN=4.30, CAP=2.62, FOOT_W=1.15, FOOT_L=4.6)

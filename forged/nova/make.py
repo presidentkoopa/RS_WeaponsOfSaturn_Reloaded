@@ -337,6 +337,7 @@ def front():
     for i in range(6):                                                                               # louvres across, between the horns
         x = x1 - 6.5 + i * .98
         v.cut(v.box((x, x + .50), (-1.62, 1.62), (4.15, 99), .08), .07)
+    v.add(v.box((x0 + 1.9, x0 + 2.98), (-6.05, -4.4), (-2.45, -.65), .18), .15)                    # an ear for the clamp to pull on
     neck(v, J + 5.4)
     v.cut(v.rodx(0, 0, J_['IN'], -99, J + 4.9), .06), v.cut(v.rodx(0, 0, 2.12, J + 5.1, 99), .10)
     v.cut(v.rodx(0, 0, 2.95, x1 - 1.4, 99), .10)
@@ -356,21 +357,21 @@ def front():
 
 def clamp(x0):
     """A carpenter's clamp, on the right corner of the rim, low."""
-    v = vol((x0 - 1.9, x0 + 4.4), (-7.3, -3.3), (-4.9, -1.2), .032)
-    z = -3.05
+    v = vol((x0 - 1.9, x0 + 4.4), (-7.3, -3.3), (-3.0, .0), .032)
+    z = -1.55
     P = [(x0 - 1.1, -4.1), (x0 - 1.1, -6.5), (x0 + 3.5, -6.5), (x0 + 3.5, -5.2)]
     for (a, b), (c, d) in zip(P, P[1:]):
         v.add(v.capsule((a, b, z), (c, d, z), .46), .12)
-    v.add(v.rodx(-4.15, z, .72, x0 - 1.35, x0 - .55, .1), .1)
+    v.add(v.rodx(-4.42, z, .74, x0 - 1.35, x0 + .06, .08), .1)
     v.cut(full(v, np.minimum(.12 - np.abs(v.Z - np.float32(z)), np.minimum(np.minimum(v.X - np.float32(x0 - .6), np.float32(x0 + 3.0) - v.X), np.minimum(-6.62 - v.Y, 9)))), .03)
-    s = [turned([(x0 + .1, 0), (x0 + .1, .55), (x0 + .5, .55), (x0 + .6, .28)] + [(x0 + .7 + i * .22, .28 + .09 * (i % 2)) for i in range(20)] + [(x0 + 5.2, .30), (x0 + 5.25, .48), (x0 + 6.1, .48), (x0 + 6.15, 0)], (0, -5.15, z), 'x', 20)]
+    s = [turned([(x0 + 2.99, 0), (x0 + 2.99, .55), (x0 + 3.02, .55), (x0 + 3.1, .28)] + [(x0 + 3.2 + i * .10, .28 + .06 * (i % 2)) for i in range(20)] + [(x0 + 5.2, .30), (x0 + 5.25, .48), (x0 + 6.1, .48), (x0 + 6.15, 0)], (0, -5.15, z), 'x', 20)]
     s.append(B.tube([(x0 + 5.7, -5.15 - 1.0, z - 1.35), (x0 + 5.7, -5.15 + .9, z + 1.2)], .19, 10))
     for q in (-1, 1):
         c = np.array((x0 + 5.7, -5.15 + q * .95 - .05, z + q * 1.275 - .075))
         v_, f_, e_ = turned([(-.32, 0), (-.23, .22), (0, .32), (.23, .22), (.32, 0)], (0, 0, 0), 'x', 14)
         s.append(((v_ + c).astype(np.float32), f_, e_))
     k = vol((x0 + 2.9, x0 + 4.2), (-6.1, -4.2), (z - .95, z + .95), .03)
-    k.add(k.rodx(-5.15, z, .80, x0 + 3.0, x0 + 4.05, .12))
+    k.add(k.rodx(-5.15, z, .80, x0 + 3.02, x0 + 4.05, .12))
     return join([v.mesh(), k.mesh()]), join(s)
 
 

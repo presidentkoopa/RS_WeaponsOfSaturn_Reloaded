@@ -228,7 +228,7 @@ def screws():
 
 # ---------------------------------------------------------------- what it eats
 def drum():
-    """A steel cage: a plate behind, a plate ahead, twelve arches between them that the rockets lie in, a holed hub."""
+    """A steel cage: a plate behind, a plate ahead, twelve arches between them that the rockets lie in, a holed hub. Its rim is open where each rocket goes: he passed it so."""
     x0, x1 = DX
     y0, z0 = AX
     v = vol((x0 - .1, x1 + .1), (y0 - DO, y0 + DO), (z0 - DO, z0 + DO), .046)

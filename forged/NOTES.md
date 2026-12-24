@@ -25,6 +25,8 @@
 - 16:29: `python -m forge2.lanes saturn` before he is told a gun is done; the set goes on the app's shelf when it is baked (`gui/README.md`, "For a lane"); new kinds of shot compile now, nobody has seen one at work: what each does is written down at the launch.
 - **The Rotary Cannon's barrels ride what turns**: at the wiring the kit must let a section sit `on='spin'` (it knows body, charge, mag).
 - **17:14: "save all hero showpiece renders for the readme": `heroes/`, one a gun, from the bake, at full size; it goes to his Saturn repo with the rest.** At the bake every gun gets one, and one with its other parts on.
+- **17:33, the Saturn V's rough picture in front of him: "GOOD GOD THAT IS AMAZING". Its look stays exactly as in that picture (`renders/2026-12-24/saturn_saturnv_rough.jpg`), the open rim of its drum too.**
+- **17:33: "when it comes to baking we will stop, commit, and push. give a handoff so that baking can be done locally by an agent on my computer."** So: every gun cut, committed, pushed; then `examples/saturn/HANDOFF_BAKE.md`. Nothing is baked from the cloud.
 - Joints: `tools/joints.py`. What every gun in sections shares: `tools/sections.py`. The first of this set: `mp40/make.py`.
 
 What the set shares, so that it is one set: round holes with fire or red shells behind them, black skin beaten back to bare steel, one iron repair a gun. What differs: each gun has its own black (crinkle paint, browned iron, ...), its own wood.
@@ -49,7 +51,31 @@ Then his `packcheck.py <pack>`: GOOD, LOOK or NO for each gun. It starts no engi
 | 1911 in sections | `m1911/`: body, 3 barrels, 3 front ends, 3 stocks (its heel, bent rod, walnut), 3 sights, a longer magazine | | | shapes from `m1911_forged/`; the thread is the same as the Beretta's |
 | Beretta in sections | `beretta/`: body, 3 barrels, 3 front ends, 3 stocks (its heel, bent rod, a beak), 3 sights, a longer magazine | | | shapes from `beretta_forged/` |
 | Coach Gun in sections | `coach/`: body with its breech block, 3 pairs of barrels, 3 front ends, 3 ends for the grip | | | shapes from `coach_forged/`; it has no sight to change |
-| Maschine Rifle, Rotary Cannon, Saturn V, Nova Rifle, Titan, Chain Saw, Knuckles | not begun | | | the pistols are real ones: real sizes first |
+| Maschine Rifle | `maschine/`: body, 3 barrels, 3 front ends (its own with the grenade launcher), 3 stocks, 3 sights (its own is the arch over its back) | | rough sent 16:41 | the launcher's barrel slides ahead: `glbarrel`; its shell: `glbrass` + `glnose` |
+| Rotary Cannon | `rotary/`: body, 3 sets of barrels, 3 handles, 3 ends, 3 sights | | rough sent 17:04; **"i like it"** (17:08), and the handle out of the line of sight | a hundred and twenty; the box is the magazine |
+| Saturn V | `saturnv/`: body with its drum, 3 barrels, 3 grips, 3 ends (its own the shoulder hook), 3 sights (its own with the seeker) | | rough sent 17:30; **"GOOD GOD THAT IS AMAZING" (17:33): it stays as it is** | twelve; Saturn shoots them in two sixes |
+| Nova Rifle | `nova/`: body, 3 barrels, 3 front ends (its own the hood), 3 ends, 3 sights | | rough sent 18:03 | sixty; ten green lights in the cell, six shots each |
+| Titan | `titan/`: body, 3 barrels, 3 front ends (its own the two towers), 3 ends (its own the loop), 3 sights | | rough sent 18:03 | **a hundred and sixty** (`BFGCell`, MaxAmount 160); eight windows in the wheel, twenty each |
+| Chain Saw | `saw/`: body with its chain, 3 bars, 3 handles, 3 exhausts | | rough sent 18:25 | it eats nothing: no counter |
+| Knuckles | `knuckles/`: the band on the fist, 4 faces | | rough sent 18:25 | it eats nothing: no counter |
+
+**All twelve are cut (2026-12-24 18:30), 143 pieces, light copies and detail made. The bake is done on his PC by an agent there: `HANDOFF_BAKE.md`.**
+
+## For the wiring, written down while it is fresh
+Everything is in each `make.py`, in the gun's own cm (x = 0 at the trigger): `AT` the joints, `EYE` the line of sight, `RACK`/`SLOT`/`HZ` the bolt's handle, `PORT` where brass comes out, `COUNTER` and `SIX` the ammo looks.
+| Gun | One muzzle, in the middle of the bore's mouth | Moves | Goes away as it is shot |
+|---|---|---|---|
+| `maschine` | (68, 0, 0); launcher (53, 0, -6.05) | `bolt`, `handle` by RACK; `trigger`; `glbarrel` ahead | `brass1..30`+`lead1..30`, the top first |
+| `rotary` | (72, 0, 3.75): the barrel at the top | `armature`, `rotor` and the whole barrel piece turn about (y, z) = (0, 0); **the kit must let a section sit `on='spin'`** | `brass1..9`+`lead`+`link`, the next first; `cap1..20`, six shots each |
+| `saturnv` | (64, 0, 0) | `drum`, `rocket1..12` and their `bright`, `band`, `nozzle` turn about `AX`, 30 degrees a shot; `rocket1` lies on the bore | a rocket's four parts |
+| `nova` | (62.5, 0, 0) | the `cell` comes out downward | `pip1..10`, the lowest last |
+| `titan` | (70, 0, 0) | the `wheel` comes out to the left | `window1..8` |
+| `saw` | (68.6, 0, 0) | `link0..62` round `LOOP`, `PITCH`; `pull`+`cord` from `KNOB`, back along x | |
+| `knuckles` | on the fist as Vanilla's: `keep`, `suited` as in `vanilla/fist_new.py` | | `blood1..3`, `dry1..3` marks, `hot` with Berserk |
+- Give their own light (`lit=`): `lamps`, `pip*`, `coil`, `ringlight`, `glow`, `taillamp` (nova); `core`, `window*`, `lens`, `tubes`, `tips`, `lamps`, `slit`, `screenbars` (titan); `lamps` (the arch of the Maschine Rifle); `redglass` (Saturn V); `engine`, `fuel` (saw).
+- **A section must be kept to its own gun or class**: the kit fits by place and size only. `only=` or `kind=` in `forge2/mounts.py` and `kit/parts.zs`.
+- Which barrels, front ends and sights fit across guns: MP40 and Maschine Rifle share joints, but their lines of sight are 4.75 and 7.60 over the bore, so a barrel with a sight on it stays with its gun.
+- The set file is not written, and `problems()` has not been run on it: that comes with it.
 
 Nothing is wired yet: no hands, reload, sounds or script on any of them. The avatar's hand file is made with `python -m forge2.suit` from RS_Avatar and the avatar's tools.
 **Before the pack:** the bridge between a set and the avatar is written for Vanilla by name (RSQ_VanillaDoomGuns `avatar/FOR_THE_FORGE.md`, section 5). A second set needs it made general, and one list in RSQ Avatar (`own.zs`, `ArmPieces`) is the Avatar lane's to change.

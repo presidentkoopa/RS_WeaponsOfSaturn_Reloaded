@@ -117,7 +117,7 @@ def whole(G, name, low=False):
         for k, (v, f) in G.get('PANES', {}).get(n, lambda: {})().items():
             Q[pre + k + '_v'], Q[pre + k + '_f'], spec[pre + k] = v, f, ('steel', 0)
             go.append((pre + k, [float(v) for v in G['AT']['top']]))
-        if n == 'body' and 'COUNTER' in G:                               # the number the game will put there
+        if n == 'body' and G.get('COUNTER'):                               # the number the game will put there
             import counters
             v, f = counters.figures(G['COUNTER'], G['COUNTER'].get('says', '8'))
             Q[pre + 'count_v'], Q[pre + 'count_f'], spec[pre + 'count'] = v, f, ('steel', 0)
@@ -126,6 +126,7 @@ def whole(G, name, low=False):
     txt += "h=M('count');h.set(Base_Color=(.02,.30,.06),Roughness=.5,Emission_Color=(.10,1.0,.22),Emission_Strength=1.5);MT['q0_count']=h.m\nh=M('dial');h.set(Base_Color=(.0022,.0030,.0026),Metallic=0.0,Roughness=.09,Coat_Weight=.6,Coat_Roughness=.03);MT['q0_dial']=h.m\n"
     txt += 'GO=%r\nHID=%r\ndef pose(shot):\n    bpy.context.scene.cycles.tile_size=8192      # in one go: a big picture in tiles is written to drive C: as it is made, and C: was full on 2026-12-24\n    for k,p in GO:\n        if k in bpy.data.objects:bpy.data.objects[k].location=p\n    for o in bpy.data.objects:\n        if o.name.split("_",1)[-1].split(".")[0] in HID:o.hide_render=True\n' % (go, G.get('HID', ()))
     np.savez(os.path.join(d, 'parts.npz'), **Q)
+    np.savez_compressed(os.path.join(d, 'extra.npz'), **{k: q for k, q in Q.items() if k[3:8] in ('glass', 'cross', 'count')})      # small: with it the gun can be put together where the big models are not (bake_local.py)
     json.dump(dict(parts=spec, pack='plain', sky='gun'), open(os.path.join(d, 'weapon.json'), 'w'))
     open(os.path.join(d, 'look.py'), 'w').write(txt + 'CAM=%r\nSTAGE=%s\n' % (G['CAMS'], G.get('STAGE', 'dict(fstop=16,wall=90,exp=.85)')))
 
@@ -147,7 +148,7 @@ def together(G, name):
         for k, m in out.items():
             q = Image.open(os.path.join(G['HERE'], n, k + '.png')).convert(m.mode)
             m.paste(q.resize((round(w * W), round(h * H)), Image.BOX if k == 'detail_n' else Image.BILINEAR), (round(x * W), round(y * H)))
-    P = np.load(os.path.join(d, 'parts.npz'))
+    P = np.load(os.path.join(d, 'extra.npz' if os.path.exists(os.path.join(d, 'extra.npz')) else 'parts.npz'))
     Z.update({k: P[k] for k in P.files if k[3:8] in ('glass', 'cross', 'count')})
     np.savez_compressed(os.path.join(d, 'low.npz'), **Z)
     for k, m in out.items():
