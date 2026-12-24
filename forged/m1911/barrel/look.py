@@ -28,6 +28,8 @@ def darkwood(name):
     c=h.mix(h.mul(worn(h),.70),c,(.34,.165,.070));g=grime(h);c=h.mix(h.mul(g,.92),c,(.0075,.0040,.0024));h.set(Base_Color=c,Metallic=0.0,Roughness=h.add(h.rng(ln,.4,.7,.30,.46),h.mul(g,.28)),Coat_Weight=.30,Coat_Roughness=.24,Normal=h.bump(ln,.18,.006));return h.m
 MT['gripl']=MT['gripr']=darkwood('grips')
 MT['tip']=scorched('tip');MT['comp']=bright('comp',1.1,.92);MT['compscrews']=bright('compscrews',1.1,.6);MT['blade']=MT['sights'];MT['sight']=MT['sights'];MT['sleeve']=MT['magazine']
+MT['strip']=MT['frame'] if NAME!='front_weight' else bright('strip',1.1,.8);MT['heel']=MT['frame'];MT['leg']=bright('leg',1.1,.82);MT['knuckle']=MT['shoe']=black('shoe',1.4);MT['rods']=black('rods',1.3);MT['ferrule']=bright('ferrule',1.1,.7);MT['wood']=darkwood('wood');MT['frontscrews']=MT['stockscrews']=bright('fscr',1.1,.6)
+if NAME.startswith('stock'):MT['plate']=bright('plate_',1.1,.75)
 _L={}
 for _k,_v in KINDS.items():
     if _k not in MT and _v in LIB:MT[_k]=_L.setdefault(_v,LIB[_v]())

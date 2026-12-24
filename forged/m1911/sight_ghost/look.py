@@ -28,13 +28,15 @@ def darkwood(name):
     c=h.mix(h.mul(worn(h),.70),c,(.34,.165,.070));g=grime(h);c=h.mix(h.mul(g,.92),c,(.0075,.0040,.0024));h.set(Base_Color=c,Metallic=0.0,Roughness=h.add(h.rng(ln,.4,.7,.30,.46),h.mul(g,.28)),Coat_Weight=.30,Coat_Roughness=.24,Normal=h.bump(ln,.18,.006));return h.m
 MT['gripl']=MT['gripr']=darkwood('grips')
 MT['tip']=scorched('tip');MT['comp']=bright('comp',1.1,.92);MT['compscrews']=bright('compscrews',1.1,.6);MT['blade']=MT['sights'];MT['sight']=MT['sights'];MT['sleeve']=MT['magazine']
+MT['strip']=MT['frame'] if NAME!='front_weight' else bright('strip',1.1,.8);MT['heel']=MT['frame'];MT['leg']=bright('leg',1.1,.82);MT['knuckle']=MT['shoe']=black('shoe',1.4);MT['rods']=black('rods',1.3);MT['ferrule']=bright('ferrule',1.1,.7);MT['wood']=darkwood('wood');MT['frontscrews']=MT['stockscrews']=bright('fscr',1.1,.6)
+if NAME.startswith('stock'):MT['plate']=bright('plate_',1.1,.75)
 _L={}
 for _k,_v in KINDS.items():
     if _k not in MT and _v in LIB:MT[_k]=_L.setdefault(_v,LIB[_v]())
 q=M('glass');q.set(Base_Color=(.10,.02,.01),Roughness=.04,Coat_Weight=1.0,Coat_Roughness=.02,Alpha=.18);MT['glass']=q.m
 q=M('cross');q.set(Base_Color=(.8,.03,.02),Emission_Color=(1.0,.06,.03),Emission_Strength=9.0);MT['cross']=q.m
 h=M('dial');n_=h.noise(9,4);h.set(Base_Color=(.0022,.0030,.0026),Metallic=0.0,Roughness=h.rng(n_,.4,.7,.07,.14),Coat_Weight=.6,Coat_Roughness=.03);MT['dial']=h.m;MT['rivets']=LIB['steel']()
-_c=(-0.01,0.00,0.48);_r=1.35
+_c=(-0.02,-0.00,0.48);_r=1.34
 CAM=dict(hero=((-.35,1,.34),_c,_r*2.3,0,.5),back=((-.55,-1,.40),_c,_r*2.3,0,.5))
 STAGE=dict(fstop=9,wall=48,exp=.80,nearer=1.2)
 APART=dict(slide=(0,0,40),sights=(0,0,40),whitebar=(0,0,40),extractor=(0,0,40),bushing=(0,0,80),spring=(0,0,110),barrel=(60,0,40),hammer=(-40,0,0),gripl=(0,40,0),plate=(0,70,0),bigscrew=(0,70,0),gripr=(0,-40,0),magazine=(0,0,-40),base=(0,0,-40),

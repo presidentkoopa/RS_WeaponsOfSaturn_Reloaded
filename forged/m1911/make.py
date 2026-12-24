@@ -3,6 +3,8 @@
     python make.py [piece ...] [coarse=2]  |  looks  |  whole  |  together
 
   barrel    its last centimetre is a thread inside the bushing now. Others: a long one with a knurled nut; a compensator as big as the slide's nose, holed.
+  front     the strip under the frame's nose. Others: a leg to hold it by; a weight with teeth.
+  stock     the heel of the grip. Others: a stock of bent rod; the walnut one it was once carried in.
   top       the back sight, out of a slot across the slide. Others: a ghost ring; a red dot window.
   magazine  nothing, or a sleeve round its foot with three more in it."""
 import os
@@ -25,7 +27,9 @@ W, with_last = sections.bones(HERE, 'm1911_forged', ROUGH)
 K = W.K
 FACE = 12.98 * K
 P_ = dict(J=FACE - J_['NOSE'], BORE=.573 * K, FACE=FACE, TOP=1.12 * K, REAR=-5.26 * K, EYE=1.60 * K, BLOCK=(1.17 * K, 1.17 * K, -2.28 * K))
-AT = dict(barrel=(P_['J'], 0, 0), top=(P_['REAR'], 0, P_['TOP']), magazine=W.MOUNTS['magazine'][0])
+F_ = dict(x0=4.1 * K, x1=8.62 * K, z=-2.13 * K, w=1.05 * K)
+H_ = dict(x=-8.135 * K, z=-9.35 * K, w=1.02 * K, low=-11.5 * K, back=-9.2 * K)
+AT = dict(front=(F_['x0'], 0, F_['z']), stock=(H_['x'], 0, (H_['z'] + H_['low']) / 2), barrel=(P_['J'], 0, 0), top=(P_['REAR'], 0, P_['TOP']), magazine=W.MOUNTS['magazine'][0])
 # a socket in the frame, left, ahead of the slide stop: the line of light comes out of it and the number stands on that
 COUNTER = dict(look='Number on a Line', at=(3.42, 1.12 * K, -1.80 * K), size=.80, says='8', port=.30, why='a pistol has no flat an eye can read: one lamp socket in the black frame, and the light does the rest')
 # all six looks of the menu, measured on this gun: forge2/ammo_looks.py's PLACE, in the gun's own cm (arc: how far ahead, its size, how many marks). Looked at: ../tools/six.py
@@ -55,7 +59,7 @@ def front_blade():
 
 
 def body():
-    out = dict(slide=with_last(W.slide, lambda v: in_cm(v, Q.slot, P_)), bushing=W.bushing(), spring=W.spring(), barrel=with_last(W.barrel, lambda v: in_cm(v, Q.thread, P_['J'])), blade=front_blade(), extractor=W.extractor(), frame=with_last(W.frame, lambda v: in_cm(v, counters.cut, COUNTER)), dial=life(counters.dial(COUNTER, ROUGH[0])), tang=W.tang(),
+    out = dict(slide=with_last(W.slide, lambda v: in_cm(v, Q.slot, P_)), bushing=W.bushing(), spring=W.spring(), barrel=with_last(W.barrel, lambda v: in_cm(v, Q.thread, P_['J'])), blade=front_blade(), extractor=W.extractor(), frame=with_last(W.frame, lambda v: (in_cm(v, counters.cut, COUNTER), in_cm(v, Q.part, F_, H_))), dial=life(counters.dial(COUNTER, ROUGH[0])), tang=W.tang(),
                trigger=W.trigger(), hammer=W.hammer(), stop=W.stop(), button=W.button(), safety=W.safety(), gripl=W.grip(1), gripr=W.grip(-1), plate=W.plate(), screws=W.screws(), bigscrew=W.bigscrew(), magazine=W.magazine(), base=W.base())
     out['cbrass'], out['clead'] = W.round_at(W.BREECH + .03, 0, 0)
     for k, (y, z) in enumerate(W.ROUNDS, 1):
@@ -79,6 +83,12 @@ ALL = dict(
     barrel=(lambda: Q.tip(P_, W.MUZZLE * K), 'barrel', dict(tip=('steel', 5000)), {}),
     barrel_long=(lambda: Q.long_(P_), 'barrel', dict(tip=('steel', 14000)), {}),
     barrel_comp=(lambda: Q.comp(P_), 'barrel', dict(comp=('steel', 16000), compscrews=('steel', 1400)), {}),
+    front=(lambda: dict(strip=grown(with_last(W.frame, lambda v: in_cm(v, Q.split_front, F_)))), 'front', dict(strip=('blued', 2500)), {}),
+    front_grip=(lambda: Q.foregrip(F_), 'front', dict(strip=('blued', 2200), knuckle=('steel', 2200), leg=('steel', 9000), frontscrews=('steel', 1500)), {}),
+    front_weight=(lambda: Q.weight(F_), 'front', dict(strip=('steel', 7500), frontscrews=('steel', 600)), {}),
+    stock=(lambda: dict(heel=grown(with_last(W.frame, lambda v: in_cm(v, Q.split_heel, H_)))), 'stock', dict(heel=('blued', 2500)), {}),
+    stock_wire=(lambda: Q.wire(H_), 'stock', dict(shoe=('steel', 2600), rods=('steel', 3000), plate=('steel', 5000), stockscrews=('steel', 900)), {}),
+    stock_wood=(lambda: Q.paddle(H_), 'stock', dict(shoe=('steel', 2600), wood=('walnut', 14000), ferrule=('steel', 3500), plate=('steel', 5000), stockscrews=('steel', 1200)), {}),
     sight=(lambda: dict(sight=grown(rear()), whitebar=grown(W.whitebar())), 'top', dict(sight=('blued', 4500), whitebar=M_['whitebar']), {}),
     sight_ghost=(lambda: Q.ghost(P_), 'top', dict(sight=('blued', 6000), sightdots=('white_paint', 400)), {}),
     sight_dot=(lambda: Q.dot(P_), 'top', dict(sight=('blued', 8000), sightdots=('steel', 1200)), {}),
@@ -87,9 +97,9 @@ DIMS = dict(body=sections.DIM % ('m1911_forged', (0.0, 0.0, 0.0), dict(blade='si
 PANES = dict(sight_dot=lambda: Q.dotpane(P_))
 HID = ('cbrass', 'clead')
 _c = (4.4, 0, -5.4)
-CAMS = dict(hero=((.20, 1, .22), _c, 40, 0, .62), right=((-.24, -1, .26), _c, 40, 0, .62), back=((-1, .42, .50), (-3, 0, -1.6), 28, 0, .85))
+CAMS = dict(all=((.20, 1, .22), (-3.5, 0, -4.6), 66, 0, .50), hero=((.20, 1, .22), _c, 40, 0, .62), right=((-.24, -1, .26), _c, 40, 0, .62), back=((-1, .42, .50), (-3, 0, -1.6), 28, 0, .85))
 STAGE = 'dict(fstop=9,wall=48,exp=.80,nearer=1.2)'
-WHOLE = dict(whole_own=('barrel', 'sight'), whole_comp=('barrel_comp', 'sight_ghost', 'mag_long'), whole_long=('barrel_long', 'sight_dot'), whole_apart=())
+WHOLE = dict(whole_own=('barrel', 'front', 'stock', 'sight'), whole_comp=('barrel_comp', 'front_weight', 'stock_wire', 'sight_ghost', 'mag_long'), whole_long=('barrel_long', 'front_grip', 'stock_wood', 'sight_dot'), whole_apart=())
 
 if __name__ == '__main__':
     sections.run(globals())

@@ -118,7 +118,7 @@ def whole(G, name, low=False):
             Q[pre + 'count_v'], Q[pre + 'count_f'], spec[pre + 'count'] = v, f, ('steel', 0)
             go.append((pre + 'count', [0.0, 0.0, 0.0]))
         txt += look(G, n, a.min(0), a.max(0), pre) + '\nfor _k in list(MT):\n    if _k[:1]!="q" or not _k[1:2].isdigit():MT[%r+_k]=MT.pop(_k)\n' % pre
-    txt += "h=M('count');h.set(Base_Color=(.02,.30,.06),Roughness=.5,Emission_Color=(.10,1.0,.22),Emission_Strength=5.0);MT['q0_count']=h.m\nh=M('dial');h.set(Base_Color=(.0022,.0030,.0026),Metallic=0.0,Roughness=.09,Coat_Weight=.6,Coat_Roughness=.03);MT['q0_dial']=h.m\n"
+    txt += "h=M('count');h.set(Base_Color=(.02,.30,.06),Roughness=.5,Emission_Color=(.10,1.0,.22),Emission_Strength=1.5);MT['q0_count']=h.m\nh=M('dial');h.set(Base_Color=(.0022,.0030,.0026),Metallic=0.0,Roughness=.09,Coat_Weight=.6,Coat_Roughness=.03);MT['q0_dial']=h.m\n"
     txt += 'GO=%r\nHID=%r\ndef pose(shot):\n    bpy.context.scene.cycles.tile_size=8192      # in one go: a big picture in tiles is written to drive C: as it is made, and C: was full on 2026-12-24\n    for k,p in GO:\n        if k in bpy.data.objects:bpy.data.objects[k].location=p\n    for o in bpy.data.objects:\n        if o.name.split("_",1)[-1].split(".")[0] in HID:o.hide_render=True\n' % (go, G.get('HID', ()))
     np.savez(os.path.join(d, 'parts.npz'), **Q)
     json.dump(dict(parts=spec, pack='plain', sky='gun'), open(os.path.join(d, 'weapon.json'), 'w'))
@@ -129,7 +129,7 @@ def together(G, name):
     """The same folder with the game's copies in it and their pictures side by side: what is photographed on his card is what the game gets."""
     from PIL import Image
     d, Z, W, H = os.path.join(G['HERE'], name), {}, 6144, 3072
-    where = [(0, 0, .5, 1), (.5, 0, .25, .5), (.75, 0, .25, .5), (.5, .5, .25, .5), (.75, .5, .25, .5)]
+    where = [(0, 0, .5, 1), (.5, 0, .25, .5), (.75, 0, .25, .5), (.5, .5, .25, .5), (.75, .5, .125, .25), (.875, .5, .125, .25), (.75, .75, .125, .25)] if len(G['WHOLE'][name]) > 4 else [(0, 0, .5, 1), (.5, 0, .25, .5), (.75, 0, .25, .5), (.5, .5, .25, .5), (.75, .5, .25, .5)]
     out = dict(detail_n=Image.new('RGB', (W, H), (128, 128, 255)), bend=Image.new('L', (W, H), 128))
     for i, n in enumerate(('body',) + tuple(G['WHOLE'][name])):
         x, y, w, h = where[i]

@@ -28,6 +28,7 @@ def pebbled():
     h.set(Base_Color=c,Metallic=0.0,Roughness=h.add(h.rng(big,.42,.66,.50,.30),h.mul(g,.35)),Normal=h.bump(mid,.18,.004));return h.m
 MT['gripl']=MT['gripr']=pebbled()
 MT['tip']=bare('tip');MT['comp']=oiled('comp',1.4,1.1,.8);MT['compscrews']=bare('compscrews',None,.6);MT['sight']=MT['sights'];MT['sleeve']=MT['magazine']
+MT['strip']=MT['heel']=MT['frame'];MT['leg']=pebbled();MT['knuckle']=MT['shoe']=oiled('shoe',1.4,1.0,.6);MT['rods']=oiled('rods',1.3,1.1,.6);MT['plate']=oiled('plate',1.5,1.2,.7);MT['beak']=bare('beak',None,.8);MT['loop']=bare('loop',None,.8);MT['frontscrews']=MT['stockscrews']=bare('fscr',None,.6)
 _L={}
 for _k,_v in KINDS.items():
     if _k not in MT and _v in LIB:MT[_k]=_L.setdefault(_v,LIB[_v]())

@@ -28,13 +28,14 @@ def pebbled():
     h.set(Base_Color=c,Metallic=0.0,Roughness=h.add(h.rng(big,.42,.66,.50,.30),h.mul(g,.35)),Normal=h.bump(mid,.18,.004));return h.m
 MT['gripl']=MT['gripr']=pebbled()
 MT['tip']=bare('tip');MT['comp']=oiled('comp',1.4,1.1,.8);MT['compscrews']=bare('compscrews',None,.6);MT['sight']=MT['sights'];MT['sleeve']=MT['magazine']
+MT['strip']=MT['heel']=MT['frame'];MT['leg']=pebbled();MT['knuckle']=MT['shoe']=oiled('shoe',1.4,1.0,.6);MT['rods']=oiled('rods',1.3,1.1,.6);MT['plate']=oiled('plate',1.5,1.2,.7);MT['beak']=bare('beak',None,.8);MT['loop']=bare('loop',None,.8);MT['frontscrews']=MT['stockscrews']=bare('fscr',None,.6)
 _L={}
 for _k,_v in KINDS.items():
     if _k not in MT and _v in LIB:MT[_k]=_L.setdefault(_v,LIB[_v]())
 q=M('glass');q.set(Base_Color=(.10,.02,.01),Roughness=.04,Coat_Weight=1.0,Coat_Roughness=.02,Alpha=.18);MT['glass']=q.m
 q=M('cross');q.set(Base_Color=(.8,.03,.02),Emission_Color=(1.0,.06,.03),Emission_Strength=9.0);MT['cross']=q.m
 h=M('dial');n_=h.noise(9,4);h.set(Base_Color=(.0022,.0030,.0026),Metallic=0.0,Roughness=h.rng(n_,.4,.7,.07,.14),Coat_Weight=.6,Coat_Roughness=.03);MT['dial']=h.m;MT['rivets']=LIB['steel']()
-_c=(-0.65,-0.00,-2.14);_r=4.47
+_c=(-0.66,-0.00,-2.14);_r=4.48
 CAM=dict(hero=((-.35,1,.34),_c,_r*2.3,0,.5),back=((-.55,-1,.40),_c,_r*2.3,0,.5))
 STAGE=dict(fstop=9,wall=48,exp=1.0,nearer=1.2)
 _up=dict.fromkeys(('slide','sights','dots','reddots','extractor','loaded'),(0,0,40))
