@@ -1,0 +1,1 @@
+{"parts": {"cage": ["steel", 26000], "spine": ["steel", 500], "barrel1": ["steel", 2600], "barrel2": ["steel", 2600], "barrel3": ["steel", 2600]}, "pack": "plain", "sky": "gun", "same": {"barrel2": ["barrel1", [1, 0, 0, 0, -0.5, 0.8660254, 0, -0.8660254, -0.5], [0, 0, 0]], "barrel3": ["barrel1", [1, 0, 0, 0, -0.5, -0.8660254, 0, 0.8660254, -0.5], [0, 0, 0]]}}

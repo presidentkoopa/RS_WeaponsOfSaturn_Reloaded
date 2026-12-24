@@ -10,3 +10,10 @@ RIFLE = dict(PLUG=1.00, PLUG_L=.85, SHANK_R=1.22, SHANK=5.0, OUT=2.45, IN=1.50, 
 # The two pistols. The barrel ends in a thread a little way inside the slide's nose, and what screws on to it takes that end into itself: the same thread on both, NOSE from it to the slide's face.
 # The back sight sits in a slot across the slide, SLOT either way and DEEP. What goes round the foot of the magazine is made to each gun's own magazine.
 PISTOL = dict(THREAD=.70, THREAD_L=.80, OD=.79, NOSE=.62, SLOT=.46, DEEP=.19)
+
+# The Rotary Cannon, a class of its own. The barrels stand on a plate that turns: a hub PLUG across goes into it, three dowels round that at DOWEL. The front end is a band clamped round the housing's nose (IN across, BAND wide);
+# what stands behind it covers a flat face CAP across.
+ROTARY = dict(PLUG=1.55, PLUG_L=1.3, DOWEL=2.45, HUB=5.75, IN=6.05, BAND=5.6, CAP=5.0, FOOT_W=1.15, FOOT_L=4.6)
+
+# The Saturn V, a class of its own. The barrel's plug goes into the nose; the front end is a band round the nose (IN across, BAND wide); behind, a flat face CAP across; the sights stand on the same foot as everyone's.
+LAUNCHER = dict(PLUG=2.40, PLUG_L=1.7, OUT=4.15, IN=4.20, BAND=4.6, CAP=3.45, FOOT_W=1.15, FOOT_L=4.6)

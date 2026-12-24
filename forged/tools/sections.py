@@ -6,6 +6,7 @@ ALL: name -> (build, its joint in AT or None, {part: triangles}, {part: worth}).
 import json
 import math
 import os
+import re
 import shutil
 import sys
 
@@ -55,7 +56,11 @@ def dim(part, p):                                # what a place was worth on the
 
 def look(G, n, lo, hi, pre=''):
     r, c = np.linalg.norm(hi - lo) / 2, (lo + hi) / 2
-    return open(os.path.join(G['HERE'], 'look_all.py')).read().replace('@N@', n).replace('@P@', pre).replace('@R@', '%.2f' % r).replace('@C@', '%.2f,%.2f,%.2f' % tuple(c)).replace('@K@', repr({k: v[0] for k, v in G['ALL'][n][2].items() if isinstance(v, tuple)}))
+    t = open(os.path.join(G['HERE'], 'look_all.py')).read()
+    for q in re.findall(r'^#<.*$', t, re.M):                                 # "#< ../mp40/look_all.py": that gun's surfaces, to be used here too
+        u = open(os.path.join(G['HERE'], q[2:].strip())).read()
+        t = t.replace(q, u[u.index('\ndef ') + 1:u.index('\nif NAME')])
+    return t.replace('@N@', n).replace('@P@', pre).replace('@R@', '%.2f' % r).replace('@C@', '%.2f,%.2f,%.2f' % tuple(c)).replace('@K@', repr({k: v[0] for k, v in G['ALL'][n][2].items() if isinstance(v, tuple)}))
 
 
 def pieces(G, names, kw):
