@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import join, spline, turned  # noqa: E402
@@ -656,6 +657,7 @@ def _win(k):
 
 
 SAME = {'window%d' % k: _win(k) for k in range(2, NC + 1)}
+HUNG = hangs.titan()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(hull=26000, canopy=20000, post=1600, dial=400, screenbars=16, spine=9000, block=2600, slit=400, keystone=2200, cheek=4500, tread=11000, bolts=4200, stitches=900, lampblock=2200, lamps=400, pads=5500, grip=11000, guard=2000, trigger=1500, core=300, hoops=600, wheel=13000, **{'window%d' % k: 120 for k in range(1, NC + 1)})
 ALL = dict(
     body=(body, None, BODY, dict(core=.6, hoops=.6, window1=1.5), SAME),

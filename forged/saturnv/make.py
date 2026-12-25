@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import join, spline, turned  # noqa: E402
@@ -561,6 +562,7 @@ def pane():
 _I = [1, 0, 0, 0, 1, 0, 0, 0, 1]
 _to = lambda n, k: ['%s1' % n, _I, [0, seat(k - 1)[0] - seat(0)[0], seat(k - 1)[1] - seat(0)[1]]]
 SAME = {'%s%d' % (n, k): _to(n, k) for n in ('rocket', 'bright', 'band', 'nozzle') for k in range(2, N + 1)}
+HUNG = hangs.saturnv()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(breech=36000, nose=6500, dial=400, rods=700, clips=1800, lid=3500, hinge=300, chain=9000, chainbolt=400, cradle=4500, axle=500, lower=8000, grip=16000, guard=2000, trigger=1500, screws=2800, drum=26000,
             **{'rocket%d' % k: 520 for k in range(1, N + 1)}, **{'bright%d' % k: 200 for k in range(1, N + 1)}, **{'band%d' % k: 110 for k in range(1, N + 1)}, **{'nozzle%d' % k: 170 for k in range(1, N + 1)})
 ALL = dict(

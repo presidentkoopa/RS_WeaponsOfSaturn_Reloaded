@@ -27,6 +27,8 @@
 - **17:14: "save all hero showpiece renders for the readme": `heroes/`, one a gun, from the bake, at full size; it goes to his Saturn repo with the rest.** At the bake every gun gets one, and one with its other parts on.
 - **17:33, the Saturn V's rough picture in front of him: "GOOD GOD THAT IS AMAZING". Its look stays exactly as in that picture (`renders/2026-12-24/saturn_saturnv_rough.jpg`), the open rim of its drum too.**
 - **17:33: "when it comes to baking we will stop, commit, and push. give a handoff so that baking can be done locally by an agent on my computer."** So: every gun cut, committed, pushed; then `examples/saturn/HANDOFF_BAKE.md`. Nothing is baked from the cloud.
+- 19:02: a fresh README for his Saturn repo in the style of RSQ_VanillaDoomGuns, with the rough renders in the place of the final ones: `readme_pictures.py` fills `pictures/` there; after the bake, once more.
+- **19:14: "Pull main and read the top of the skill again ... The avatar goes in every set. Straps, cords, hoses, tags and chains are parts of their own."** `HANGS` in each make.py says what swings and where it is tied; the avatar goes in at packing (`python -m forge2.avatar`), before the one launch.
 - Joints: `tools/joints.py`. What every gun in sections shares: `tools/sections.py`. The first of this set: `mp40/make.py`.
 
 What the set shares, so that it is one set: round holes with fire or red shells behind them, black skin beaten back to bare steel, one iron repair a gun. What differs: each gun has its own black (crinkle paint, browned iron, ...), its own wood.
@@ -59,7 +61,7 @@ Then his `packcheck.py <pack>`: GOOD, LOOK or NO for each gun. It starts no engi
 | Chain Saw | `saw/`: body with its chain, 3 bars, 3 handles, 3 exhausts | | rough sent 18:25 | it eats nothing: no counter |
 | Knuckles | `knuckles/`: the band on the fist, 4 faces | | rough sent 18:25 | it eats nothing: no counter |
 
-**All twelve are cut (2026-12-24 18:30), 143 pieces, light copies and detail made. The bake is done on his PC by an agent there: `HANDOFF_BAKE.md`.**
+**All twelve are cut (2026-12-24 18:30), 143 pieces, light copies and detail made; what hangs on each is loose (20:05, `MOVES.md`). The bake is done on his PC by an agent there: `HANDOFF_BAKE.md`.**
 
 ## For the wiring, written down while it is fresh
 Everything is in each `make.py`, in the gun's own cm (x = 0 at the trigger): `AT` the joints, `EYE` the line of sight, `RACK`/`SLOT`/`HZ` the bolt's handle, `PORT` where brass comes out, `COUNTER` and `SIX` the ammo looks.

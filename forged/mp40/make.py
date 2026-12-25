@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import Vol, join, spline, turned  # noqa: E402
@@ -661,6 +662,7 @@ _K = range(1, N + 1)
 _I = [1, 0, 0, 0, 1, 0, 0, 0, 1]
 _to = lambda n, k, a: ['%s%d' % (n, a), _I, [0, ROUNDS[k - 1][0] - ROUNDS[a - 1][0], ROUNDS[k - 1][1] - ROUNDS[a - 1][1]]]
 SAME = {'%s%d' % (n, k): _to(n, k, 1 if k == 2 else 3) for n in ('brass', 'lead') for k in range(2, N + 1) if k != 3}      # the two on top are looked at in the hand and are rounder than those behind the holes
+HUNG = hangs.mp40()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(dial=600, rivets=700, tube=39000, lower=17000, staples=3200, well=9000, catch=2200, grip=13000, guard=2200, trigger=1500, bolt=5200, handle=2600, telescope=700, screws=4800, magazine=20000, foot=1800, follower=300, cbrass=520, clead=300,
             **{'brass%d' % k: 520 if k < 3 else 170 for k in _K}, **{'lead%d' % k: 300 if k < 3 else 110 for k in _K})
 PINS = dict(bead=300, pins=500)

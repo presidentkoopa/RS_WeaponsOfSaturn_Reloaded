@@ -19,17 +19,17 @@ The new set: every gun sculpted from Saturn's drawings, with barrels, front ends
 ```
 saturn (HEAD)
   beretta      14 pieces, light copy 14, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  coach        10 pieces, light copy 10, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  knuckles      5 pieces, light copy 5, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31. No barrels, stocks
+  coach        10 pieces, light copy 10, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  knuckles      5 pieces, light copy 5, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11. No barrels, stocks
   m1911        14 pieces, light copy 14, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  maschine     13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  mp40         13 pieces, light copy 13, baked 13, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  nova         13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  riot         12 pieces, light copy 12, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  rotary       13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  saturnv      13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  saw          10 pieces, light copy 10, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
-  titan        13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 18:31
+  maschine     13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  mp40         13 pieces, light copy 13, baked 13, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  nova         13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  riot         12 pieces, light copy 12, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  rotary       13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 19:38
+  saturnv      13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  saw          10 pieces, light copy 10, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
+  titan        13 pieces, light copy 13, baked 0, ammo counter PLANNED, wired no, last touched 12-24 20:11
 ```
 
 - `<gun>/make.py`: its shape, its joints, its ammo counter (`COUNTER`, `SIX`). `<gun>/look_all.py`: its surfaces. A folder a part: `low.npz` (the light copy the game gets), `detail_n.png`, `bend.png`.

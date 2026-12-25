@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import join, spline, turned  # noqa: E402
@@ -763,6 +764,7 @@ def _pipes(name, n=6, skip=()):
     return {'%s%d' % (name, k + 1): ['%s1' % name, [round(q, 7) for q in _rot(k, n)], [0, 0, 0]] for k in range(1, n) if k not in skip}
 
 
+HUNG = hangs.rotary()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(housing=42000, post=3000, bead=160, nosebolts=1500, dial=400, armature=12000, rotor=5000, tyre=6500, tyrebolt=120, frame=15000, grip=12000, guard=2000, trigger=1500, feeder=6500, star=2500, chute=5500, slats=2200, cable=2200, glands=700, screws=2600, ammobox=17000, latch=1500,
             cbrass=500, clead=240, **{'brass%d' % k: 500 for k in range(1, NBELT + 1)}, **{'lead%d' % k: 240 for k in range(1, NBELT + 1)}, **{'link%d' % k: 140 for k in range(1, NBELT + 1)}, **{'cap%d' % k: 200 for k in range(1, 21)})
 ALL = dict(

@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import join, spline, turned  # noqa: E402
@@ -798,6 +799,7 @@ def _to(n, k, a):
 
 _K = range(1, N + 1)
 SAME = {'%s%d' % (n, k): _to(n, k, 1 if k == 2 else 3) for n in ('brass', 'lead') for k in range(2, N + 1) if k != 3}
+HUNG = hangs.maschine()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(receiver=36000, bar=8000, barbolts=700, dial=500, lower=15000, patch=4200, well=8000, catch=1500, grip=15000, guard=2400, trigger=1500, lever=3000, bolt=4600, handle=3000, telescope=600, screws=4200, magazine=21000, foot=1800, follower=300, cbrass=560, clead=260,
             **{'brass%d' % k: 560 if k < 3 else 200 for k in _K}, **{'lead%d' % k: 260 if k < 3 else 110 for k in _K})
 PINS = dict(wedge=6500, post=200, pins=700)
@@ -822,7 +824,7 @@ INSIDE = dict(body=dict(receiver='np.hypot(y, z) < 1.66', magazine='(abs(y) < 1.
 PANES = dict(sight_dot=pane)
 HID = ('cbrass', 'clead', 'cglbrass')
 _c = (18.0, 0, -4.8)
-CAMS = dict(all=((.24, 1, .24), (19.0, 0, -5.4), 138, 0, .46), hero=((.24, 1, .24), (16.0, 0, -4.8), 112, 0, .46), right=((-.26, -1, .24), (16.0, 0, -4.8), 112, 0, .46), eye=((-1, .30, .46), (2.0, 0, -1.0), 72, 0, .60), close=((-.30, 1, .34), (4.0, 0, 0), 44, 0, .56), port=((.25, -1, .30), (20, 0, -1.5), 40, 0, .56))
+CAMS = dict(all=((.24, 1, .24), (19.0, 0, -5.4), 138, 0, .46), hero=((.24, 1, .24), (18.5, 0, -4.8), 126, 0, .46), right=((-.26, -1, .24), (16.0, 0, -4.8), 112, 0, .46), eye=((-1, .30, .46), (2.0, 0, -1.0), 72, 0, .60), close=((-.30, 1, .34), (4.0, 0, 0), 44, 0, .56), port=((.25, -1, .30), (20, 0, -1.5), 40, 0, .56))
 STAGE = 'dict(fstop=16,wall=90,exp=1.15)'
 WHOLE = dict(whole_own=('barrel', 'front', 'stock', 'sight'), whole_short=('barrel_short', 'front_grip', 'stock_none', 'sight_dot'), whole_long=('barrel_long', 'front_plain', 'stock_bones', 'sight_scope'))
 

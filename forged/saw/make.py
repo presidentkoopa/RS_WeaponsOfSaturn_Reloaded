@@ -22,6 +22,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import join, spline, turned  # noqa: E402
@@ -555,6 +556,7 @@ def _same(i):
 
 
 SAME = {'link%d' % i: _same(i) for i in range(2, LINKS)}
+HUNG = hangs.saw()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(casing=30000, panel=6500, pscrews=1800, engine=6000, guide=700, dogs=2600, handle=17000, trigger=1600, collar=500, button=500, starter=3000, pull=4500, cord=4600, tank=1800, fuel=400, cap=2600, spanner=6500, nuts=2400, **{'link%d' % i: 820 for i in range(LINKS)})
 ALL = dict(
     body=(body, None, BODY, dict(engine=.55, cord=.8, guide=.5, link0=1.3, link1=1.3), SAME),

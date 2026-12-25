@@ -22,6 +22,7 @@ from scipy import ndimage as nd
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import Vol, join, spline, turned  # noqa: E402
@@ -270,6 +271,7 @@ def front_bull():
 
 # ================================================================
 SAME = {}
+HUNG = hangs.knuckles((.37, 1.90, -4.42))                     # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(iron=60000, walnut=1200, pins=600, staples=600, blood1=6000, blood2=11000, blood3=17000, dry1=6000, dry2=11000, dry3=17000, hot=9000)
 ALL = dict(
     body=(body, None, BODY, dict(blood1=.85, blood2=.85, blood3=.85, dry1=.75, dry2=.75, dry3=.75, hot=.7)),
@@ -292,7 +294,7 @@ def dim(part, p):                                # the insides of the rings are 
 """ % ALL['body'][3])
 HID = ('blood1', 'blood2', 'blood3', 'dry1', 'dry2', 'dry3', 'hot')
 _c = (1.2, 1.9, -1.0)
-CAMS = dict(all=((.9, -1, .45), _c, 21.0, 0, .5), hero=((.75, -1, .50), (1.6, 1.9, -1.0), 16.5, 0, .5), right=((1, .35, .30), _c, 16.5, 0, .5), eye=((-.55, -1, .55), _c, 16.0, 0, .56), close=((.4, -1, .30), _c, 9.0, 0, .56))
+CAMS = dict(all=((.9, -1, .45), (1.6, 1.9, -2.2), 24.0, 0, .5), hero=((.75, -1, .50), (1.6, 1.9, -1.9), 23.0, 0, .5), right=((1, .35, .30), _c, 16.5, 0, .5), eye=((-.55, -1, .55), _c, 16.0, 0, .56), close=((.4, -1, .30), _c, 9.0, 0, .56))
 STAGE = 'dict(fstop=16,wall=40,exp=1.15)'
 WHOLE = dict(whole_own=('front',), whole_hammer=('front_hammer',), whole_cleaver=('front_cleaver',), whole_bull=('front_bull',))
 

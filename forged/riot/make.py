@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import Vol, join, spline, turned  # noqa: E402
@@ -424,6 +425,7 @@ def sight_ghost():
 # ================================================================
 _K = range(1, W.N + 1)
 M_ = W.MADE
+HUNG = hangs.riot()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(dial=('steel', 600), rivets=('steel', 700), wrist=('walnut', 12000), heel=('steel', 5000), spinef=('blued', 3600), spinebolts=('steel', 900), strap=M_['strap'], strapbolts=M_['strapbolts'], bars=('steel', 6000),
             **{k: M_[k] for k in ('receiver', 'guard', 'trigger', 'tube', 'bolt', 'lifter', 'follower', 'spring', 'sbrass', 'shull', 'hbrass', 'hred', 'mbrass', 'mred')}, screws=('steel', 5600), **{k + str(i): M_[k + str(i)] for k in ('brass', 'red') for i in _K})
 BAR = dict(barrel=('steel', 5000), shield=M_['shield'], bands=M_['bands'], bulb=M_['bulb'], bead=('brass', 700), yokebolts=('steel', 1000))
@@ -457,7 +459,7 @@ def dim(part, p):
 DIMS = {n: _D % (tuple(float(v) for v in AT[ALL[n][1]]) if ALL[n][1] else (0.0, 0.0, 0.0), dict(wrist='wood', spinef='spine', ringed='pump', cbrass='brass', cred='red')) for n in ALL}
 HID = ('hbrass', 'hred', 'mbrass', 'mred', 'spring')
 _c = (14.5, 0, -3.6)
-CAMS = dict(hero=((-.22, -1, .26), _c, 88, 0, .36), left=((.26, 1, .26), _c, 88, 0, .36), long=((-.22, -1, .26), (19, 0, -3.6), 102, 0, .36), longl=((.26, 1, .26), (19, 0, -3.6), 102, 0, .36), eye=((-.96, .16, .34), (8, 0, 0), 84, 0, .80), butt=((-.36, 1, .42), (-14, 0, -6), 56, 0, .62),
+CAMS = dict(all=((.26, 1, .26), (19, 0, -3.6), 108, 0, .36), right=((-.22, -1, .26), _c, 88, 0, .36), hero=((-.22, -1, .26), _c, 88, 0, .36), left=((.26, 1, .26), _c, 88, 0, .36), long=((-.22, -1, .26), (19, 0, -3.6), 102, 0, .36), longl=((.26, 1, .26), (19, 0, -3.6), 102, 0, .36), eye=((-.96, .16, .34), (8, 0, 0), 84, 0, .80), butt=((-.36, 1, .42), (-14, 0, -6), 56, 0, .62),
             muzzle=((.80, -1, .34), (52, 0, -1.0), 40, 0, .70))
 STAGE = 'dict(fstop=9,wall=95,exp=1.0)'
 WHOLE = dict(whole_own=('barrel', 'front', 'stock', 'sight'), whole_duck=('barrel_duck', 'front_ringed', 'stock_none', 'sight_ghost'), whole_long=('barrel_long', 'front', 'stock_cuff', 'sight'), whole_apart=())

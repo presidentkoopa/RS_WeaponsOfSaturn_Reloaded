@@ -60,6 +60,8 @@ def look(G, n, lo, hi, pre=''):
     for q in re.findall(r'^#<.*$', t, re.M):                                 # "#< ../mp40/look_all.py": that gun's surfaces, to be used here too
         u = open(os.path.join(G['HERE'], q[2:].strip())).read()
         t = t.replace(q, u[u.index('\ndef ') + 1:u.index('\nif NAME')])
+    if n == 'body' and G.get('HUNG') and G['HUNG'].look:                      # what hangs on it (tools/hangs.py): its surfaces last
+        t += '\n' + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'look_hangs.py')).read() + ';'.join("MT[%r]=%s(%r).m" % (k, v, k) for k, v in G['HUNG'].look.items()) + '\n'
     return t.replace('@N@', n).replace('@P@', pre).replace('@R@', '%.2f' % r).replace('@C@', '%.2f,%.2f,%.2f' % tuple(c)).replace('@K@', repr({k: v[0] for k, v in G['ALL'][n][2].items() if isinstance(v, tuple)}))
 
 
@@ -71,6 +73,8 @@ def pieces(G, names, kw):
         os.makedirs(d, exist_ok=True)
         build, joint, made, worth, *same = G['ALL'][n]
         Q = build()
+        if n == 'body' and G.get('HUNG'):                                # what hangs on it: parts of their own (tools/hangs.py)
+            Q, made = dict(Q, **G['HUNG'].parts()), dict(made, **G['HUNG'].made)
         if joint:
             Q = {k: ((q[0] - np.array(G['AT'][joint])).astype(np.float32), *q[1:]) for k, q in Q.items()}
         assert set(Q) == set(made), set(Q) ^ set(made)

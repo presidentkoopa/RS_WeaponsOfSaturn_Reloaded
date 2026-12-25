@@ -16,6 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import Vol, join, spline, turned  # noqa: E402
@@ -328,6 +329,7 @@ def stock_steel():
 
 # ================================================================
 M_ = W.MADE
+HUNG = hangs.coach()                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = {k: M_[k] for k in ('stock', 'tang', 'action', 'eyes', 'face', 'firing', 'guard', 'trigger', 'lump', 'cup', 'pivot', 'hbrass1', 'hred1', 'hbrass2', 'hred2', 'mbrass1', 'mred1', 'mbrass2', 'mred2')}
 BODY.update(dial=('steel', 600), rivets=('steel', 700), shoe=('steel', 3600), blockl=('blued', 14000), blockr=('blued', 14000), rib=('blued', 9000), screws=('steel', 6500), lumpscrews=('steel', 2600))
 PAIR = dict(barrell=('blued', 24000), barrelr=('blued', 24000), rib=('blued', 11000), bead=M_['bead'], underrib=M_['underrib'], band=M_['band'], bandscrew=('steel', 1300))
@@ -345,7 +347,7 @@ ALL = dict(
 DIMS = {n: sections.DIM % ('coach_forged', tuple(float(v) for v in AT[ALL[n][1]]) if ALL[n][1] else (0.0, 0.0, 0.0), dict(blockl='barrell', blockr='barrelr', iron='forend', cord='forend')) for n in ALL}
 HID = ('hbrass1', 'hred1', 'hbrass2', 'hred2')
 _c = (11.5, 0, -3.4)
-CAMS = dict(hero=((-.24, -1, .30), _c, 74, 0, .42), left=((.26, 1, .28), _c, 74, 0, .42), long=((-.24, -1, .30), (17.5, 0, -3.4), 92, 0, .42), longl=((.26, 1, .28), (8.0, 0, -4.4), 108, 0, .42), eye=((-.96, .16, .40), (8, 0, 0), 70, 0, .80))
+CAMS = dict(all=((.26, 1, .28), (8.0, 0, -4.4), 108, 0, .42), right=((-.24, -1, .30), _c, 74, 0, .42), hero=((-.24, -1, .30), _c, 74, 0, .42), left=((.26, 1, .28), _c, 74, 0, .42), long=((-.24, -1, .30), (17.5, 0, -3.4), 92, 0, .42), longl=((.26, 1, .28), (8.0, 0, -4.4), 108, 0, .42), eye=((-.96, .16, .40), (8, 0, 0), 70, 0, .80))
 STAGE = 'dict(fstop=9,wall=95,exp=.98)'
 WHOLE = dict(whole_own=('barrel', 'front', 'stock'), whole_bells=('barrel_bells', 'front_cord', 'stock_studs'), whole_long=('barrel_long', 'front_iron', 'stock_steel'), whole_apart=())
 

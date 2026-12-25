@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import counters  # noqa: E402
+import hangs  # noqa: E402
 import sections  # noqa: E402
 from forge2.forged.kit import bin as B  # noqa: E402
 from forge2.forged.kit.solids import join, spline, turned  # noqa: E402
@@ -561,6 +562,7 @@ def pane():
 
 # ================================================================
 SAME = {'pip%d' % k: ['pip1', [1, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, .665 * (k - 1)]] for k in range(2, NC + 1)}
+HUNG = hangs.nova(MX)                                        # what swings, and where it is tied: HUNG.sways is for the set file
 BODY = dict(receiver=26000, dial=400, lamps=1400, blades=9000, core=200, coil=1400, lower=9000, grip=13000, guard=1800, trigger=1500, tailblock=1800, taillamp=300, screws=2800, cell=6500, contacts=300, **{'pip%d' % k: 320 for k in range(1, NC + 1)})
 PO = dict(post=1500)
 ALL = dict(

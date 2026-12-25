@@ -91,6 +91,7 @@
 **Coming with the new guns:**
 
 - **Every gun comes apart.** Barrels, front ends, stocks and sights to swap.
+- **What hangs, swings.** Slings, chains, hoses, tags, a rag.
 - **Six ammo displays**, built into the metal.
 - **4K or 1K textures.**
 
