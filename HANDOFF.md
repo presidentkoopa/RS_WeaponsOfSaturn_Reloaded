@@ -1,6 +1,6 @@
 # WoS_Reloaded handoff (2026-12-17)
 
-**The new, forged set is begun in `forged/` (2026-12-24): read `forged/README.md`. It waits for the owner's test rifle. Below is the old set.**
+**The new, forged set is in `forged/`: read `forged/README.md`. The front page (`README.md`) is for it; its pictures (`pictures/`) are filled by `readme_pictures.py` in RS_Forge2, `examples/saturn/`. Below is the old set, 1.3.3; its manual is `docs/MANUAL_1.3.md`.**
 
 ## UNDONE (next session, 2026-12-17 05:00; owner's order: GNRC, WoS, then the rest)
 - 1.3.3 (2026-12-21, owner: carte blanche to polish the sets; rig launches authorized): pk3/WoS_Reloaded_1.3.3.pk3,
