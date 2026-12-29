@@ -134,12 +134,13 @@
 - **Beretta and 1911:** work the slide when the gun ran dry. Put your other hand round the grip to steady it.
 - **MP40 and Maschine Rifle:** your hand takes the charging handle and rides it back.
 - **Riot Gun:** eight shells, one at a time. Pump it after every shot, or jerk the gun down and up.
-- **Coach Gun:** it breaks open. Two shells, and shut.
+- **Coach Gun:** it breaks open. Two shells, and shut. The trigger fires one barrel, alt fire both.
 - **Saturn V:** rockets go into the drum one by one. There is room for twelve.
-- **Maschine Rifle:** alt fire is the grenade launcher under the barrel. With the scope on, look through the glass.
+- **Grenade launcher, under the Maschine Rifle:** alt fire shoots it. One round, then you load it. Hold the gun with both hands, hold the other hand’s trigger and push the tube forward. The empty case drops out. Take a round, push it in, pull the tube shut. It uses rockets.
+- **Scope, on the Maschine Rifle:** look through the glass.
 - **Chain Saw:** pull the cord to start it, or just pull the trigger.
 - **Knuckles:** swing your fist.
-- **Quick reload:** point a gun at the floor and pull its trigger.
+- **Quick reload:** point a gun at the floor and pull its trigger, or flick it down. It loads the grenade launcher too.
 - **Parts:** hold the gun up to your face and turn it. Circles show what comes off. Squeeze one to change it. You have every part from the start.
 - **Two guns:** one in each hand, any of them.
 
@@ -149,8 +150,8 @@
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.18, in 1K and in 4K</td></tr>
-<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td>Version 2.15.9, in 1K, with the weapon wheel inside</td></tr>
+<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.19, in 1K and in 4K</td></tr>
+<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td>Version 2.15.10, in 1K, with the weapon wheel inside</td></tr>
 </table>
 
 <details>
