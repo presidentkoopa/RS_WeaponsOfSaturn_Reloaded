@@ -6,10 +6,10 @@
 
 <p align="center">Twelve weapons for plain Doom 2. Every one of them changes its parts.</p>
 
-<p align="center"><a href="#parts"><b>Parts</b></a> &middot; <a href="#counters"><b>Ammo counters</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
+<p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#counters"><b>Ammo counters</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
 <p align="center">
-<img src="docs/page/first_saturn.webp" alt="The Nova Rifle changes its blue barrel" width="100%">
+<img src="docs/page/first_saturn.webp" alt="The Saturn V changes: a ribbed trumpet of a barrel with a long sight, then a stubby square one with a red dot" width="100%">
 </p>
 
 <p align="center">
@@ -18,25 +18,52 @@
 
 <br>
 
+<a name="ingame"></a>
+<p align="center"><img src="docs/page/h_ingame.png" alt="In the game" height="62"></p>
+
+<p align="center">
+<img src="docs/page/ig_sa_rotaries.jpg" alt="In the game: a Rotary Cannon in each hand, red hoses on their backs, brass rounds in their boxes" width="100%">
+</p>
+
+<p align="center">
+<img src="docs/page/ig_sa_nova.jpg" alt="In the game: both hands on the Nova Rifle, 60 on its screen, two brass blocks for a sight" width="49.4%">
+<img src="docs/page/ig_sa_mp40.jpg" alt="In the game: both hands on the MP40, 33 on its counter" width="49.4%">
+</p>
+
+<p align="center">
+<img src="docs/page/ig_sa_saturnv.jpg" alt="In the game: the Saturn V held in both hands, a chain across its lid, a long black sight on top" width="100%">
+</p>
+
+<p align="center">
+<img src="docs/page/ig_sa_maschine.jpg" alt="In the game: the Maschine Rifle with its scope, 31 on its counter" width="49.4%">
+<img src="docs/page/ig_sa_coach.jpg" alt="In the game: looking down the two brown barrels of the Coach Gun" width="49.4%">
+</p>
+
+<p align="center">
+<img src="docs/page/ig_sa_titans.jpg" alt="In the game: a Titan in each hand, nose to nose, a chain hanging from each" width="100%">
+</p>
+
+<br>
+
 <a name="parts"></a>
 <p align="center"><img src="docs/page/h_parts.png" alt="Parts" height="62"></p>
 
 <p align="center">
-<img src="docs/page/sw_sa_saturnv.webp" alt="The Saturn V changes: its ribbed trumpet of a barrel, a long pierced one, a stubby square one with a red coil" width="100%">
+<img src="docs/page/sw_sa_rotary.webp" alt="The Rotary Cannon changes: six caged barrels, six long black ones, then a tube sight on top" width="100%">
 </p>
 
 <p align="center">
-<img src="docs/page/sw_sa_rotary.webp" alt="The Rotary Cannon changes its barrels and stock" width="49.4%">
-<img src="docs/page/sw_sa_titan.webp" alt="The Titan changes its muzzle: a long coil, then claws" width="49.4%">
+<img src="docs/page/sw_sa_saw.webp" alt="The Chain Saw changes its bar: a plain one, then one with seven round holes" width="49.4%">
+<img src="docs/page/sw_sa_titan.webp" alt="The Titan changes its sight: an iron crest, then a red dot in a tube" width="49.4%">
 </p>
 
 <p align="center">
-<img src="docs/page/sw_sa_saw.webp" alt="The Chain Saw changes its bar and handle" width="100%">
+<img src="docs/page/sw_sa_maschine.webp" alt="The Maschine Rifle changes its sight: a carrying arch, then a fat scope" width="100%">
 </p>
 
 <p align="center">
-<img src="docs/page/sw_sa_maschine.webp" alt="The Maschine Rifle changes its parts" width="49.4%">
-<img src="docs/page/sw_sa_knuckles.webp" alt="The Knuckles change: bull horns, a cleaver, a row of teeth, a long spike" width="49.4%">
+<img src="docs/page/sw_sa_riot.webp" alt="The Riot Gun changes: a wooden stock, a longer barrel, then no stock" width="49.4%">
+<img src="docs/page/sw_sa_coach.webp" alt="The Coach Gun changes: short barrels, long barrels, then a steel stock as well" width="49.4%">
 </p>
 
 <br>
@@ -100,15 +127,21 @@
 
 <p align="center">
 <img src="docs/page/sa_n_saw.jpg" alt="The Chain Saw from where you hold it: a bent steel handle and a red button" width="49.4%">
-<img src="docs/page/sw_sa_coach.webp" alt="The Coach Gun changes its barrels and stock" width="49.4%">
+<img src="docs/page/sw_sa_knuckles.webp" alt="The Knuckles change: a long spike, then a row of teeth" width="49.4%">
 </p>
 
-- **Chain Saw:** take the cord and pull it to start.
+- **Beretta, 1911, MP40, Maschine Rifle, Rotary Cannon, Nova Rifle, Titan:** pull the magazine out, take a new one with your free hand, push it in.
+- **Beretta and 1911:** work the slide when the gun ran dry. Put your other hand round the grip to steady it.
+- **MP40 and Maschine Rifle:** your hand takes the charging handle and rides it back.
+- **Riot Gun:** eight shells, one at a time. Pump it after every shot, or jerk the gun down and up.
 - **Coach Gun:** it breaks open. Two shells, and shut.
 - **Saturn V:** rockets go into the drum one by one. There is room for twelve.
-- **MP40 and Maschine Rifle:** your hand takes the charging handle and rides it back.
-- **Riot Gun:** pump it after every shot.
-- **Knuckles:** no reload.
+- **Maschine Rifle:** alt fire is the grenade launcher under the barrel. With the scope on, look through the glass.
+- **Chain Saw:** pull the cord to start it, or just pull the trigger.
+- **Knuckles:** swing your fist.
+- **Quick reload:** point a gun at the floor and pull its trigger.
+- **Parts:** hold the gun up to your face and turn it. Circles show what comes off. Squeeze one to change it. You have every part from the start.
+- **Two guns:** one in each hand, any of them.
 
 <br>
 
@@ -116,25 +149,22 @@
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>Weapons of Saturn</b></td><td>Plays. All twelve weapons, version 2.15.4</td></tr>
+<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.18, in 1K and in 4K</td></tr>
+<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td>Version 2.15.9, in 1K, with the weapon wheel inside</td></tr>
 </table>
 
 <details>
-<summary><b>The other five guns</b></summary>
+<summary><b>The other guns</b></summary>
 <br>
 
 <p align="center">
-<img src="docs/page/sw_sa_nova.webp" alt="The Nova Rifle changes its barrel: a long blue one, a glass coil, the plain one" width="100%">
+<img src="docs/page/sw_sa_nova.webp" alt="The Nova Rifle changes its sight: two brass blocks, then a flat glass" width="49.4%">
+<img src="docs/page/sw_sa_mp40.webp" alt="The MP40 changes its sight: a small leaf, then a red dot in a tube" width="49.4%">
 </p>
 
 <p align="center">
-<img src="docs/page/sw_sa_riot.webp" alt="The Riot Gun changes its barrel and stock" width="49.4%">
-<img src="docs/page/sw_sa_m1911.webp" alt="The 1911 changes: a wooden shoulder stock, none, then a wire one" width="49.4%">
-</p>
-
-<p align="center">
-<img src="docs/page/sw_sa_beretta.webp" alt="The Beretta changes: a wire stock and a front grip, none, then a short light" width="49.4%">
-<img src="docs/page/sw_sa_mp40.webp" alt="The MP40 changes: long, short, with and without its stock" width="49.4%">
+<img src="docs/page/sw_sa_m1911.webp" alt="The 1911 changes its sight: bare steel, then a small glass" width="49.4%">
+<img src="docs/page/sw_sa_beretta.webp" alt="The Beretta changes its sight: plain, then a small glass" width="49.4%">
 </p>
 
 </details>
@@ -143,8 +173,10 @@
 <summary><b>What it needs</b></summary>
 <br>
 
-- [QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom) and your own Doom 2. That is all: this set stands on plain Doom, and Weapons of Saturn itself is not needed.
-- Your body, [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar), is inside.
+- **Your own Doom 2.** This set stands on plain Doom: Weapons of Saturn itself is not needed.
+- **RS Engine or QuestZDoom.** There is a version for each, and they are not the same file. RS Engine is PresidentKoopa’s own VR engine, which is not public. The other is for [QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom).
+- **No body is inside.** RS Engine has its own. On QuestZDoom you see the hands. For a whole body add [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after this set, and the small file that joins the two last of all.
+- **The weapon wheel** is inside the QuestZDoom version already. Do not load RSQ Wheel beside it.
 
 </details>
 
@@ -164,6 +196,7 @@ And in this set:
 - **Effects:** pictures and sounds from PresidentKoopa’s RS_CombatFX and RS_Ballistics libraries. Every sound is a recording.
 - **The hands:** RSQ Avatar’s. They are id Software’s Doom Slayer in Praetor armor, out of a Source player model whose folder names its porter as pechenko_121.
 - **The ammo figures** are drawn after the JFO font (JDUI by Zedas, edit by Blackmore1014), Ermac’s holo digits, and Roboto Condensed (Google, Apache 2.0).
+- **The weapon wheel** in the QuestZDoom version is RSQ Wheel, by PresidentKoopa. Its plates and digits are drawn from Ermac’s Force Unleashed holo art. Its letters come from ijon’s Dakka, whose credits name Blue Shadow and Jimmy. It stands on QuestZDoom’s two-hand scripts, by Emawind and Team Beef.
 - **Forge²,** which sculpts and paints them: [MIT](https://github.com/presidentkoopa/RS_Forge2/blob/main/LICENSE).
 - Directed by PresidentKoopa. Modelled and coded by Claude.
 
