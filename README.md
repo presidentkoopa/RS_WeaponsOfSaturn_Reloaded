@@ -6,6 +6,8 @@
 
 <p align="center">Twelve weapons for plain Doom 2. Every one of them changes its parts.</p>
 
+<p align="center"><b>Download:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.15.10_QuestZDoom.pk3"><b>2.15.10</b></a> &middot; RS Engine 2.19 <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_4K.pk3"><b>4K</b></a></p>
+
 <p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#counters"><b>Ammo counters</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
 <p align="center">
@@ -150,8 +152,8 @@
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.19, in 1K and in 4K</td></tr>
-<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td>Version 2.15.10, in 1K, with the weapon wheel inside</td></tr>
+<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.19: <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_4K.pk3">4K</a></td></tr>
+<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td><a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.15.10_QuestZDoom.pk3">Version 2.15.10</a>, in 1K, with the weapon wheel inside</td></tr>
 </table>
 
 <details>
@@ -176,7 +178,7 @@
 
 - **Your own Doom 2.** This set stands on plain Doom: Weapons of Saturn itself is not needed.
 - **RS Engine or QuestZDoom.** There is a version for each, and they are not the same file. RS Engine is PresidentKoopa’s own VR engine, which is not public. The other is for [QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom).
-- **No body is inside.** RS Engine has its own. On QuestZDoom you see the hands. For a whole body add [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after this set, and the small file that joins the two last of all.
+- **No body is inside.** RS Engine has its own. On QuestZDoom you see the hands. For a whole body add [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after this set, and <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Saturn_RSQ_Avatar_Link.pk3">the small file that joins the two</a> last of all.
 - **The weapon wheel** is inside the QuestZDoom version already. Do not load RSQ Wheel beside it.
 
 </details>
