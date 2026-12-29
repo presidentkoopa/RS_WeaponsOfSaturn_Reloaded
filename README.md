@@ -178,7 +178,7 @@
 
 - **Your own Doom 2.** This set stands on plain Doom: Weapons of Saturn itself is not needed.
 - **RS Engine or QuestZDoom.** There is a version for each, and they are not the same file. RS Engine is PresidentKoopa’s own VR engine, which is not public. The other is for [QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom).
-- **No body is inside.** RS Engine has its own. On QuestZDoom you see the hands. For a whole body add [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after this set, and <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Saturn_RSQ_Avatar_Link.pk3">the small file that joins the two</a> last of all.
+- **No body is inside.** RS Engine has its own. On QuestZDoom you see the hands. For a whole body load [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after this set.
 - **The weapon wheel** is inside the QuestZDoom version already. Do not load RSQ Wheel beside it.
 
 </details>
