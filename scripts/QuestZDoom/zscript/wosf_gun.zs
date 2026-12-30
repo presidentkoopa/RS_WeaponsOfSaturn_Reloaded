@@ -45,6 +45,8 @@ class WOSF_Gun : Weapon abstract
 
 	// ---- how it is now
 	int rounds, empties; bool chamber, magIn, full, loaded, spent, locked;
+	int handful;                     // a gun fed one by one: how many the hand takes, and puts in at a touch (0: the setting Shells Per Insert)
+	bool drumSwaps, drumOut; Name drumKind; Vector3 bayAt, drumHeld; double drumBy, drumWas;      // its whole cylinder comes out and another goes in: DrumWork
 	int phase, clock;                // clock: the rounds in the magazine (or the shells) in the hand, or tics
 	double magOut, magWas, rack, rackWas, bolt, boltWas, kick, kickWas, grabAt;
 	int sinceShot, counts; double slideIn, slideWas;               // counts: how many rounds its model can show, one by one
@@ -476,7 +478,7 @@ class WOSF_Gun : Weapon abstract
 		if (sel != 0 && !SelGood(sel)) SetSel(0);            // what that kind wants was taken off
 		if (modes == SINGLE && sel < 2) full = classic;      // with no reloading a held trigger goes on shooting, as in Doom
 		int how = WOSF_At.Opt(p, "rl_" .. grip, 1) ? WOSF_At.Opt(p, "reload", 0) : 2;      // 0 by hand, 1 the button does it, 2 none; each gun has its own switch
-		slideWas = slideIn; slideIn = max(0, slideIn - 0.2);
+		slideWas = slideIn; slideIn = max(0, slideIn - 0.2); drumWas = drumBy; drumBy = max(0, drumBy - 0.125); if (drumOut && Direct()) drumOut = false;
 		SetDirect(how == 2);
 		recoil = (WOSF_At.Opt(p, "kick", 1) ? WOSF_At.OptF(p, "recoil", 1) : 0) * fKick * (shouldered ? 0.6 : cupped ? 0.7 : 1); assist = clamp(WOSF_At.OptF(p, "assist", 1.5), 0.5, 3.0);
 		bool both = (fh || og) && WOSF_At.Good(p, side) && WOSF_At.Good(p, 1 - side), byHand = both && (how == 0 || (loading == BELT && fh));
@@ -917,8 +919,64 @@ class WOSF_Gun : Weapon abstract
 			break;
 		}
 	}
+	// A CYLINDER THAT IS SWAPPED WHOLE (the owner, 2026-12-30). Reload, the flick or the trigger at the floor drop it, with what is left in it. With a free hand there the next one is that hand's to bring, all of it at
+	// once; with the gesture, a gun in each hand, or Reload again, it comes by itself. While it is in, a hand from the belt still puts single rounds in (handful)
+	bool DrumWork(PlayerPawn p, bool byHand, bool press, bool relPress, bool off, Vector3 hand)
+	{
+		if (phase == IDLE && relPress && Any() && (drumOut || rounds < Cap() || !chamber))
+		{
+			bool his = byHand && byButton && !drumOut;
+			if (!drumOut) DrumFalls(p);
+			if (!his) { phase = BYSELF; clock = 0; }
+			return true;
+		}
+		if (!drumOut) return false;
+		if (phase == IDLE)
+		{
+			if (byHand && press && !racking && AtPouch(p, hand))
+			{
+				clock = Take(clipSize);
+				if (clock > 0) { phase = CARRY; away = true; Say(p, "magup", 0.9); WOSF_At.Buzz(p, 1 - side, 0.6, 3); }
+			}
+		}
+		else if (phase == CARRY)
+		{
+			if (!byHand || !off) { GiveBack(clock); clock = 0; phase = IDLE; return true; }
+			double near = min(HeldNear(p, wellAt), (InMe(p, WOSF_At.At(p, 1 - side, drumHeld)) - bayAt).Length() - 4);
+			if (near > PORT_AWAY * assist) away = true;
+			else if (near < PORT_NEAR * assist && away) { int n = clock; clock = 0; DrumGoesIn(p, n, 0.6); WOSF_At.Buzz(p, 1 - side, 0.9, 4); }
+		}
+		else if (phase == BYSELF)
+		{
+			clock++;
+			if (clock == 6) Say(p, "magup", 0.8);
+			if (clock >= 18) { clock = 0; DrumGoesIn(p, Take(clipSize), 1); }
+		}
+		return true;
+	}
+	void DrumGoesIn(PlayerPawn p, int n, double from)
+	{
+		rounds = n; chamber = false; spent = false; drumOut = false; phase = IDLE; drumBy = drumWas = from;
+		Feed1(); if (chambers > 0) { turnGoal = 360.0 / chambers * (counts - Shown()); turn = turnWas = turnGoal; turnBy = 0; }
+		Say(p, "magin"); WOSF_At.Buzz(p, side, 0.9, 4);
+	}
+	void DrumFalls(PlayerPawn p)
+	{
+		int n = rounds + (chamber ? 1 : 0);
+		rounds = 0; chamber = false; spent = false; drumOut = true;
+		if (WOSF_At.Opt(p, "keepammo", 1) == 0 || Spare() < clipSize) { GiveBack(n); n = 0; }
+		if (Endless()) n = 0;
+		Say(p, "magout"); WOSF_At.Buzz(p, side, 0.7, 4);
+		class<Actor> c = drumKind; let m = c ? Actor.Spawn(c, WOSF_At.At(p, side, bayAt), NO_REPLACE) : null; if (!m) return;
+		m.frame = clipSize - clamp(n, 0, clipSize); m.angle = p.angle; m.target = p;
+		let dm = WOSF_DroppedMag(m); if (dm) { dm.left = n * Unit(); dm.full = clipSize * Unit(); dm.kind = feed; }
+		m.vel = p.vel + (frandom(-0.4, 0.4), frandom(-0.4, 0.4), -1.0);
+	}
+	// what the free hand holds is more than the one round of its usual picture: 1, 2, 3 for two, three, four of them, 4 for the cylinder; 0: the usual one
+	int InHandful() { return loading != SHELLS || phase != CARRY ? 0 : drumOut ? 4 : handful > 0 ? clamp(clock, 1, 4) - 1 : 0; }
 	void LoadShells(PlayerPawn p, bool byHand, bool press, bool relPress, bool off, Vector3 hand)
 	{
+		if (drumSwaps && DrumWork(p, byHand, press, relPress, off, hand)) return;
 		if (justIn > 0)
 		{
 			justIn--;
@@ -939,7 +997,7 @@ class WOSF_Gun : Weapon abstract
 			else if (relPress && Celled()) CellOut(p, false);
 			else if (byHand && press && !racking && rounds < Cap() && !(Celled() && chamber) && AtPouch(p, hand))
 			{
-				clock = Take(Celled() ? Cap() - rounds : min(grabs * clamp(WOSF_At.Opt(p, "shells", 1), 1, 4), Cap() - rounds));
+				clock = Take(Celled() ? Cap() - rounds : min(handful > 0 ? handful : grabs * clamp(WOSF_At.Opt(p, "shells", 1), 1, 4), Cap() - rounds));
 				if (clock > 0) { phase = CARRY; away = true; Say(p, "magup", 0.8); WOSF_At.Buzz(p, 1 - side, 0.4, 2); }
 			}
 			break;
@@ -950,7 +1008,7 @@ class WOSF_Gun : Weapon abstract
 			if (near > PORT_AWAY * assist) away = true;
 			else if (near < PORT_NEAR * assist && away && ActionOpen())
 			{
-				int put = min(clock, Cap() - rounds, Celled() ? clipSize : clamp(WOSF_At.Opt(p, "shells", 1), 1, 4));
+				int put = min(clock, Cap() - rounds, Celled() ? clipSize : handful > 0 ? handful : clamp(WOSF_At.Opt(p, "shells", 1), 1, 4));
 				away = false; rounds += put; clock -= put; slideIn = slideWas = 1;
 				justIn = 5;
 				if (!hasRack) Feed1();
@@ -1500,7 +1558,7 @@ class WOSF_Gun : Weapon abstract
 			Layer(p, L_GORE, "PartTube", fMarks > 0 && gore > 0 && suit);
 			if (fMarks > 0) OfPart(p, L_GORE, marksAt, 12 + clamp(gore - 1 + (goreAge > WET ? fMarks / 2 : 0), 0, fMarks - 1));
 		}
-		Layer(p, L_SPIN, "PartSpin", hasSpin, SpinFrame());
+		Layer(p, L_SPIN, "PartSpin", hasSpin && !drumOut, SpinFrame());
 		if (marks > 0) Layer(p, L_TUBE, "PartTube", gore > 0 && (!suit || hasSuited), clamp(gore - 1 + (goreAge > WET ? marks / 2 : 0), 0, marks - 1) + (suit ? 8 : 0));      // what stays on the knuckles
 		else if (tubes > 0 && tubeBy) Layer(p, L_TUBE, "PartTube", Direct() || magIn, tubes - Share());
 		else if (tubes > 0) Layer(p, L_TUBE, "PartTube", true, clamp(tubes - (Direct() ? min(tubes, Endless() ? tubes : Spare()) : loading == MAGAZINE ? (tubes > 1 ? rounds : 0) + chamber : rounds), 0, tubes));       // what is in the tube, seen through its windows
@@ -1864,6 +1922,7 @@ class WOSF_Gun : Weapon abstract
 			t.z -= ra * e;                                       // the hand has the pump, so it is the gun that moves
 			r.y += a;
 		}
+		if (drumBy + drumWas > 0 && Rolls(layer)) t += Off((0, -15, -5) * (drumWas + (drumBy - drumWas) * f));      // a cylinder on its way in, from the side it hangs on
 		if (Rolls(layer) || (layer == L_SPIN && SpinFrame() < 0)) { [t, r] = Round(t, r, f, Tw(f) != 0 ? Pin(trigAt) : Pivot()); }
 		return t, r;
 	}

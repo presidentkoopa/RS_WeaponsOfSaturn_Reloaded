@@ -401,3 +401,5 @@ wosf/fx/case_shell8 "sounds/fx/case_shell_8.ogg"
 $random wosf/fx/case_shell { wosf/fx/case_shell0 wosf/fx/case_shell1 wosf/fx/case_shell2 wosf/fx/case_shell3 wosf/fx/case_shell4 wosf/fx/case_shell5 wosf/fx/case_shell6 wosf/fx/case_shell7 wosf/fx/case_shell8 }
 $limit wosf/fx/case_shell 6
 $pitchset wosf/fx/case_shell 0.92 1.08
+$alias wosf/saturnv/magout wosf/rotary/magout
+$alias wosf/saturnv/magdrop wosf/rotary/magdrop

@@ -113,6 +113,7 @@ class WOSF_FreeHand : Weapon
 		if (spreadAt > 0 && level.maptime + 1 - spreadAt >= 0 && level.maptime + 1 - spreadAt <= 1 && looks == 0) return 5;
 		if (Clenched() && (looks == 0 || looks >= PALM)) return 4;
 		int k = gun ? Kind(gun.Held()) : -1;
+		if (looks == 2 && gun && gun.InHandful() > 0 && FindState("More")) return POSES + gun.InHandful() - 1;      // several rounds, or a whole cylinder (gun.zs, InHandful)
 		if (looks == 2 && k >= 0) return CARRY + k;
 		if (looks == NEARBY && k >= 0) return NEAR + k * 8 + clamp(step, 0, 7);
 		// at rest it is never quite still: every few seconds the fingers settle another way
@@ -127,6 +128,7 @@ class WOSF_FreeHand : Weapon
 	// two states a pose (going there, and there), in runs: every pose in 7 tics, every pose in 3, the rests in 26
 	State To(int suit, int pose, int tics)
 	{
+		if (pose >= POSES) return FindState("More") + (suit * 4 + pose - POSES) * 2;
 		int n = suit * (POSES * 2 + RESTS) + (tics > 7 ? POSES * 2 : tics < 7 ? POSES : 0) + pose;
 		return FindState("Poses") + n * 2;
 	}
@@ -145,6 +147,7 @@ class WOSF_FreeHand : Weapon
 		if (!up) { placed = false; [sp, fr] = Pic(suit, want); ps.Sprite = sp; ps.Frame = fr; going = want; was = want; suitNow = suit; return; }      // on its way up or down
 		bool here = placed && going >= 0 && suit == suitNow;
 		if (here && going == want) return;
+		if (going >= POSES) here = false;                       // what went into the gun is out of the hand at once
 		if (!here) { going = want; was = want; suitNow = suit; placed = true; ps.SetState(To(suit, want, 7) + 1); return; }            // at once
 		// from the nearer of the two it is between, if it is on its way still
 		int from = ps.CurState.Tics > 1 && ps.Tics * 2 > ps.CurState.Tics ? was : going;
@@ -185,6 +188,27 @@ class WOSF_FreeHand : Weapon
 	Held: TNT1 A -1; Stop;
 	Face: TNT1 A -1 Bright; Stop;                                // a changing picture on what it holds (things.zs): which one is put on by its sprite
 	Names: WFXF B 0; WFXG ABCDEFGHIJKLMNOP 0; Stop;
+	More:                                                         // two, three, four rockets, a whole cylinder
+		WFND V 7 A_HandReady(); WFND V 1 A_HandReady(); Wait;
+		WFND W 7 A_HandReady(); WFND W 1 A_HandReady(); Wait;
+		WFND X 7 A_HandReady(); WFND X 1 A_HandReady(); Wait;
+		WFND Y 7 A_HandReady(); WFND Y 1 A_HandReady(); Wait;
+		WFPD V 7 A_HandReady(); WFPD V 1 A_HandReady(); Wait;
+		WFPD W 7 A_HandReady(); WFPD W 1 A_HandReady(); Wait;
+		WFPD X 7 A_HandReady(); WFPD X 1 A_HandReady(); Wait;
+		WFPD Y 7 A_HandReady(); WFPD Y 1 A_HandReady(); Wait;
+		WFQD V 7 A_HandReady(); WFQD V 1 A_HandReady(); Wait;
+		WFQD W 7 A_HandReady(); WFQD W 1 A_HandReady(); Wait;
+		WFQD X 7 A_HandReady(); WFQD X 1 A_HandReady(); Wait;
+		WFQD Y 7 A_HandReady(); WFQD Y 1 A_HandReady(); Wait;
+		WFRD V 7 A_HandReady(); WFRD V 1 A_HandReady(); Wait;
+		WFRD W 7 A_HandReady(); WFRD W 1 A_HandReady(); Wait;
+		WFRD X 7 A_HandReady(); WFRD X 1 A_HandReady(); Wait;
+		WFRD Y 7 A_HandReady(); WFRD Y 1 A_HandReady(); Wait;
+		WFTD V 7 A_HandReady(); WFTD V 1 A_HandReady(); Wait;
+		WFTD W 7 A_HandReady(); WFTD W 1 A_HandReady(); Wait;
+		WFTD X 7 A_HandReady(); WFTD X 1 A_HandReady(); Wait;
+		WFTD Y 7 A_HandReady(); WFTD Y 1 A_HandReady(); Wait;
 	Poses:                                                        // written by forge2/freehand.py
 		WFNA A 7 A_HandReady(); WFNA A 1 A_HandReady(); Wait;
 		WFNA B 7 A_HandReady(); WFNA B 1 A_HandReady(); Wait;

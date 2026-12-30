@@ -226,7 +226,7 @@ OptionValue "WOSF_Num"
 OptionMenu "WOSF_Menu"
 {
 	Class "WOSF_TipMenu"
-	Title "WEAPONS OF SATURN VR  2.15.15"
+	Title "WEAPONS OF SATURN VR  2.15.16"
 	WOSF_PartsNow "Parts On This Gun", "WOSF_Parts"
 	Submenu "Ammo Display", "WOSF_AmmoPage"
 	StaticText " "

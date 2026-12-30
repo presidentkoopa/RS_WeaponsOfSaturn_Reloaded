@@ -1239,3 +1239,303 @@ Model WOSF_FreeHand
 	FrameIndex WFTD T 1 150
 	FrameIndex WFTD T 0 150
 }
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held2s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND V 1 150
+	FrameIndex WFND V 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held3s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND W 1 150
+	FrameIndex WFND W 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held4s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND X 1 150
+	FrameIndex WFND X 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_drums.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND Y 1 150
+	FrameIndex WFND Y 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held2s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD V 1 150
+	FrameIndex WFPD V 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held3s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD W 1 150
+	FrameIndex WFPD W 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held4s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD X 1 150
+	FrameIndex WFPD X 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_drums.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD Y 1 150
+	FrameIndex WFPD Y 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held2s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD V 1 150
+	FrameIndex WFQD V 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held3s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD W 1 150
+	FrameIndex WFQD W 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held4s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD X 1 150
+	FrameIndex WFQD X 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_drums.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD Y 1 150
+	FrameIndex WFQD Y 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held2s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD V 1 150
+	FrameIndex WFRD V 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held3s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD W 1 150
+	FrameIndex WFRD W 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held4s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD X 1 150
+	FrameIndex WFRD X 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "saturnv_drums.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD Y 1 150
+	FrameIndex WFRD Y 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held2s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD V 1 150
+	FrameIndex WFTD V 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held3s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD W 1 150
+	FrameIndex WFTD W 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_held4s.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD X 1 150
+	FrameIndex WFTD X 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_drums.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD Y 1 150
+	FrameIndex WFTD Y 0 150
+}

@@ -137,7 +137,7 @@ extend class WOSF_Gun
 	void Spin(PlayerPawn p)
 	{
 		if (trick != 'twirl' || !Fun(p) || twirl != 0 || (p.player.cmd.buttons & Fires()) || braced || opened || rack > 0 || (phase != IDLE && phase != EMPTY) || !Any()) return;
-		twirlBy = -36; twirl = twirlBy; twirlWas = 0; tricks++; Say(p, "twirl", 0.6);
+		twirlBy = -28; twirl = twirlBy; twirlWas = 0; tricks++; Say(p, "twirl", 0.6);
 		WOSF_At.Buzz(p, side, 0.3, 8);
 	}
 	void Sparks(PlayerPawn p, Vector3 at, int n)

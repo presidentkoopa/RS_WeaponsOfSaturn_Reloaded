@@ -40780,3 +40780,159 @@ Model WOSF_RifleGrenade
 	CorrectPixelStretch
 	FrameIndex WFU2 A 0 0
 }
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D A 0 0
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D B 0 1
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D C 0 2
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D D 0 3
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D E 0 4
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D F 0 5
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D G 0 6
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D H 0 7
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D I 0 8
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D J 0 9
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D K 0 10
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D L 0 11
+}
+
+Model WOSF_SaturnVDrum
+{
+	Path "models/wosf"
+	Model 0 "saturnv_drum.md3"
+	SurfaceSkin 0 0 "saturnv.jpg"
+	Scale 0.36 0.36 0.36
+	UseActorPitch
+	UseActorRoll
+	CorrectPixelStretch
+	FrameIndex WF9D M 0 12
+}

@@ -6,7 +6,7 @@
 
 <p align="center">Twelve weapons for plain Doom 2. Every one of them changes its parts.</p>
 
-<p align="center"><b>Download:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.22/Weapons_of_Saturn_VR_2.15.15_QuestZDoom_1K.pk3"><b>2.15.15</b></a> &middot; RS Engine 2.22 <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.22/Weapons_of_Saturn_VR_2.22_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.22/Weapons_of_Saturn_VR_2.22_RS_Engine_4K.pk3"><b>4K</b></a></p>
+<p align="center"><b>Download:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.23/Weapons_of_Saturn_VR_2.15.16_QuestZDoom_1K.pk3"><b>2.15.16</b></a> &middot; RS Engine 2.23 <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.23/Weapons_of_Saturn_VR_2.23_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.23/Weapons_of_Saturn_VR_2.23_RS_Engine_4K.pk3"><b>4K</b></a></p>
 
 <p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#counters"><b>Ammo counters</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
@@ -152,8 +152,8 @@
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.22: <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.22/Weapons_of_Saturn_VR_2.22_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.22/Weapons_of_Saturn_VR_2.22_RS_Engine_4K.pk3">4K</a></td></tr>
-<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td><a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.22/Weapons_of_Saturn_VR_2.15.15_QuestZDoom_1K.pk3">Version 2.15.15</a>, in 1K</td></tr>
+<tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.23: <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.23/Weapons_of_Saturn_VR_2.23_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.23/Weapons_of_Saturn_VR_2.23_RS_Engine_4K.pk3">4K</a></td></tr>
+<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td><a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.23/Weapons_of_Saturn_VR_2.15.16_QuestZDoom_1K.pk3">Version 2.15.16</a>, in 1K</td></tr>
 </table>
 
 <details>

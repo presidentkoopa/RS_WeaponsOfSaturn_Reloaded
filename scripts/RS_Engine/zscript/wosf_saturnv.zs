@@ -61,7 +61,7 @@ class WOSF_SaturnV : WOSF_Gun replaces RocketLauncher
 		mountAt[1] = (-0.296, 0.000, 9.101); mountSize[1] = 3; mountOn[1] = 0;
 		comes[1] = 'WOSF_SaturnVSight';
 		touchAt[1] = (0.950, -2.369, 1.200);
-		spinRate = 0.00; spinAt = (1.304, -4.455, 0.746); chambers = 12; drumFed = true;
+		spinRate = 0.00; spinAt = (1.304, -4.455, 0.746); chambers = 12; drumFed = true; handful = 4; drumSwaps = true; drumKind = 'WOSF_SaturnVDrum'; bayAt = (14.95, -4.455, 0.746); drumHeld = (-1.1, -7.6, -2.3);
 		twinKind = 'WOSF_SaturnVTwin'; pair = false; tubes = 0; tubeBy = 0; marks = 0; hasHull = false;
 		hasSuited = false;
 		hasLever = false; hasSafe = false;
@@ -153,3 +153,5 @@ class WOSF_SaturnV : WOSF_Gun replaces RocketLauncher
 }
 class WOSF_SaturnVMag : WOSF_DroppedMag { Default { BounceSound "wosf/saturnv/magdrop"; } override void BeginPlay() { Super.BeginPlay(); thick = 1.00; } States { Spawn: WF9D A 0; Goto Super::Spawn; } }
 class WOSF_SaturnVCasing : WOSF_Casing { Default { BounceSound "wosf/saturnv/case"; } override void BeginPlay() { Super.BeginPlay(); thick = 0.48; } States { Spawn: WF9E A 0; Goto Super::Spawn; } }
+// its whole cylinder on the floor, a frame a rocket gone
+class WOSF_SaturnVDrum : WOSF_DroppedMag { Default { BounceSound "wosf/saturnv/magdrop"; } override void BeginPlay() { Super.BeginPlay(); thick = 7.94; } States { Spawn: WF9D A 0; Goto Super::Spawn; Names: WF9D BCDEFGHIJKLM 0; Stop; } }
