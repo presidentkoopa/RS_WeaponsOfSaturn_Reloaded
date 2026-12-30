@@ -6,7 +6,7 @@
 
 <p align="center">Twelve weapons for plain Doom 2. Every one of them changes its parts.</p>
 
-<p align="center"><b>Download:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.15.11_QuestZDoom.pk3"><b>2.15.11</b></a> &middot; RS Engine 2.19 <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_4K.pk3"><b>4K</b></a></p>
+<p align="center"><b>Download:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.15.12_QuestZDoom.pk3"><b>2.15.12</b></a> &middot; RS Engine 2.19 <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_4K.pk3"><b>4K</b></a></p>
 
 <p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#counters"><b>Ammo counters</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
@@ -153,7 +153,7 @@
 
 <table align="center">
 <tr><td><b>All twelve weapons, on RS Engine</b></td><td>Version 2.19: <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.19_RS_Engine_4K.pk3">4K</a></td></tr>
-<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td><a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.15.11_QuestZDoom.pk3">Version 2.15.11</a>, in 1K, with the weapon wheel inside</td></tr>
+<tr><td><b>All twelve weapons, on QuestZDoom 17.3</b></td><td><a href="https://github.com/presidentkoopa/RS_WeaponsOfSaturn_Reloaded/releases/download/2.19/Weapons_of_Saturn_VR_2.15.12_QuestZDoom.pk3">Version 2.15.12</a>, in 1K</td></tr>
 </table>
 
 <details>
@@ -179,7 +179,7 @@
 - **Your own Doom 2.** This set stands on plain Doom: Weapons of Saturn itself is not needed.
 - **RS Engine or QuestZDoom.** There is a version for each, and they are not the same file. RS Engine is PresidentKoopa’s own VR engine, which is not public. The other is for [QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom).
 - **No body is inside.** RS Engine has its own. On QuestZDoom you see the hands. For a whole body load [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after this set.
-- **The weapon wheel** is inside the QuestZDoom version already. Do not load RSQ Wheel beside it.
+- **A weapon wheel, on QuestZDoom:** load [RSQ Wheel](https://github.com/presidentkoopa/RSQ_UBQSeries/releases/download/wheel-0.92/RSQ_Wheel.pk3) after this set. RS Engine has its own.
 
 </details>
 
@@ -199,7 +199,6 @@ And in this set:
 - **Effects:** pictures and sounds from PresidentKoopa’s RS_CombatFX and RS_Ballistics libraries. Every sound is a recording.
 - **The hands:** RSQ Avatar’s. They are id Software’s Doom Slayer in Praetor armor, out of a Source player model whose folder names its porter as pechenko_121.
 - **The ammo figures** are drawn after the JFO font (JDUI by Zedas, edit by Blackmore1014), Ermac’s holo digits, and Roboto Condensed (Google, Apache 2.0).
-- **The weapon wheel** in the QuestZDoom version is RSQ Wheel, by PresidentKoopa. Its plates and digits are drawn from Ermac’s Force Unleashed holo art. Its letters come from ijon’s Dakka, whose credits name Blue Shadow and Jimmy. It stands on QuestZDoom’s two-hand scripts, by Emawind and Team Beef.
 - **Forge²,** which sculpts and paints them: [MIT](https://github.com/presidentkoopa/RS_Forge2/blob/main/LICENSE).
 - Directed by PresidentKoopa. Modelled and coded by Claude.
 
