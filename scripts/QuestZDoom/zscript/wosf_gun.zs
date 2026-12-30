@@ -244,7 +244,6 @@ class WOSF_Gun : Weapon abstract
 		wantFor = 0; beganAt = level.maptime;
 		if (Direct()) return;
 		if (hasRack && works != BREAKS && acts != ACT_LEVER && (acts != ACT_CRANK || CrankDue()) && (hand - KnobNow()).Length() < (works == PUMP ? GRAB_PUMP : GRAB) * assist + SLIDE_MORE) wantFor |= WANT_SLIDE;      // (a lever is flicked, no hand takes it)
-		if (loading == MAGAZINE && magIn && (hand - magGrabAt).Length() < GRAB * assist + SLIDE_MORE) wantFor |= WANT_MAG;
 		if (works == BREAKS && (hand - (opened ? Swung(knobAt) : knobAt)).Length() < GRAB_PUMP * assist + SLIDE_MORE) wantFor |= WANT_BARRELS;
 		if (WaitsFor() && (hand - wellAt).Length() > POUCH_MIN - SLIDE_MORE) wantFor |= WANT_BELT;
 	}
@@ -393,7 +392,6 @@ class WOSF_Gun : Weapon abstract
 		if (tossing || twirl != 0) return false;
 		if (gripAsks && inPouch) return WaitsFor() && Any();      // in the pouch the pouch wins: it hangs right under the gun of that side, and the hand had that gun's old magazine
 		Vector3 d = hand - magGrabAt;
-		if (loading == MAGAZINE && phase == IDLE && magIn && rounds < clipSize && d.Length() < GRAB * assist && Up(d) < -3) return true;
 		if (works == BREAKS) { if ((spent || opened) && (hand - (opened ? Swung(knobAt) : knobAt)).Length() < GRAB_PUMP * assist) return true; }
 		else if (hasRack && works != PUMP && (phase == IDLE || phase == EMPTY) && rounds > 0 && !chamber && (hand - KnobNow()).Length() < GRAB * assist + SLIDE_MORE) return true;      // (KnobNow: a crank's rack is degrees, and half turned it was looked for 1.4 m behind the gun by a hand with a gun in it. Golden Souls' launch, 2026-12-26)
 		if (gripAsks) return false;
@@ -666,7 +664,7 @@ class WOSF_Gun : Weapon abstract
 			else if (canNear && !Direct())
 			{
 				double d = 99;
-				if (loading == MAGAZINE && magIn && phase == IDLE && WantsAmmo()) d = (hand - magGrabAt).Length();
+				if (false) d = 0;
 				if (hasRack && acts != ACT_LEVER && (works == BREAKS ? (spent || opened) : rounds > 0 && !chamber)) d = min(d, (hand - (works == BREAKS && opened ? Swung(knobAt) : KnobBy(rack, lift))).Length());
 				if (d < 30) { look = WOSF_FreeHand.NEARBY; step = clamp(int((30 - d) / 20 * 7), 0, 7); }
 			}
@@ -694,7 +692,6 @@ class WOSF_Gun : Weapon abstract
 	void Zones(PlayerPawn p)
 	{
 		if (hasRack) Ring(p, KnobBy(rack, lift), works == PUMP || works == BREAKS ? GRAB_PUMP : GRAB, 0x40FF60);
-		if (loading == MAGAZINE && magIn) Ring(p, magGrabAt, GRAB, 0x50A0FF);
 		if (loading != BELT) Ring(p, works == BREAKS ? Swung(wellAt) : wellAt, loading == SHELLS ? PORT_NEAR : CAPTURE, 0xFFC446);
 	}
 	void Ring(PlayerPawn p, Vector3 at, double cm, Color c)
@@ -822,7 +819,7 @@ class WOSF_Gun : Weapon abstract
 	double Up(Vector3 v) { return -(v dot magWay); }          // how far up the well
 	// is that hand at the magazine's foot? While the slide stands open over a loaded magazine it is the slide that wants a hand: then only from below, where a magazine is pulled from. Between the two, a pistol's
 	// slide is a hand's width from it, the magazine took the squeeze that was meant for the slide (tests/slide, 2026-12-25: 9 pulls of 60)
-	bool AtMag(Vector3 hand) { Vector3 d = hand - magGrabAt; return d.Length() < GRAB * assist && (chamber || rounds == 0 || Up(d) < -3); }
+	bool AtMag(Vector3 hand) { return false; }                // NO HAND PULLS A MAGAZINE OUT (the owner, 2026-12-30): it took the squeeze that was meant for a pistol's slide. The Reload button, the flick and the trigger at the floor let it go
 
 	double Most(double part) { return clamp(1 - (1 - part) * assist, 0.15, 1); }       // how much of a push or a pull has to be done
 	void LoadMagazine(PlayerPawn p, bool byHand, bool press, bool relPress, bool off, Vector3 hand)
@@ -844,7 +841,6 @@ class WOSF_Gun : Weapon abstract
 		case IDLE:
 			if (relPress && byHand && byButton) { if (magIn) { phase = DROP; clock = 0; Say(p, "magout"); } }
 			else if (relPress && Any()) { phase = BYSELF; clock = 0; if (magIn) Say(p, "magout"); }
-			else if (byHand && press && magIn && AtMag(hand)) { phase = OUTHAND; grabAt = Up(hand); Say(p, "magout", 0.7); WOSF_At.Buzz(p, 1 - side, 0.4, 2); }
 			break;
 		case DROP:                                           // the button: it slides out by itself
 			magOut += DROP_CM / 4;
@@ -1117,6 +1113,12 @@ class WOSF_Gun : Weapon abstract
 		let w = invoker;
 		if (w.Swing(p)) return;
 		// pointed at the floor, the trigger asks for a reload
+		if (w.phase == BYSELF && w.WantsAmmo() && !w.Direct() && w.ByGesture(p) && WOSF_At.Good(p, invoker.side) && WOSF_At.Pitch(p, invoker.side) < -max(40, WOSF_At.OptF(p, "down", 60)))      // it is loading itself: not a shot into the floor in the middle of it (2026-12-30)
+		{
+			w.heldOver = true; w.building = 0; w.oneOnly = false; w.altAsk = 0;
+			player.SetPsprite(invoker.Psp(), w.FindState("DryHold"));
+			return;
+		}
 		if (w.burstLeft == 0 && w.ByGesture(p) && !w.Direct() && (w.phase == IDLE || w.phase == EMPTY) && !w.racking && ((w.WantsAmmo() && w.Any()) || w.UnderWants(p)) && !w.opened && WOSF_At.Good(p, invoker.side) && WOSF_At.Pitch(p, invoker.side) < -(w.Dry() ? 30 : max(40, WOSF_At.OptF(p, "down", 60))))
 		{
 			w.OwnOver(p); w.loadWait = ASKFOR; w.byButton = false; w.heldOver = true; w.building = 0; w.oneOnly = false; w.altAsk = 0;
