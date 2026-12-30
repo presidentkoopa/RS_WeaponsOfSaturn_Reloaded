@@ -1,0 +1,921 @@
+HardwareShader "models/wosf/part_knucklesfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_knucklesfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_knucklesfronthammer_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_knucklesfronthammer_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_sawbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawbarrelholes_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawbarrelholes_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_sawfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawfrontguard_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawfrontguard_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_sawstock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_sawstock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_berettabarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettabarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_berettafront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettafront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_berettastock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettastock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_berettasight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettasight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_berettasightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettasightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettamaglong_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_berettamaglong_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_coltfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_coltstock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltstock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_coltsight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltsight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_coltsightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltsightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltmaglong_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coltmaglong_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeisserbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeisserbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeisserbarrelshort_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeisserbarrelshort_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_schmeisserfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeisserfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_schmeisserstockfolded_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeisserstockfolded_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_schmeissersightleaf_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeissersightleaf_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_schmeissersightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_schmeissersightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotbarrellong_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotbarrellong_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_riotfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_riotstock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotstock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_riotstocknone_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotstocknone_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotsight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_riotsight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_coachbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coachbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coachbarrellong_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coachbarrellong_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_coachfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coachfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_coachstock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coachstock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_coachstocksteel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_coachstocksteel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinebarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinebarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinebarrelshort_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinebarrelshort_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_maschinefront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinefront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_maschinestock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinestock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_maschinesight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinesight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_maschinesightscope_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_maschinesightscope_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarybarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarybarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarybarrellong_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarybarrellong_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_rotaryfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotaryfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_rotarystock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarystock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_rotarysight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarysight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarysightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_rotarysightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_saturnvbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_saturnvbarrelshort_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvbarrelshort_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_saturnvstock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvstock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_saturnvsight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvsight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvsightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_saturnvsightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_novabarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novabarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_novabarrelshort_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novabarrelshort_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novafront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novafront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_novastock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novastock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_novasight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novasight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_novasightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_novasightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titanbarrel_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titanbarrel_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titanbarrellong_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titanbarrellong_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_titanfront_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titanfront_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_titanstock_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titanstock_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/wosf/part_titansight_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titansight_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/wosf/part_titansightdot_glow.jpg"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/wosf/part_titansightdot_ghost.jpg"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}

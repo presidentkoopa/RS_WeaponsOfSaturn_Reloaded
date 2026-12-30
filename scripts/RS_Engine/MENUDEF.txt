@@ -1,0 +1,455 @@
+OptionValue "WOSF_Bul"
+{
+	0, "DakkaDoom"
+	1, "Glow"
+}
+OptionValue "WOSF_TKeepammo"
+{
+	1, "Off"
+	0, "On"
+}
+OptionValue "WOSF_TSpread"
+{
+	1, "Off"
+	0, "On"
+}
+OptionValue "WOSF_TChange"
+{
+	1, "Gun To Your Face"
+	2, "The Key Only"
+	0, "Always On"
+}
+OptionValue "WOSF_Steady"
+{
+	0, "Off"
+	1, "Light"
+	2, "Medium"
+	3, "Heavy"
+	4, "My Own"
+}
+OptionValue "WOSF_Fit7_Beretta"
+{
+	8, "Barrel"
+	14, "1911 Barrel"
+}
+OptionValue "WOSF_Fit1_Beretta"
+{
+	11, "Sight"
+	12, "Red Dot"
+	17, "1911 Sight"
+	18, "1911 Red Dot"
+}
+OptionValue "WOSF_Fit5_Beretta"
+{
+	0, "Nothing"
+	13, "Long Magazine"
+}
+OptionValue "WOSF_Fit7_Coach"
+{
+	32, "Barrels"
+	33, "Long Barrels"
+}
+OptionValue "WOSF_Fit4_Coach"
+{
+	35, "Iron Cap"
+	36, "Steel Stock"
+}
+OptionValue "WOSF_Fit7_Colt"
+{
+	8, "Beretta Barrel"
+	14, "Barrel"
+}
+OptionValue "WOSF_Fit1_Colt"
+{
+	11, "Beretta Sight"
+	12, "Beretta Red Dot"
+	17, "Sight"
+	18, "Red Dot"
+}
+OptionValue "WOSF_Fit5_Colt"
+{
+	0, "Nothing"
+	19, "Long Magazine"
+}
+OptionValue "WOSF_Fit8_Knuckles"
+{
+	1, "Thorn"
+	2, "Butcher's Hammer"
+}
+OptionValue "WOSF_Fit7_Maschine"
+{
+	37, "Barrel"
+	38, "Trumpet"
+}
+OptionValue "WOSF_Fit1_Maschine"
+{
+	41, "Arch"
+	42, "Fat Scope"
+}
+OptionValue "WOSF_Fit7_Nova"
+{
+	55, "Barrel"
+	56, "Dish"
+}
+OptionValue "WOSF_Fit1_Nova"
+{
+	59, "Two Blocks"
+	60, "Flat Glass"
+}
+OptionValue "WOSF_Fit7_Riot"
+{
+	26, "Barrel"
+	27, "Long Barrel"
+}
+OptionValue "WOSF_Fit4_Riot"
+{
+	29, "Stock"
+	30, "No Stock"
+}
+OptionValue "WOSF_Fit7_Rotary"
+{
+	43, "Six Barrels"
+	44, "Door Gunner's Six"
+}
+OptionValue "WOSF_Fit1_Rotary"
+{
+	47, "Ring"
+	48, "Tube Dot"
+}
+OptionValue "WOSF_Fit7_SaturnV"
+{
+	49, "Bell"
+	50, "Fist"
+}
+OptionValue "WOSF_Fit1_SaturnV"
+{
+	53, "Seeker"
+	54, "Red Dot"
+}
+OptionValue "WOSF_Fit7_Saw"
+{
+	3, "Bar"
+	4, "Holed Bar"
+}
+OptionValue "WOSF_Fit8_Saw"
+{
+	5, "Handle"
+	6, "Guarded Handle"
+}
+OptionValue "WOSF_Fit7_Schmeisser"
+{
+	20, "Barrel"
+	21, "Cut Barrel"
+}
+OptionValue "WOSF_Fit1_Schmeisser"
+{
+	24, "Leaf Sight"
+	25, "Red Dot"
+}
+OptionValue "WOSF_Fit7_Titan"
+{
+	61, "Barrel"
+	62, "Long Barrel"
+}
+OptionValue "WOSF_Fit1_Titan"
+{
+	65, "Crest"
+	66, "Red Dot"
+}
+OptionValue "WOSF_Mammofont"
+{
+	0, "RSQ"
+	1, "Ermac"
+	2, "Clean"
+}
+OptionValue "WOSF_Mammoshow"
+{
+	0, "Off"
+	1, "Mixed"
+	3, "Number in the Gun"
+	4, "Screen"
+	5, "Side Counter"
+	6, "Light Bar"
+	7, "Number on a Line"
+	8, "Big Arc"
+}
+AddOptionMenu "OptionsMenu"
+{
+	WOSF_Link "Weapons of Saturn VR", "WOSF_Menu"
+}
+OptionValue "WOSF_Depth"
+{
+	0, "Simple"
+	1, "Full"
+}
+OptionValue "WOSF_From"
+{
+	0, "The Start"
+	1, "Big Monsters"
+}
+OptionValue "WOSF_One"
+{
+	0, "Off"
+	1, "Snap"
+	2, "Snap and Toss"
+}
+OptionValue "WOSF_Rel"
+{
+	0, "By Hand"
+	1, "Automatic"
+	2, "Off"
+}
+OptionValue "WOSF_Grab"
+{
+	0, "Off-Hand Trigger"
+	1, "Off-Hand Grip"
+	2, "Use"
+}
+OptionValue "WOSF_Fx"
+{
+	0, "None"
+	1, "Low"
+	2, "Max"
+}
+OptionValue "WOSF_Pouch"
+{
+	0, "Anywhere"
+	1, "Low"
+}
+OptionValue "WOSF_Num"
+{
+	1, "1"
+	2, "2"
+	3, "3"
+	4, "4"
+}
+OptionMenu "WOSF_Menu"
+{
+	Class "WOSF_TipMenu"
+	Title "WEAPONS OF SATURN VR  2.21"
+	WOSF_PartsNow "Parts On This Gun", "WOSF_Parts"
+	Submenu "Ammo Display", "WOSF_AmmoPage"
+	StaticText " "
+	StaticText "Reloading", 1
+	Option "VR Reloading", "wosf_reload", "WOSF_Rel"
+	Option "Reload Gesture", "wosf_gesture", "OnOff"
+	Option "Grab Ammo With", "wosf_takeby", "WOSF_Grab"
+	Option "Magazine From", "wosf_pouch", "WOSF_Pouch"
+	Option "Dropped Ammo Returns", "wosf_keepammo", "WOSF_TKeepammo"
+	Option "Shells Per Insert", "wosf_shells", "WOSF_Num"
+	Option "Automatic Pump", "wosf_pump", "OnOff"
+	Option "One-Hand Action", "wosf_flick", "WOSF_One"
+	StaticText " "
+	StaticText "Combat", 1
+	Option "Faster Trigger", "wosf_rate", "OnOff"
+	Option "Steadier Aim", "wosf_spread", "WOSF_TSpread"
+	Option "Extra Spare Ammo", "wosf_spares", "OnOff"
+	Option "True Bullets", "wosf_bullets", "OnOff"
+	Option "Bullet Look", "wosf_bullet_look", "WOSF_Bul"
+	Option "Enemy True Bullets", "wosf_foe_bullets", "OnOff"
+	Option "Ballistics", "wosf_ballistics", "WOSF_Fx"
+	Option "Recoil", "wosf_kick", "OnOff"
+	Option "Instant Switch", "wosf_switch", "OnOff"
+	StaticText " "
+	StaticText "Weapons", 1
+	Option "Two-Hand Pistol Grip", "wosf_cup", "OnOff"
+	Option "Stock To Shoulder", "wosf_shoulder", "OnOff"
+	Option "Weapon Tricks", "wosf_tricks", "OnOff"
+	Option "Muzzle Light", "wosf_light", "OnOff"
+	Option "Hanging Accents", "wosf_accents", "OnOff"
+	StaticText " "
+	StaticText "Attachments", 1
+	Option "Attachments Come From", "wosf_parts_by", "WOSF_From"
+	Option "Change Parts", "wosf_change", "WOSF_TChange"
+	Option "Attachment Handling", "wosf_depth", "WOSF_Depth"
+	StaticText " "
+	StaticText "Casings", 1
+	Option "Casing Models", "wosf_casings", "OnOff"
+	StaticText " "
+	Submenu "Dual Wield", "WOSF_Dual"
+	Submenu "Guns That Reload", "WOSF_Guns"
+	Submenu "Gun Effects", "WOSF_Looks"
+	Submenu "Test and Debug", "WOSF_Debug"
+}
+OptionMenu "WOSF_Debug"
+{
+	Class "WOSF_TipMenu"
+	Title "TEST AND DEBUG"
+	StaticText "Reloading", 1
+	Slider "Reload Assist", "wosf_assist", 0.5, 3, 0.1, 1
+	Slider "Point Down Angle", "wosf_down", 40, 85, 1, 0
+	StaticText " "
+	StaticText "Hands", 1
+	Option "Hand Smoothing", "wosf_steady", "WOSF_Steady"
+	Slider "My Own Smoothing", "wosf_steady_own", 0, 10, 0.5, 1
+	Slider "Gun Weight", "wosf_weight", 0, 2, 0.1, 1
+	Option "Slide Weight", "wosf_feel", "WOSF_Feel"
+	Option "Ready Pose", "wosf_ready", "OnOff"
+	Option "Finger Poses", "wosf_fingers", "OnOff"
+	StaticText " "
+	StaticText "Bullets", 1
+	Slider "Recoil Amount", "wosf_recoil", 0, 2, 0.1, 1
+	Slider "True Bullet Speed", "wosf_bullet_speed", 20, 900, 10, 0
+	Slider "Enemy Bullet Speed", "wosf_foe_speed", 20, 300, 10, 0
+	StaticText " "
+	StaticText "Casings", 1
+	Slider "Casing Size", "wosf_casing_size", 0.5, 2.5, 0.1, 1
+	StaticText " "
+	StaticText "Debug", 1
+	Command "Show Attachment Points", "netevent wosf_parts"
+	Control "Change Parts Key", "netevent wosf_parts"
+	Option "Show Capture Zones", "wosf_zones", "OnOff"
+	Option "Print Reload Steps", "wosf_steps", "OnOff"
+	Option "Material Shaders", "gl_customshader", "OnOff"
+}
+OptionMenu "WOSF_AmmoPage"
+{
+	Class "WOSF_TipMenu"
+	Title "AMMO DISPLAY"
+	Option "Ammo Display", "wosf_ammo_show", "WOSF_Mammoshow"
+	Option "Ammo Font", "wosf_ammo_font", "WOSF_Mammofont"
+	ColorPicker "Ammo Color", "wosf_ammo_color"
+	Option "Ammo Warning Colors", "wosf_ammo_warn", "OnOff"
+	Option "Ammo Breathing", "wosf_ammo_breathe", "OnOff"
+}
+OptionMenu "WOSF_Guns"
+{
+	Class "WOSF_TipMenu"
+	Title "GUNS THAT RELOAD"
+	Option "Beretta", "wosf_rl_beretta", "OnOff"
+	Option "1911", "wosf_rl_colt", "OnOff"
+	Option "MP40", "wosf_rl_schmeisser", "OnOff"
+	Option "Riot Gun", "wosf_rl_riot", "OnOff"
+	Option "Coach Gun", "wosf_rl_coach", "OnOff"
+	Option "Maschine Rifle", "wosf_rl_maschine", "OnOff"
+	Option "Rotary", "wosf_rl_rotary", "OnOff"
+	Option "Saturn V", "wosf_rl_saturnv", "OnOff"
+	Option "Nova Rifle", "wosf_rl_nova", "OnOff"
+	Option "Titan", "wosf_rl_titan", "OnOff"
+}
+OptionMenu "WOSF_Dual"
+{
+	Class "WOSF_TipMenu"
+	Title "DUAL WIELD"
+	Option "Saw", "wosf_dual_saw", "OnOff"
+	Option "Beretta", "wosf_dual_beretta", "OnOff"
+	Option "1911", "wosf_dual_colt", "OnOff"
+	Option "MP40", "wosf_dual_schmeisser", "OnOff"
+	Option "Riot Gun", "wosf_dual_riot", "OnOff"
+	Option "Coach Gun", "wosf_dual_coach", "OnOff"
+	Option "Maschine Rifle", "wosf_dual_maschine", "OnOff"
+	Option "Rotary", "wosf_dual_rotary", "OnOff"
+	Option "Saturn V", "wosf_dual_saturnv", "OnOff"
+	Option "Nova Rifle", "wosf_dual_nova", "OnOff"
+	Option "Titan", "wosf_dual_titan", "OnOff"
+}
+OptionMenu "WOSF_Looks"
+{
+	Class "WOSF_TipMenu"
+	Title "GUN EFFECTS"
+	Option "Low Ammo", "wosf_look_ammo", "OnOff"
+	Option "Empty", "wosf_look_empty", "OnOff"
+	Option "Headshot", "wosf_look_head", "OnOff"
+	Option "Level Up", "wosf_look_level", "OnOff"
+	Option "Extra Life", "wosf_look_life", "OnOff"
+	Option "Legendary Colors", "wosf_look_legend", "OnOff"
+	Option "Elements", "wosf_look_element", "OnOff"
+}
+OptionMenu "WOSF_Parts_Beretta"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: BERETTA"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Beretta"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Beretta"
+	Option "Magazine", "wosf_fit5", "WOSF_Fit5_Beretta"
+}
+OptionMenu "WOSF_Parts_Coach"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: COACH GUN"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Coach"
+	Option "Stock", "wosf_fit4", "WOSF_Fit4_Coach"
+}
+OptionMenu "WOSF_Parts_Colt"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: 1911"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Colt"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Colt"
+	Option "Magazine", "wosf_fit5", "WOSF_Fit5_Colt"
+}
+OptionMenu "WOSF_Parts_Knuckles"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: KNUCKLES"
+	Option "Front End", "wosf_fit8", "WOSF_Fit8_Knuckles"
+}
+OptionMenu "WOSF_Parts_Maschine"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: MASCHINE RIFLE"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Maschine"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Maschine"
+}
+OptionMenu "WOSF_Parts_Nova"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: NOVA RIFLE"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Nova"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Nova"
+}
+OptionMenu "WOSF_Parts_Riot"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: RIOT GUN"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Riot"
+	Option "Stock", "wosf_fit4", "WOSF_Fit4_Riot"
+}
+OptionMenu "WOSF_Parts_Rotary"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: ROTARY"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Rotary"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Rotary"
+}
+OptionMenu "WOSF_Parts_SaturnV"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: SATURN V"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_SaturnV"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_SaturnV"
+}
+OptionMenu "WOSF_Parts_Saw"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: SAW"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Saw"
+	Option "Front End", "wosf_fit8", "WOSF_Fit8_Saw"
+}
+OptionMenu "WOSF_Parts_Schmeisser"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: MP40"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Schmeisser"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Schmeisser"
+}
+OptionMenu "WOSF_Parts_Titan"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS: TITAN"
+	Option "Barrel", "wosf_fit7", "WOSF_Fit7_Titan"
+	Option "Sight", "wosf_fit1", "WOSF_Fit1_Titan"
+}
+OptionMenu "WOSF_Parts"
+{
+	Class "WOSF_TipMenu"
+	Title "PARTS ON THIS GUN"
+	StaticText "Take a gun in your hand first."
+}
+
+OptionValue "WOSF_Feel"
+{
+	0, "Off"
+	1, "On"
+	2, "Strong"
+}

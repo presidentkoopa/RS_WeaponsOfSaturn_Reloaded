@@ -1,0 +1,5 @@
+GameInfo
+{
+	PlayerClasses = "WOSF_Begins1", "WOSF_Begins2", "WOSF_Begins3", "WOSF_Begins4", "WOSF_Begins5"
+	AddEventHandlers = "WOSF_Starts"
+}

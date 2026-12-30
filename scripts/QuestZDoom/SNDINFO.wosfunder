@@ -1,0 +1,10 @@
+wosf/under/open "sounds/under_open.ogg"
+wosf/under/load "sounds/under_load.ogg"
+wosf/under/close "sounds/under_close.ogg"
+wosf/under/fire "sounds/under_fire.ogg"
+wosf/under/case0 "sounds/under_case0.ogg"
+wosf/under/case1 "sounds/under_case1.ogg"
+wosf/under/case2 "sounds/under_case2.ogg"
+wosf/under/latch "sounds/maschine_dry0.ogg"
+$random wosf/under/case { wosf/under/case0 wosf/under/case1 wosf/under/case2 }
+$volume wosf/under/case 0.6

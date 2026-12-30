@@ -1,0 +1,4 @@
+GameInfo
+{
+	AddEventHandlers = "WOSF_Ons"
+}

@@ -1,0 +1,1241 @@
+// Written by forge2/freehand.py: do not edit. The free hand, a frame a pose: the gloves, then each marine's own.
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFNA A 0 166
+	FrameIndex WFNA B 0 167
+	FrameIndex WFNA C 0 168
+	FrameIndex WFNA D 0 169
+	FrameIndex WFNA E 0 161
+	FrameIndex WFNA F 0 163
+	FrameIndex WFNA G 0 164
+	FrameIndex WFNA H 0 165
+	FrameIndex WFNA I 0 16
+	FrameIndex WFNA J 0 17
+	FrameIndex WFNA K 0 18
+	FrameIndex WFNA L 0 19
+	FrameIndex WFNA M 0 20
+	FrameIndex WFNA N 0 21
+	FrameIndex WFNA O 0 22
+	FrameIndex WFNA P 0 23
+	FrameIndex WFNA Q 0 31
+	FrameIndex WFNA R 0 32
+	FrameIndex WFNA S 0 33
+	FrameIndex WFNA T 0 34
+	FrameIndex WFNA U 0 35
+	FrameIndex WFNA V 0 36
+	FrameIndex WFNA W 0 37
+	FrameIndex WFNA X 0 38
+	FrameIndex WFNA Y 0 46
+	FrameIndex WFNA Z 0 47
+	FrameIndex WFNB A 0 48
+	FrameIndex WFNB B 0 49
+	FrameIndex WFNB C 0 50
+	FrameIndex WFNB D 0 51
+	FrameIndex WFNB E 0 52
+	FrameIndex WFNB F 0 53
+	FrameIndex WFNB G 0 61
+	FrameIndex WFNB H 0 62
+	FrameIndex WFNB I 0 63
+	FrameIndex WFNB J 0 64
+	FrameIndex WFNB K 0 65
+	FrameIndex WFNB L 0 66
+	FrameIndex WFNB M 0 67
+	FrameIndex WFNB N 0 68
+	FrameIndex WFNB O 0 76
+	FrameIndex WFNB P 0 77
+	FrameIndex WFNB Q 0 78
+	FrameIndex WFNB R 0 79
+	FrameIndex WFNB S 0 80
+	FrameIndex WFNB T 0 81
+	FrameIndex WFNB U 0 82
+	FrameIndex WFNB V 0 83
+	FrameIndex WFNB W 0 91
+	FrameIndex WFNB X 0 92
+	FrameIndex WFNB Y 0 93
+	FrameIndex WFNB Z 0 94
+	FrameIndex WFNC A 0 95
+	FrameIndex WFNC B 0 96
+	FrameIndex WFNC C 0 97
+	FrameIndex WFNC D 0 98
+	FrameIndex WFNC E 0 106
+	FrameIndex WFNC F 0 107
+	FrameIndex WFNC G 0 108
+	FrameIndex WFNC H 0 109
+	FrameIndex WFNC I 0 110
+	FrameIndex WFNC J 0 111
+	FrameIndex WFNC K 0 112
+	FrameIndex WFNC L 0 113
+	FrameIndex WFNC M 0 121
+	FrameIndex WFNC N 0 122
+	FrameIndex WFNC O 0 123
+	FrameIndex WFNC P 0 124
+	FrameIndex WFNC Q 0 125
+	FrameIndex WFNC R 0 126
+	FrameIndex WFNC S 0 127
+	FrameIndex WFNC T 0 128
+	FrameIndex WFNC U 0 136
+	FrameIndex WFNC V 0 137
+	FrameIndex WFNC W 0 138
+	FrameIndex WFNC X 0 139
+	FrameIndex WFNC Y 0 140
+	FrameIndex WFNC Z 0 141
+	FrameIndex WFND A 0 142
+	FrameIndex WFND B 0 143
+	FrameIndex WFND C 0 151
+	FrameIndex WFND D 0 152
+	FrameIndex WFND E 0 153
+	FrameIndex WFND F 0 154
+	FrameIndex WFND G 0 155
+	FrameIndex WFND H 0 156
+	FrameIndex WFND I 0 157
+	FrameIndex WFND J 0 158
+	FrameIndex WFND U 0 170
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "beretta_helds.iqm"
+	SurfaceSkin 1 0 "beretta.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND K 1 15
+	FrameIndex WFND K 0 15
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "colt_helds.iqm"
+	SurfaceSkin 1 0 "colt.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND L 1 30
+	FrameIndex WFND L 0 30
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "schmeisser_helds.iqm"
+	SurfaceSkin 1 0 "schmeisser.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND M 1 45
+	FrameIndex WFND M 0 45
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "riot_helds.iqm"
+	SurfaceSkin 1 0 "riot.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND N 1 60
+	FrameIndex WFND N 0 60
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "coach_helds.iqm"
+	SurfaceSkin 1 0 "coach.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND O 1 75
+	FrameIndex WFND O 0 75
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "maschine_helds.iqm"
+	SurfaceSkin 1 0 "maschine.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND P 1 90
+	FrameIndex WFND P 0 90
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "rotary_helds.iqm"
+	SurfaceSkin 1 0 "rotary.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND Q 1 105
+	FrameIndex WFND Q 0 105
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_helds.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND R 1 120
+	FrameIndex WFND R 0 120
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "nova_helds.iqm"
+	SurfaceSkin 1 0 "nova.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND S 1 135
+	FrameIndex WFND S 0 135
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "titan_helds.iqm"
+	SurfaceSkin 1 0 "titan.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFND T 1 150
+	FrameIndex WFND T 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPA A 0 166
+	FrameIndex WFPA B 0 167
+	FrameIndex WFPA C 0 168
+	FrameIndex WFPA D 0 169
+	FrameIndex WFPA E 0 161
+	FrameIndex WFPA F 0 163
+	FrameIndex WFPA G 0 164
+	FrameIndex WFPA H 0 165
+	FrameIndex WFPA I 0 16
+	FrameIndex WFPA J 0 17
+	FrameIndex WFPA K 0 18
+	FrameIndex WFPA L 0 19
+	FrameIndex WFPA M 0 20
+	FrameIndex WFPA N 0 21
+	FrameIndex WFPA O 0 22
+	FrameIndex WFPA P 0 23
+	FrameIndex WFPA Q 0 31
+	FrameIndex WFPA R 0 32
+	FrameIndex WFPA S 0 33
+	FrameIndex WFPA T 0 34
+	FrameIndex WFPA U 0 35
+	FrameIndex WFPA V 0 36
+	FrameIndex WFPA W 0 37
+	FrameIndex WFPA X 0 38
+	FrameIndex WFPA Y 0 46
+	FrameIndex WFPA Z 0 47
+	FrameIndex WFPB A 0 48
+	FrameIndex WFPB B 0 49
+	FrameIndex WFPB C 0 50
+	FrameIndex WFPB D 0 51
+	FrameIndex WFPB E 0 52
+	FrameIndex WFPB F 0 53
+	FrameIndex WFPB G 0 61
+	FrameIndex WFPB H 0 62
+	FrameIndex WFPB I 0 63
+	FrameIndex WFPB J 0 64
+	FrameIndex WFPB K 0 65
+	FrameIndex WFPB L 0 66
+	FrameIndex WFPB M 0 67
+	FrameIndex WFPB N 0 68
+	FrameIndex WFPB O 0 76
+	FrameIndex WFPB P 0 77
+	FrameIndex WFPB Q 0 78
+	FrameIndex WFPB R 0 79
+	FrameIndex WFPB S 0 80
+	FrameIndex WFPB T 0 81
+	FrameIndex WFPB U 0 82
+	FrameIndex WFPB V 0 83
+	FrameIndex WFPB W 0 91
+	FrameIndex WFPB X 0 92
+	FrameIndex WFPB Y 0 93
+	FrameIndex WFPB Z 0 94
+	FrameIndex WFPC A 0 95
+	FrameIndex WFPC B 0 96
+	FrameIndex WFPC C 0 97
+	FrameIndex WFPC D 0 98
+	FrameIndex WFPC E 0 106
+	FrameIndex WFPC F 0 107
+	FrameIndex WFPC G 0 108
+	FrameIndex WFPC H 0 109
+	FrameIndex WFPC I 0 110
+	FrameIndex WFPC J 0 111
+	FrameIndex WFPC K 0 112
+	FrameIndex WFPC L 0 113
+	FrameIndex WFPC M 0 121
+	FrameIndex WFPC N 0 122
+	FrameIndex WFPC O 0 123
+	FrameIndex WFPC P 0 124
+	FrameIndex WFPC Q 0 125
+	FrameIndex WFPC R 0 126
+	FrameIndex WFPC S 0 127
+	FrameIndex WFPC T 0 128
+	FrameIndex WFPC U 0 136
+	FrameIndex WFPC V 0 137
+	FrameIndex WFPC W 0 138
+	FrameIndex WFPC X 0 139
+	FrameIndex WFPC Y 0 140
+	FrameIndex WFPC Z 0 141
+	FrameIndex WFPD A 0 142
+	FrameIndex WFPD B 0 143
+	FrameIndex WFPD C 0 151
+	FrameIndex WFPD D 0 152
+	FrameIndex WFPD E 0 153
+	FrameIndex WFPD F 0 154
+	FrameIndex WFPD G 0 155
+	FrameIndex WFPD H 0 156
+	FrameIndex WFPD I 0 157
+	FrameIndex WFPD J 0 158
+	FrameIndex WFPD U 0 170
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "beretta_helds.iqm"
+	SurfaceSkin 1 0 "beretta.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD K 1 15
+	FrameIndex WFPD K 0 15
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "colt_helds.iqm"
+	SurfaceSkin 1 0 "colt.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD L 1 30
+	FrameIndex WFPD L 0 30
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "schmeisser_helds.iqm"
+	SurfaceSkin 1 0 "schmeisser.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD M 1 45
+	FrameIndex WFPD M 0 45
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "riot_helds.iqm"
+	SurfaceSkin 1 0 "riot.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD N 1 60
+	FrameIndex WFPD N 0 60
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "coach_helds.iqm"
+	SurfaceSkin 1 0 "coach.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD O 1 75
+	FrameIndex WFPD O 0 75
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "maschine_helds.iqm"
+	SurfaceSkin 1 0 "maschine.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD P 1 90
+	FrameIndex WFPD P 0 90
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "rotary_helds.iqm"
+	SurfaceSkin 1 0 "rotary.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD Q 1 105
+	FrameIndex WFPD Q 0 105
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "saturnv_helds.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD R 1 120
+	FrameIndex WFPD R 0 120
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "nova_helds.iqm"
+	SurfaceSkin 1 0 "nova.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD S 1 135
+	FrameIndex WFPD S 0 135
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/wosf"
+	Model 1 "titan_helds.iqm"
+	SurfaceSkin 1 0 "titan.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFPD T 1 150
+	FrameIndex WFPD T 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQA A 0 166
+	FrameIndex WFQA B 0 167
+	FrameIndex WFQA C 0 168
+	FrameIndex WFQA D 0 169
+	FrameIndex WFQA E 0 161
+	FrameIndex WFQA F 0 163
+	FrameIndex WFQA G 0 164
+	FrameIndex WFQA H 0 165
+	FrameIndex WFQA I 0 16
+	FrameIndex WFQA J 0 17
+	FrameIndex WFQA K 0 18
+	FrameIndex WFQA L 0 19
+	FrameIndex WFQA M 0 20
+	FrameIndex WFQA N 0 21
+	FrameIndex WFQA O 0 22
+	FrameIndex WFQA P 0 23
+	FrameIndex WFQA Q 0 31
+	FrameIndex WFQA R 0 32
+	FrameIndex WFQA S 0 33
+	FrameIndex WFQA T 0 34
+	FrameIndex WFQA U 0 35
+	FrameIndex WFQA V 0 36
+	FrameIndex WFQA W 0 37
+	FrameIndex WFQA X 0 38
+	FrameIndex WFQA Y 0 46
+	FrameIndex WFQA Z 0 47
+	FrameIndex WFQB A 0 48
+	FrameIndex WFQB B 0 49
+	FrameIndex WFQB C 0 50
+	FrameIndex WFQB D 0 51
+	FrameIndex WFQB E 0 52
+	FrameIndex WFQB F 0 53
+	FrameIndex WFQB G 0 61
+	FrameIndex WFQB H 0 62
+	FrameIndex WFQB I 0 63
+	FrameIndex WFQB J 0 64
+	FrameIndex WFQB K 0 65
+	FrameIndex WFQB L 0 66
+	FrameIndex WFQB M 0 67
+	FrameIndex WFQB N 0 68
+	FrameIndex WFQB O 0 76
+	FrameIndex WFQB P 0 77
+	FrameIndex WFQB Q 0 78
+	FrameIndex WFQB R 0 79
+	FrameIndex WFQB S 0 80
+	FrameIndex WFQB T 0 81
+	FrameIndex WFQB U 0 82
+	FrameIndex WFQB V 0 83
+	FrameIndex WFQB W 0 91
+	FrameIndex WFQB X 0 92
+	FrameIndex WFQB Y 0 93
+	FrameIndex WFQB Z 0 94
+	FrameIndex WFQC A 0 95
+	FrameIndex WFQC B 0 96
+	FrameIndex WFQC C 0 97
+	FrameIndex WFQC D 0 98
+	FrameIndex WFQC E 0 106
+	FrameIndex WFQC F 0 107
+	FrameIndex WFQC G 0 108
+	FrameIndex WFQC H 0 109
+	FrameIndex WFQC I 0 110
+	FrameIndex WFQC J 0 111
+	FrameIndex WFQC K 0 112
+	FrameIndex WFQC L 0 113
+	FrameIndex WFQC M 0 121
+	FrameIndex WFQC N 0 122
+	FrameIndex WFQC O 0 123
+	FrameIndex WFQC P 0 124
+	FrameIndex WFQC Q 0 125
+	FrameIndex WFQC R 0 126
+	FrameIndex WFQC S 0 127
+	FrameIndex WFQC T 0 128
+	FrameIndex WFQC U 0 136
+	FrameIndex WFQC V 0 137
+	FrameIndex WFQC W 0 138
+	FrameIndex WFQC X 0 139
+	FrameIndex WFQC Y 0 140
+	FrameIndex WFQC Z 0 141
+	FrameIndex WFQD A 0 142
+	FrameIndex WFQD B 0 143
+	FrameIndex WFQD C 0 151
+	FrameIndex WFQD D 0 152
+	FrameIndex WFQD E 0 153
+	FrameIndex WFQD F 0 154
+	FrameIndex WFQD G 0 155
+	FrameIndex WFQD H 0 156
+	FrameIndex WFQD I 0 157
+	FrameIndex WFQD J 0 158
+	FrameIndex WFQD U 0 170
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "beretta_helds.iqm"
+	SurfaceSkin 1 0 "beretta.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD K 1 15
+	FrameIndex WFQD K 0 15
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "colt_helds.iqm"
+	SurfaceSkin 1 0 "colt.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD L 1 30
+	FrameIndex WFQD L 0 30
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "schmeisser_helds.iqm"
+	SurfaceSkin 1 0 "schmeisser.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD M 1 45
+	FrameIndex WFQD M 0 45
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "riot_helds.iqm"
+	SurfaceSkin 1 0 "riot.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD N 1 60
+	FrameIndex WFQD N 0 60
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "coach_helds.iqm"
+	SurfaceSkin 1 0 "coach.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD O 1 75
+	FrameIndex WFQD O 0 75
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "maschine_helds.iqm"
+	SurfaceSkin 1 0 "maschine.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD P 1 90
+	FrameIndex WFQD P 0 90
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "rotary_helds.iqm"
+	SurfaceSkin 1 0 "rotary.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD Q 1 105
+	FrameIndex WFQD Q 0 105
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_helds.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD R 1 120
+	FrameIndex WFQD R 0 120
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "nova_helds.iqm"
+	SurfaceSkin 1 0 "nova.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD S 1 135
+	FrameIndex WFQD S 0 135
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/wosf"
+	Model 1 "titan_helds.iqm"
+	SurfaceSkin 1 0 "titan.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFQD T 1 150
+	FrameIndex WFQD T 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRA A 0 166
+	FrameIndex WFRA B 0 167
+	FrameIndex WFRA C 0 168
+	FrameIndex WFRA D 0 169
+	FrameIndex WFRA E 0 161
+	FrameIndex WFRA F 0 163
+	FrameIndex WFRA G 0 164
+	FrameIndex WFRA H 0 165
+	FrameIndex WFRA I 0 16
+	FrameIndex WFRA J 0 17
+	FrameIndex WFRA K 0 18
+	FrameIndex WFRA L 0 19
+	FrameIndex WFRA M 0 20
+	FrameIndex WFRA N 0 21
+	FrameIndex WFRA O 0 22
+	FrameIndex WFRA P 0 23
+	FrameIndex WFRA Q 0 31
+	FrameIndex WFRA R 0 32
+	FrameIndex WFRA S 0 33
+	FrameIndex WFRA T 0 34
+	FrameIndex WFRA U 0 35
+	FrameIndex WFRA V 0 36
+	FrameIndex WFRA W 0 37
+	FrameIndex WFRA X 0 38
+	FrameIndex WFRA Y 0 46
+	FrameIndex WFRA Z 0 47
+	FrameIndex WFRB A 0 48
+	FrameIndex WFRB B 0 49
+	FrameIndex WFRB C 0 50
+	FrameIndex WFRB D 0 51
+	FrameIndex WFRB E 0 52
+	FrameIndex WFRB F 0 53
+	FrameIndex WFRB G 0 61
+	FrameIndex WFRB H 0 62
+	FrameIndex WFRB I 0 63
+	FrameIndex WFRB J 0 64
+	FrameIndex WFRB K 0 65
+	FrameIndex WFRB L 0 66
+	FrameIndex WFRB M 0 67
+	FrameIndex WFRB N 0 68
+	FrameIndex WFRB O 0 76
+	FrameIndex WFRB P 0 77
+	FrameIndex WFRB Q 0 78
+	FrameIndex WFRB R 0 79
+	FrameIndex WFRB S 0 80
+	FrameIndex WFRB T 0 81
+	FrameIndex WFRB U 0 82
+	FrameIndex WFRB V 0 83
+	FrameIndex WFRB W 0 91
+	FrameIndex WFRB X 0 92
+	FrameIndex WFRB Y 0 93
+	FrameIndex WFRB Z 0 94
+	FrameIndex WFRC A 0 95
+	FrameIndex WFRC B 0 96
+	FrameIndex WFRC C 0 97
+	FrameIndex WFRC D 0 98
+	FrameIndex WFRC E 0 106
+	FrameIndex WFRC F 0 107
+	FrameIndex WFRC G 0 108
+	FrameIndex WFRC H 0 109
+	FrameIndex WFRC I 0 110
+	FrameIndex WFRC J 0 111
+	FrameIndex WFRC K 0 112
+	FrameIndex WFRC L 0 113
+	FrameIndex WFRC M 0 121
+	FrameIndex WFRC N 0 122
+	FrameIndex WFRC O 0 123
+	FrameIndex WFRC P 0 124
+	FrameIndex WFRC Q 0 125
+	FrameIndex WFRC R 0 126
+	FrameIndex WFRC S 0 127
+	FrameIndex WFRC T 0 128
+	FrameIndex WFRC U 0 136
+	FrameIndex WFRC V 0 137
+	FrameIndex WFRC W 0 138
+	FrameIndex WFRC X 0 139
+	FrameIndex WFRC Y 0 140
+	FrameIndex WFRC Z 0 141
+	FrameIndex WFRD A 0 142
+	FrameIndex WFRD B 0 143
+	FrameIndex WFRD C 0 151
+	FrameIndex WFRD D 0 152
+	FrameIndex WFRD E 0 153
+	FrameIndex WFRD F 0 154
+	FrameIndex WFRD G 0 155
+	FrameIndex WFRD H 0 156
+	FrameIndex WFRD I 0 157
+	FrameIndex WFRD J 0 158
+	FrameIndex WFRD U 0 170
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "beretta_helds.iqm"
+	SurfaceSkin 1 0 "beretta.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD K 1 15
+	FrameIndex WFRD K 0 15
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "colt_helds.iqm"
+	SurfaceSkin 1 0 "colt.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD L 1 30
+	FrameIndex WFRD L 0 30
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "schmeisser_helds.iqm"
+	SurfaceSkin 1 0 "schmeisser.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD M 1 45
+	FrameIndex WFRD M 0 45
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "riot_helds.iqm"
+	SurfaceSkin 1 0 "riot.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD N 1 60
+	FrameIndex WFRD N 0 60
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "coach_helds.iqm"
+	SurfaceSkin 1 0 "coach.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD O 1 75
+	FrameIndex WFRD O 0 75
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "maschine_helds.iqm"
+	SurfaceSkin 1 0 "maschine.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD P 1 90
+	FrameIndex WFRD P 0 90
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "rotary_helds.iqm"
+	SurfaceSkin 1 0 "rotary.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD Q 1 105
+	FrameIndex WFRD Q 0 105
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "saturnv_helds.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD R 1 120
+	FrameIndex WFRD R 0 120
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "nova_helds.iqm"
+	SurfaceSkin 1 0 "nova.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD S 1 135
+	FrameIndex WFRD S 0 135
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/wosf"
+	Model 1 "titan_helds.iqm"
+	SurfaceSkin 1 0 "titan.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFRD T 1 150
+	FrameIndex WFRD T 0 150
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTA A 0 166
+	FrameIndex WFTA B 0 167
+	FrameIndex WFTA C 0 168
+	FrameIndex WFTA D 0 169
+	FrameIndex WFTA E 0 161
+	FrameIndex WFTA F 0 163
+	FrameIndex WFTA G 0 164
+	FrameIndex WFTA H 0 165
+	FrameIndex WFTA I 0 16
+	FrameIndex WFTA J 0 17
+	FrameIndex WFTA K 0 18
+	FrameIndex WFTA L 0 19
+	FrameIndex WFTA M 0 20
+	FrameIndex WFTA N 0 21
+	FrameIndex WFTA O 0 22
+	FrameIndex WFTA P 0 23
+	FrameIndex WFTA Q 0 31
+	FrameIndex WFTA R 0 32
+	FrameIndex WFTA S 0 33
+	FrameIndex WFTA T 0 34
+	FrameIndex WFTA U 0 35
+	FrameIndex WFTA V 0 36
+	FrameIndex WFTA W 0 37
+	FrameIndex WFTA X 0 38
+	FrameIndex WFTA Y 0 46
+	FrameIndex WFTA Z 0 47
+	FrameIndex WFTB A 0 48
+	FrameIndex WFTB B 0 49
+	FrameIndex WFTB C 0 50
+	FrameIndex WFTB D 0 51
+	FrameIndex WFTB E 0 52
+	FrameIndex WFTB F 0 53
+	FrameIndex WFTB G 0 61
+	FrameIndex WFTB H 0 62
+	FrameIndex WFTB I 0 63
+	FrameIndex WFTB J 0 64
+	FrameIndex WFTB K 0 65
+	FrameIndex WFTB L 0 66
+	FrameIndex WFTB M 0 67
+	FrameIndex WFTB N 0 68
+	FrameIndex WFTB O 0 76
+	FrameIndex WFTB P 0 77
+	FrameIndex WFTB Q 0 78
+	FrameIndex WFTB R 0 79
+	FrameIndex WFTB S 0 80
+	FrameIndex WFTB T 0 81
+	FrameIndex WFTB U 0 82
+	FrameIndex WFTB V 0 83
+	FrameIndex WFTB W 0 91
+	FrameIndex WFTB X 0 92
+	FrameIndex WFTB Y 0 93
+	FrameIndex WFTB Z 0 94
+	FrameIndex WFTC A 0 95
+	FrameIndex WFTC B 0 96
+	FrameIndex WFTC C 0 97
+	FrameIndex WFTC D 0 98
+	FrameIndex WFTC E 0 106
+	FrameIndex WFTC F 0 107
+	FrameIndex WFTC G 0 108
+	FrameIndex WFTC H 0 109
+	FrameIndex WFTC I 0 110
+	FrameIndex WFTC J 0 111
+	FrameIndex WFTC K 0 112
+	FrameIndex WFTC L 0 113
+	FrameIndex WFTC M 0 121
+	FrameIndex WFTC N 0 122
+	FrameIndex WFTC O 0 123
+	FrameIndex WFTC P 0 124
+	FrameIndex WFTC Q 0 125
+	FrameIndex WFTC R 0 126
+	FrameIndex WFTC S 0 127
+	FrameIndex WFTC T 0 128
+	FrameIndex WFTC U 0 136
+	FrameIndex WFTC V 0 137
+	FrameIndex WFTC W 0 138
+	FrameIndex WFTC X 0 139
+	FrameIndex WFTC Y 0 140
+	FrameIndex WFTC Z 0 141
+	FrameIndex WFTD A 0 142
+	FrameIndex WFTD B 0 143
+	FrameIndex WFTD C 0 151
+	FrameIndex WFTD D 0 152
+	FrameIndex WFTD E 0 153
+	FrameIndex WFTD F 0 154
+	FrameIndex WFTD G 0 155
+	FrameIndex WFTD H 0 156
+	FrameIndex WFTD I 0 157
+	FrameIndex WFTD J 0 158
+	FrameIndex WFTD U 0 170
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "beretta_helds.iqm"
+	SurfaceSkin 1 0 "beretta.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD K 1 15
+	FrameIndex WFTD K 0 15
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "colt_helds.iqm"
+	SurfaceSkin 1 0 "colt.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD L 1 30
+	FrameIndex WFTD L 0 30
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "schmeisser_helds.iqm"
+	SurfaceSkin 1 0 "schmeisser.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD M 1 45
+	FrameIndex WFTD M 0 45
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "riot_helds.iqm"
+	SurfaceSkin 1 0 "riot.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD N 1 60
+	FrameIndex WFTD N 0 60
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "coach_helds.iqm"
+	SurfaceSkin 1 0 "coach.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD O 1 75
+	FrameIndex WFTD O 0 75
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "maschine_helds.iqm"
+	SurfaceSkin 1 0 "maschine.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD P 1 90
+	FrameIndex WFTD P 0 90
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "rotary_helds.iqm"
+	SurfaceSkin 1 0 "rotary.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD Q 1 105
+	FrameIndex WFTD Q 0 105
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "saturnv_helds.iqm"
+	SurfaceSkin 1 0 "saturnv.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD R 1 120
+	FrameIndex WFTD R 0 120
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "nova_helds.iqm"
+	SurfaceSkin 1 0 "nova.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD S 1 135
+	FrameIndex WFTD S 0 135
+}
+
+Model WOSF_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "wosf_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/wosf"
+	Model 1 "titan_helds.iqm"
+	SurfaceSkin 1 0 "titan.jpg"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex WFTD T 1 150
+	FrameIndex WFTD T 0 150
+}

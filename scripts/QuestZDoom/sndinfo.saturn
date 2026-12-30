@@ -1,0 +1,10 @@
+// Weapons of Saturn: what its missiles say (Lippeth's recordings). The guns' own are the kit's, in SNDINFO beside this
+wosf/rockethit "sounds/saturn/RLHIT.ogg"
+wosf/plasmahit1 "sounds/saturn/EXPLA0.ogg"
+wosf/plasmahit2 "sounds/saturn/EXPLB0.ogg"
+wosf/plasmahit3 "sounds/saturn/EXPLC0.ogg"
+$random wosf/plasmahit { wosf/plasmahit1 wosf/plasmahit2 wosf/plasmahit3 }
+wosf/bounce1 "sounds/saturn/GRBNCE01.ogg"
+wosf/bounce2 "sounds/saturn/GRBNCE02.ogg"
+wosf/bounce3 "sounds/saturn/GRBNCE03.ogg"
+$random wosf/bounce { wosf/bounce1 wosf/bounce2 wosf/bounce3 }

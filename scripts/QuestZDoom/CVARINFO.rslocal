@@ -1,0 +1,7 @@
+// what RS_Local.Say tells the other machines of this player's own engine settings (ZSCRIPT.rslocal). Nobody sets these by hand.
+// NOT "nosave": with that word the engine drops "user" without a sound (d_main.cpp, 17.3 too), and the setting never leaves its machine.
+noarchive user float rsl_vr_control_scheme = 0;
+noarchive user float rsl_vr_vunits_per_meter = 34;
+noarchive user float rsl_vr_weaponScale = 1;
+noarchive user float rsl_vr_height_adjust = 0;
+noarchive user float rsl_vr_crouch_use_button = 1;

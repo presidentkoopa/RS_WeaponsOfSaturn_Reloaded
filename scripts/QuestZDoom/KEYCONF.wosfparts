@@ -1,0 +1,2 @@
+addkeysection "Weapons Of Saturn Vr" wosf_partkeys
+addmenukey "Change Parts" "netevent wosf_parts"

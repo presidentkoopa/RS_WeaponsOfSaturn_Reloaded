@@ -1,0 +1,978 @@
+// Written by forge2/gun.py: do not edit.
+material texture "models/wosf/knuckles.jpg"
+{
+	normal "models/wosf/knuckles_n.jpg"
+	specular "models/wosf/knuckles_s.jpg"
+	texture f2rough "models/wosf/knuckles_r.jpg"
+	texture f2metal "models/wosf/knuckles_m.jpg"
+	brightmap "models/wosf/knuckles_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/saw.jpg"
+{
+	normal "models/wosf/saw_n.jpg"
+	specular "models/wosf/saw_s.jpg"
+	texture f2rough "models/wosf/saw_r.jpg"
+	texture f2metal "models/wosf/saw_m.jpg"
+	brightmap "models/wosf/saw_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/beretta.jpg"
+{
+	normal "models/wosf/beretta_n.jpg"
+	specular "models/wosf/beretta_s.jpg"
+	texture f2rough "models/wosf/beretta_r.jpg"
+	texture f2metal "models/wosf/beretta_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/colt.jpg"
+{
+	normal "models/wosf/colt_n.jpg"
+	specular "models/wosf/colt_s.jpg"
+	texture f2rough "models/wosf/colt_r.jpg"
+	texture f2metal "models/wosf/colt_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/schmeisser.jpg"
+{
+	normal "models/wosf/schmeisser_n.jpg"
+	specular "models/wosf/schmeisser_s.jpg"
+	texture f2rough "models/wosf/schmeisser_r.jpg"
+	texture f2metal "models/wosf/schmeisser_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/riot.jpg"
+{
+	normal "models/wosf/riot_n.jpg"
+	specular "models/wosf/riot_s.jpg"
+	texture f2rough "models/wosf/riot_r.jpg"
+	texture f2metal "models/wosf/riot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/coach.jpg"
+{
+	normal "models/wosf/coach_n.jpg"
+	specular "models/wosf/coach_s.jpg"
+	texture f2rough "models/wosf/coach_r.jpg"
+	texture f2metal "models/wosf/coach_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/maschine.jpg"
+{
+	normal "models/wosf/maschine_n.jpg"
+	specular "models/wosf/maschine_s.jpg"
+	texture f2rough "models/wosf/maschine_r.jpg"
+	texture f2metal "models/wosf/maschine_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/rotary.jpg"
+{
+	normal "models/wosf/rotary_n.jpg"
+	specular "models/wosf/rotary_s.jpg"
+	texture f2rough "models/wosf/rotary_r.jpg"
+	texture f2metal "models/wosf/rotary_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/saturnv.jpg"
+{
+	normal "models/wosf/saturnv_n.jpg"
+	specular "models/wosf/saturnv_s.jpg"
+	texture f2rough "models/wosf/saturnv_r.jpg"
+	texture f2metal "models/wosf/saturnv_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/nova.jpg"
+{
+	normal "models/wosf/nova_n.jpg"
+	specular "models/wosf/nova_s.jpg"
+	texture f2rough "models/wosf/nova_r.jpg"
+	texture f2metal "models/wosf/nova_m.jpg"
+	brightmap "models/wosf/nova_g.jpg"
+	shader "shaders/f2/shine_pulse.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/titan.jpg"
+{
+	normal "models/wosf/titan_n.jpg"
+	specular "models/wosf/titan_s.jpg"
+	texture f2rough "models/wosf/titan_r.jpg"
+	texture f2metal "models/wosf/titan_m.jpg"
+	brightmap "models/wosf/titan_g.jpg"
+	shader "shaders/f2/shine_flow.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_knucklesfront.jpg"
+{
+	normal "models/wosf/part_knucklesfront_n.jpg"
+	specular "models/wosf/part_knucklesfront_s.jpg"
+	texture f2rough "models/wosf/part_knucklesfront_r.jpg"
+	texture f2metal "models/wosf/part_knucklesfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_knucklesfronthammer.jpg"
+{
+	normal "models/wosf/part_knucklesfronthammer_n.jpg"
+	specular "models/wosf/part_knucklesfronthammer_s.jpg"
+	texture f2rough "models/wosf/part_knucklesfronthammer_r.jpg"
+	texture f2metal "models/wosf/part_knucklesfronthammer_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_sawbarrel.jpg"
+{
+	normal "models/wosf/part_sawbarrel_n.jpg"
+	specular "models/wosf/part_sawbarrel_s.jpg"
+	texture f2rough "models/wosf/part_sawbarrel_r.jpg"
+	texture f2metal "models/wosf/part_sawbarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_sawbarrelholes.jpg"
+{
+	normal "models/wosf/part_sawbarrelholes_n.jpg"
+	specular "models/wosf/part_sawbarrelholes_s.jpg"
+	texture f2rough "models/wosf/part_sawbarrelholes_r.jpg"
+	texture f2metal "models/wosf/part_sawbarrelholes_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_sawfront.jpg"
+{
+	normal "models/wosf/part_sawfront_n.jpg"
+	specular "models/wosf/part_sawfront_s.jpg"
+	texture f2rough "models/wosf/part_sawfront_r.jpg"
+	texture f2metal "models/wosf/part_sawfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_sawfrontguard.jpg"
+{
+	normal "models/wosf/part_sawfrontguard_n.jpg"
+	specular "models/wosf/part_sawfrontguard_s.jpg"
+	texture f2rough "models/wosf/part_sawfrontguard_r.jpg"
+	texture f2metal "models/wosf/part_sawfrontguard_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_sawstock.jpg"
+{
+	normal "models/wosf/part_sawstock_n.jpg"
+	specular "models/wosf/part_sawstock_s.jpg"
+	texture f2rough "models/wosf/part_sawstock_r.jpg"
+	texture f2metal "models/wosf/part_sawstock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_berettabarrel.jpg"
+{
+	normal "models/wosf/part_berettabarrel_n.jpg"
+	specular "models/wosf/part_berettabarrel_s.jpg"
+	texture f2rough "models/wosf/part_berettabarrel_r.jpg"
+	texture f2metal "models/wosf/part_berettabarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_berettafront.jpg"
+{
+	normal "models/wosf/part_berettafront_n.jpg"
+	specular "models/wosf/part_berettafront_s.jpg"
+	texture f2rough "models/wosf/part_berettafront_r.jpg"
+	texture f2metal "models/wosf/part_berettafront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_berettastock.jpg"
+{
+	normal "models/wosf/part_berettastock_n.jpg"
+	specular "models/wosf/part_berettastock_s.jpg"
+	texture f2rough "models/wosf/part_berettastock_r.jpg"
+	texture f2metal "models/wosf/part_berettastock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_berettasight.jpg"
+{
+	normal "models/wosf/part_berettasight_n.jpg"
+	specular "models/wosf/part_berettasight_s.jpg"
+	texture f2rough "models/wosf/part_berettasight_r.jpg"
+	texture f2metal "models/wosf/part_berettasight_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_berettasightdot.jpg"
+{
+	normal "models/wosf/part_berettasightdot_n.jpg"
+	specular "models/wosf/part_berettasightdot_s.jpg"
+	texture f2rough "models/wosf/part_berettasightdot_r.jpg"
+	texture f2metal "models/wosf/part_berettasightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_berettasightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_berettasightdot_lens_mark.jpg"
+}
+
+material texture "models/wosf/part_berettamaglong.jpg"
+{
+	normal "models/wosf/part_berettamaglong_n.jpg"
+	specular "models/wosf/part_berettamaglong_s.jpg"
+	texture f2rough "models/wosf/part_berettamaglong_r.jpg"
+	texture f2metal "models/wosf/part_berettamaglong_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_coltbarrel.jpg"
+{
+	normal "models/wosf/part_coltbarrel_n.jpg"
+	specular "models/wosf/part_coltbarrel_s.jpg"
+	texture f2rough "models/wosf/part_coltbarrel_r.jpg"
+	texture f2metal "models/wosf/part_coltbarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_coltfront.jpg"
+{
+	normal "models/wosf/part_coltfront_n.jpg"
+	specular "models/wosf/part_coltfront_s.jpg"
+	texture f2rough "models/wosf/part_coltfront_r.jpg"
+	texture f2metal "models/wosf/part_coltfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_coltstock.jpg"
+{
+	normal "models/wosf/part_coltstock_n.jpg"
+	specular "models/wosf/part_coltstock_s.jpg"
+	texture f2rough "models/wosf/part_coltstock_r.jpg"
+	texture f2metal "models/wosf/part_coltstock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_coltsight.jpg"
+{
+	normal "models/wosf/part_coltsight_n.jpg"
+	specular "models/wosf/part_coltsight_s.jpg"
+	texture f2rough "models/wosf/part_coltsight_r.jpg"
+	texture f2metal "models/wosf/part_coltsight_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_coltsightdot.jpg"
+{
+	normal "models/wosf/part_coltsightdot_n.jpg"
+	specular "models/wosf/part_coltsightdot_s.jpg"
+	texture f2rough "models/wosf/part_coltsightdot_r.jpg"
+	texture f2metal "models/wosf/part_coltsightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_coltsightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_coltsightdot_lens_mark.jpg"
+}
+
+material texture "models/wosf/part_coltmaglong.jpg"
+{
+	normal "models/wosf/part_coltmaglong_n.jpg"
+	specular "models/wosf/part_coltmaglong_s.jpg"
+	texture f2rough "models/wosf/part_coltmaglong_r.jpg"
+	texture f2metal "models/wosf/part_coltmaglong_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_schmeisserbarrel.jpg"
+{
+	normal "models/wosf/part_schmeisserbarrel_n.jpg"
+	specular "models/wosf/part_schmeisserbarrel_s.jpg"
+	texture f2rough "models/wosf/part_schmeisserbarrel_r.jpg"
+	texture f2metal "models/wosf/part_schmeisserbarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_schmeisserbarrelshort.jpg"
+{
+	normal "models/wosf/part_schmeisserbarrelshort_n.jpg"
+	specular "models/wosf/part_schmeisserbarrelshort_s.jpg"
+	texture f2rough "models/wosf/part_schmeisserbarrelshort_r.jpg"
+	texture f2metal "models/wosf/part_schmeisserbarrelshort_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_schmeisserfront.jpg"
+{
+	normal "models/wosf/part_schmeisserfront_n.jpg"
+	specular "models/wosf/part_schmeisserfront_s.jpg"
+	texture f2rough "models/wosf/part_schmeisserfront_r.jpg"
+	texture f2metal "models/wosf/part_schmeisserfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_schmeisserstockfolded.jpg"
+{
+	normal "models/wosf/part_schmeisserstockfolded_n.jpg"
+	specular "models/wosf/part_schmeisserstockfolded_s.jpg"
+	texture f2rough "models/wosf/part_schmeisserstockfolded_r.jpg"
+	texture f2metal "models/wosf/part_schmeisserstockfolded_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_schmeissersightleaf.jpg"
+{
+	normal "models/wosf/part_schmeissersightleaf_n.jpg"
+	specular "models/wosf/part_schmeissersightleaf_s.jpg"
+	texture f2rough "models/wosf/part_schmeissersightleaf_r.jpg"
+	texture f2metal "models/wosf/part_schmeissersightleaf_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_schmeissersightdot.jpg"
+{
+	normal "models/wosf/part_schmeissersightdot_n.jpg"
+	specular "models/wosf/part_schmeissersightdot_s.jpg"
+	texture f2rough "models/wosf/part_schmeissersightdot_r.jpg"
+	texture f2metal "models/wosf/part_schmeissersightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_schmeissersightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_schmeissersightdot_lens_mark.jpg"
+}
+
+material texture "models/wosf/part_riotbarrel.jpg"
+{
+	normal "models/wosf/part_riotbarrel_n.jpg"
+	specular "models/wosf/part_riotbarrel_s.jpg"
+	texture f2rough "models/wosf/part_riotbarrel_r.jpg"
+	texture f2metal "models/wosf/part_riotbarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_riotbarrellong.jpg"
+{
+	normal "models/wosf/part_riotbarrellong_n.jpg"
+	specular "models/wosf/part_riotbarrellong_s.jpg"
+	texture f2rough "models/wosf/part_riotbarrellong_r.jpg"
+	texture f2metal "models/wosf/part_riotbarrellong_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_riotfront.jpg"
+{
+	normal "models/wosf/part_riotfront_n.jpg"
+	specular "models/wosf/part_riotfront_s.jpg"
+	texture f2rough "models/wosf/part_riotfront_r.jpg"
+	texture f2metal "models/wosf/part_riotfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_riotstock.jpg"
+{
+	normal "models/wosf/part_riotstock_n.jpg"
+	specular "models/wosf/part_riotstock_s.jpg"
+	texture f2rough "models/wosf/part_riotstock_r.jpg"
+	texture f2metal "models/wosf/part_riotstock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_riotstocknone.jpg"
+{
+	normal "models/wosf/part_riotstocknone_n.jpg"
+	specular "models/wosf/part_riotstocknone_s.jpg"
+	texture f2rough "models/wosf/part_riotstocknone_r.jpg"
+	texture f2metal "models/wosf/part_riotstocknone_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_riotsight.jpg"
+{
+	normal "models/wosf/part_riotsight_n.jpg"
+	specular "models/wosf/part_riotsight_s.jpg"
+	texture f2rough "models/wosf/part_riotsight_r.jpg"
+	texture f2metal "models/wosf/part_riotsight_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_coachbarrel.jpg"
+{
+	normal "models/wosf/part_coachbarrel_n.jpg"
+	specular "models/wosf/part_coachbarrel_s.jpg"
+	texture f2rough "models/wosf/part_coachbarrel_r.jpg"
+	texture f2metal "models/wosf/part_coachbarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_coachbarrellong.jpg"
+{
+	normal "models/wosf/part_coachbarrellong_n.jpg"
+	specular "models/wosf/part_coachbarrellong_s.jpg"
+	texture f2rough "models/wosf/part_coachbarrellong_r.jpg"
+	texture f2metal "models/wosf/part_coachbarrellong_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_coachfront.jpg"
+{
+	normal "models/wosf/part_coachfront_n.jpg"
+	specular "models/wosf/part_coachfront_s.jpg"
+	texture f2rough "models/wosf/part_coachfront_r.jpg"
+	texture f2metal "models/wosf/part_coachfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_coachstock.jpg"
+{
+	normal "models/wosf/part_coachstock_n.jpg"
+	specular "models/wosf/part_coachstock_s.jpg"
+	texture f2rough "models/wosf/part_coachstock_r.jpg"
+	texture f2metal "models/wosf/part_coachstock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_coachstocksteel.jpg"
+{
+	normal "models/wosf/part_coachstocksteel_n.jpg"
+	specular "models/wosf/part_coachstocksteel_s.jpg"
+	texture f2rough "models/wosf/part_coachstocksteel_r.jpg"
+	texture f2metal "models/wosf/part_coachstocksteel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_maschinebarrel.jpg"
+{
+	normal "models/wosf/part_maschinebarrel_n.jpg"
+	specular "models/wosf/part_maschinebarrel_s.jpg"
+	texture f2rough "models/wosf/part_maschinebarrel_r.jpg"
+	texture f2metal "models/wosf/part_maschinebarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_maschinebarrelshort.jpg"
+{
+	normal "models/wosf/part_maschinebarrelshort_n.jpg"
+	specular "models/wosf/part_maschinebarrelshort_s.jpg"
+	texture f2rough "models/wosf/part_maschinebarrelshort_r.jpg"
+	texture f2metal "models/wosf/part_maschinebarrelshort_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_maschinefront.jpg"
+{
+	normal "models/wosf/part_maschinefront_n.jpg"
+	specular "models/wosf/part_maschinefront_s.jpg"
+	texture f2rough "models/wosf/part_maschinefront_r.jpg"
+	texture f2metal "models/wosf/part_maschinefront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_maschinestock.jpg"
+{
+	normal "models/wosf/part_maschinestock_n.jpg"
+	specular "models/wosf/part_maschinestock_s.jpg"
+	texture f2rough "models/wosf/part_maschinestock_r.jpg"
+	texture f2metal "models/wosf/part_maschinestock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_maschinesight.jpg"
+{
+	normal "models/wosf/part_maschinesight_n.jpg"
+	specular "models/wosf/part_maschinesight_s.jpg"
+	texture f2rough "models/wosf/part_maschinesight_r.jpg"
+	texture f2metal "models/wosf/part_maschinesight_m.jpg"
+	brightmap "models/wosf/part_maschinesight_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_maschinesightscope.jpg"
+{
+	normal "models/wosf/part_maschinesightscope_n.jpg"
+	specular "models/wosf/part_maschinesightscope_s.jpg"
+	texture f2rough "models/wosf/part_maschinesightscope_r.jpg"
+	texture f2metal "models/wosf/part_maschinesightscope_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_rotarybarrel.jpg"
+{
+	normal "models/wosf/part_rotarybarrel_n.jpg"
+	specular "models/wosf/part_rotarybarrel_s.jpg"
+	texture f2rough "models/wosf/part_rotarybarrel_r.jpg"
+	texture f2metal "models/wosf/part_rotarybarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_rotarybarrellong.jpg"
+{
+	normal "models/wosf/part_rotarybarrellong_n.jpg"
+	specular "models/wosf/part_rotarybarrellong_s.jpg"
+	texture f2rough "models/wosf/part_rotarybarrellong_r.jpg"
+	texture f2metal "models/wosf/part_rotarybarrellong_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_rotaryfront.jpg"
+{
+	normal "models/wosf/part_rotaryfront_n.jpg"
+	specular "models/wosf/part_rotaryfront_s.jpg"
+	texture f2rough "models/wosf/part_rotaryfront_r.jpg"
+	texture f2metal "models/wosf/part_rotaryfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_rotarystock.jpg"
+{
+	normal "models/wosf/part_rotarystock_n.jpg"
+	specular "models/wosf/part_rotarystock_s.jpg"
+	texture f2rough "models/wosf/part_rotarystock_r.jpg"
+	texture f2metal "models/wosf/part_rotarystock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_rotarysight.jpg"
+{
+	normal "models/wosf/part_rotarysight_n.jpg"
+	specular "models/wosf/part_rotarysight_s.jpg"
+	texture f2rough "models/wosf/part_rotarysight_r.jpg"
+	texture f2metal "models/wosf/part_rotarysight_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_rotarysightdot.jpg"
+{
+	normal "models/wosf/part_rotarysightdot_n.jpg"
+	specular "models/wosf/part_rotarysightdot_s.jpg"
+	texture f2rough "models/wosf/part_rotarysightdot_r.jpg"
+	texture f2metal "models/wosf/part_rotarysightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_rotarysightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_rotarysightdot_lens_mark.jpg"
+}
+
+
+material texture "models/wosf/part_saturnvbarrel.jpg"
+{
+	normal "models/wosf/part_saturnvbarrel_n.jpg"
+	specular "models/wosf/part_saturnvbarrel_s.jpg"
+	texture f2rough "models/wosf/part_saturnvbarrel_r.jpg"
+	texture f2metal "models/wosf/part_saturnvbarrel_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_saturnvbarrelshort.jpg"
+{
+	normal "models/wosf/part_saturnvbarrelshort_n.jpg"
+	specular "models/wosf/part_saturnvbarrelshort_s.jpg"
+	texture f2rough "models/wosf/part_saturnvbarrelshort_r.jpg"
+	texture f2metal "models/wosf/part_saturnvbarrelshort_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_saturnvfront.jpg"
+{
+	normal "models/wosf/part_saturnvfront_n.jpg"
+	specular "models/wosf/part_saturnvfront_s.jpg"
+	texture f2rough "models/wosf/part_saturnvfront_r.jpg"
+	texture f2metal "models/wosf/part_saturnvfront_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_saturnvstock.jpg"
+{
+	normal "models/wosf/part_saturnvstock_n.jpg"
+	specular "models/wosf/part_saturnvstock_s.jpg"
+	texture f2rough "models/wosf/part_saturnvstock_r.jpg"
+	texture f2metal "models/wosf/part_saturnvstock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_saturnvsight.jpg"
+{
+	normal "models/wosf/part_saturnvsight_n.jpg"
+	specular "models/wosf/part_saturnvsight_s.jpg"
+	texture f2rough "models/wosf/part_saturnvsight_r.jpg"
+	texture f2metal "models/wosf/part_saturnvsight_m.jpg"
+	brightmap "models/wosf/part_saturnvsight_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_saturnvsightdot.jpg"
+{
+	normal "models/wosf/part_saturnvsightdot_n.jpg"
+	specular "models/wosf/part_saturnvsightdot_s.jpg"
+	texture f2rough "models/wosf/part_saturnvsightdot_r.jpg"
+	texture f2metal "models/wosf/part_saturnvsightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_saturnvsightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_saturnvsightdot_lens_mark.jpg"
+}
+
+
+material texture "models/wosf/part_novabarrel.jpg"
+{
+	normal "models/wosf/part_novabarrel_n.jpg"
+	specular "models/wosf/part_novabarrel_s.jpg"
+	texture f2rough "models/wosf/part_novabarrel_r.jpg"
+	texture f2metal "models/wosf/part_novabarrel_m.jpg"
+	brightmap "models/wosf/part_novabarrel_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_novabarrelshort.jpg"
+{
+	normal "models/wosf/part_novabarrelshort_n.jpg"
+	specular "models/wosf/part_novabarrelshort_s.jpg"
+	texture f2rough "models/wosf/part_novabarrelshort_r.jpg"
+	texture f2metal "models/wosf/part_novabarrelshort_m.jpg"
+	brightmap "models/wosf/part_novabarrelshort_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_novafront.jpg"
+{
+	normal "models/wosf/part_novafront_n.jpg"
+	specular "models/wosf/part_novafront_s.jpg"
+	texture f2rough "models/wosf/part_novafront_r.jpg"
+	texture f2metal "models/wosf/part_novafront_m.jpg"
+	brightmap "models/wosf/part_novafront_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_novastock.jpg"
+{
+	normal "models/wosf/part_novastock_n.jpg"
+	specular "models/wosf/part_novastock_s.jpg"
+	texture f2rough "models/wosf/part_novastock_r.jpg"
+	texture f2metal "models/wosf/part_novastock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_novasight.jpg"
+{
+	normal "models/wosf/part_novasight_n.jpg"
+	specular "models/wosf/part_novasight_s.jpg"
+	texture f2rough "models/wosf/part_novasight_r.jpg"
+	texture f2metal "models/wosf/part_novasight_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_novasightdot.jpg"
+{
+	normal "models/wosf/part_novasightdot_n.jpg"
+	specular "models/wosf/part_novasightdot_s.jpg"
+	texture f2rough "models/wosf/part_novasightdot_r.jpg"
+	texture f2metal "models/wosf/part_novasightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_novasightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_novasightdot_lens_mark.jpg"
+}
+
+material texture "models/wosf/part_titanbarrel.jpg"
+{
+	normal "models/wosf/part_titanbarrel_n.jpg"
+	specular "models/wosf/part_titanbarrel_s.jpg"
+	texture f2rough "models/wosf/part_titanbarrel_r.jpg"
+	texture f2metal "models/wosf/part_titanbarrel_m.jpg"
+	brightmap "models/wosf/part_titanbarrel_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_titanbarrellong.jpg"
+{
+	normal "models/wosf/part_titanbarrellong_n.jpg"
+	specular "models/wosf/part_titanbarrellong_s.jpg"
+	texture f2rough "models/wosf/part_titanbarrellong_r.jpg"
+	texture f2metal "models/wosf/part_titanbarrellong_m.jpg"
+	brightmap "models/wosf/part_titanbarrellong_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_titanfront.jpg"
+{
+	normal "models/wosf/part_titanfront_n.jpg"
+	specular "models/wosf/part_titanfront_s.jpg"
+	texture f2rough "models/wosf/part_titanfront_r.jpg"
+	texture f2metal "models/wosf/part_titanfront_m.jpg"
+	brightmap "models/wosf/part_titanfront_g.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_titanstock.jpg"
+{
+	normal "models/wosf/part_titanstock_n.jpg"
+	specular "models/wosf/part_titanstock_s.jpg"
+	texture f2rough "models/wosf/part_titanstock_r.jpg"
+	texture f2metal "models/wosf/part_titanstock_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/wosf/part_titansight.jpg"
+{
+	normal "models/wosf/part_titansight_n.jpg"
+	specular "models/wosf/part_titansight_s.jpg"
+	texture f2rough "models/wosf/part_titansight_r.jpg"
+	texture f2metal "models/wosf/part_titansight_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/wosf/part_titansightdot.jpg"
+{
+	normal "models/wosf/part_titansightdot_n.jpg"
+	specular "models/wosf/part_titansightdot_s.jpg"
+	texture f2rough "models/wosf/part_titansightdot_r.jpg"
+	texture f2metal "models/wosf/part_titansightdot_m.jpg"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/wosf/part_titansightdot_lens.jpg"
+{
+	shader "shaders/wosf_reflex.fp"
+	texture MARK "models/wosf/part_titansightdot_lens_mark.jpg"
+}

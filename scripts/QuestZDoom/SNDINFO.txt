@@ -1,0 +1,403 @@
+wosf/knuckles/hit0 "sounds/knuckles_hit0.ogg"
+wosf/knuckles/hit1 "sounds/knuckles_hit1.ogg"
+wosf/knuckles/hit2 "sounds/knuckles_hit2.ogg"
+$random wosf/knuckles/hit { wosf/knuckles/hit0 wosf/knuckles/hit1 wosf/knuckles/hit2 }
+wosf/knuckles/clang0 "sounds/knuckles_clang0.ogg"
+wosf/knuckles/clang1 "sounds/knuckles_clang1.ogg"
+wosf/knuckles/clang2 "sounds/knuckles_clang2.ogg"
+$random wosf/knuckles/clang { wosf/knuckles/clang0 wosf/knuckles/clang1 wosf/knuckles/clang2 }
+wosf/saw/up "sounds/saw_up0.ogg"
+wosf/saw/idle "sounds/saw_idle0.ogg"
+wosf/saw/full "sounds/saw_full0.ogg"
+wosf/saw/rack "sounds/saw_rack0.ogg"
+wosf/beretta/fire0 "sounds/beretta_fire0.ogg"
+wosf/beretta/fire1 "sounds/beretta_fire1.ogg"
+wosf/beretta/fire2 "sounds/beretta_fire2.ogg"
+$random wosf/beretta/fire { wosf/beretta/fire0 wosf/beretta/fire1 wosf/beretta/fire2 }
+$limit wosf/beretta/fire 0
+$pitchset wosf/beretta/fire 0.96 1.04
+wosf/beretta/dry "sounds/beretta_dry0.ogg"
+wosf/beretta/up "sounds/beretta_up0.ogg"
+wosf/beretta/magin "sounds/beretta_magin0.ogg"
+wosf/beretta/magup "sounds/beretta_magup0.ogg"
+wosf/beretta/magout "sounds/beretta_magout0.ogg"
+wosf/beretta/magslap "sounds/beretta_magslap0.ogg"
+wosf/beretta/magdrop "sounds/beretta_magdrop0.ogg"
+wosf/beretta/rack "sounds/beretta_rack0.ogg"
+wosf/beretta/close "sounds/beretta_close0.ogg"
+wosf/beretta/case0 "sounds/beretta_case0.ogg"
+wosf/beretta/case1 "sounds/beretta_case1.ogg"
+wosf/beretta/case2 "sounds/beretta_case2.ogg"
+$random wosf/beretta/case { wosf/beretta/case0 wosf/beretta/case1 wosf/beretta/case2 }
+$limit wosf/beretta/case 5
+wosf/beretta/twirl "sounds/beretta_twirl0.ogg"
+wosf/beretta/catch "sounds/beretta_catch0.ogg"
+wosf/beretta/safe "sounds/beretta_safe0.ogg"
+wosf/beretta/blow "sounds/beretta_blow0.ogg"
+wosf/colt/fire0 "sounds/colt_fire0.ogg"
+wosf/colt/fire1 "sounds/colt_fire1.ogg"
+wosf/colt/fire2 "sounds/colt_fire2.ogg"
+wosf/colt/fire3 "sounds/colt_fire3.ogg"
+$random wosf/colt/fire { wosf/colt/fire0 wosf/colt/fire1 wosf/colt/fire2 wosf/colt/fire3 }
+$limit wosf/colt/fire 0
+$pitchset wosf/colt/fire 0.96 1.04
+wosf/colt/dry "sounds/colt_dry0.ogg"
+wosf/colt/up "sounds/colt_up0.ogg"
+wosf/colt/magin "sounds/colt_magin0.ogg"
+wosf/colt/magup "sounds/colt_magup0.ogg"
+wosf/colt/magout "sounds/colt_magout0.ogg"
+wosf/colt/magslap "sounds/colt_magslap0.ogg"
+wosf/colt/magdrop "sounds/colt_magdrop0.ogg"
+wosf/colt/rack "sounds/colt_rack0.ogg"
+wosf/colt/close "sounds/colt_close0.ogg"
+wosf/colt/case0 "sounds/colt_case0.ogg"
+wosf/colt/case1 "sounds/colt_case1.ogg"
+wosf/colt/case2 "sounds/colt_case2.ogg"
+$random wosf/colt/case { wosf/colt/case0 wosf/colt/case1 wosf/colt/case2 }
+$limit wosf/colt/case 5
+wosf/colt/twirl "sounds/colt_twirl0.ogg"
+wosf/colt/catch "sounds/colt_catch0.ogg"
+wosf/colt/safe "sounds/colt_safe0.ogg"
+wosf/colt/blow "sounds/colt_blow0.ogg"
+wosf/schmeisser/fire "sounds/schmeisser_fire0.ogg"
+$limit wosf/schmeisser/fire 0
+$pitchset wosf/schmeisser/fire 0.96 1.04
+wosf/schmeisser/dry "sounds/schmeisser_dry0.ogg"
+wosf/schmeisser/up "sounds/schmeisser_up0.ogg"
+wosf/schmeisser/magin "sounds/schmeisser_magin0.ogg"
+wosf/schmeisser/magup "sounds/schmeisser_magup0.ogg"
+wosf/schmeisser/magout "sounds/schmeisser_magout0.ogg"
+wosf/schmeisser/magslap "sounds/schmeisser_magslap0.ogg"
+wosf/schmeisser/magdrop "sounds/schmeisser_magdrop0.ogg"
+wosf/schmeisser/rack "sounds/schmeisser_rack0.ogg"
+wosf/schmeisser/close "sounds/schmeisser_close0.ogg"
+wosf/schmeisser/case0 "sounds/schmeisser_case0.ogg"
+wosf/schmeisser/case1 "sounds/schmeisser_case1.ogg"
+wosf/schmeisser/case2 "sounds/schmeisser_case2.ogg"
+$random wosf/schmeisser/case { wosf/schmeisser/case0 wosf/schmeisser/case1 wosf/schmeisser/case2 }
+$limit wosf/schmeisser/case 5
+wosf/schmeisser/blow "sounds/schmeisser_blow0.ogg"
+wosf/riot/fire0 "sounds/riot_fire0.ogg"
+wosf/riot/fire1 "sounds/riot_fire1.ogg"
+wosf/riot/fire2 "sounds/riot_fire2.ogg"
+$random wosf/riot/fire { wosf/riot/fire0 wosf/riot/fire1 wosf/riot/fire2 }
+$limit wosf/riot/fire 0
+$pitchset wosf/riot/fire 0.96 1.04
+wosf/riot/dry "sounds/riot_dry0.ogg"
+wosf/riot/up "sounds/riot_up0.ogg"
+wosf/riot/magin0 "sounds/riot_magin0.ogg"
+wosf/riot/magin1 "sounds/riot_magin1.ogg"
+wosf/riot/magin2 "sounds/riot_magin2.ogg"
+wosf/riot/magin3 "sounds/riot_magin3.ogg"
+wosf/riot/magin4 "sounds/riot_magin4.ogg"
+wosf/riot/magin5 "sounds/riot_magin5.ogg"
+wosf/riot/magin6 "sounds/riot_magin6.ogg"
+wosf/riot/magin7 "sounds/riot_magin7.ogg"
+$random wosf/riot/magin { wosf/riot/magin0 wosf/riot/magin1 wosf/riot/magin2 wosf/riot/magin3 wosf/riot/magin4 wosf/riot/magin5 wosf/riot/magin6 wosf/riot/magin7 }
+wosf/riot/magup "sounds/riot_magup0.ogg"
+wosf/riot/rack "sounds/riot_rack0.ogg"
+wosf/riot/close "sounds/riot_close0.ogg"
+wosf/riot/case0 "sounds/riot_case0.ogg"
+wosf/riot/case1 "sounds/riot_case1.ogg"
+wosf/riot/case2 "sounds/riot_case2.ogg"
+wosf/riot/case3 "sounds/riot_case3.ogg"
+$random wosf/riot/case { wosf/riot/case0 wosf/riot/case1 wosf/riot/case2 wosf/riot/case3 }
+$limit wosf/riot/case 5
+wosf/riot/blow "sounds/riot_blow0.ogg"
+wosf/riot/shot1 "sounds/riot_shot1_0.ogg"
+$limit wosf/riot/shot1 0
+$pitchset wosf/riot/shot1 0.96 1.04
+wosf/coach/fire0 "sounds/coach_fire0.ogg"
+wosf/coach/fire1 "sounds/coach_fire1.ogg"
+$random wosf/coach/fire { wosf/coach/fire0 wosf/coach/fire1 }
+$limit wosf/coach/fire 0
+$pitchset wosf/coach/fire 0.96 1.04
+wosf/coach/dry "sounds/coach_dry0.ogg"
+wosf/coach/up "sounds/coach_up0.ogg"
+wosf/coach/magin "sounds/coach_magin0.ogg"
+wosf/coach/magup "sounds/coach_magup0.ogg"
+wosf/coach/rack "sounds/coach_rack0.ogg"
+wosf/coach/close "sounds/coach_close0.ogg"
+wosf/coach/case0 "sounds/coach_case0.ogg"
+wosf/coach/case1 "sounds/coach_case1.ogg"
+$random wosf/coach/case { wosf/coach/case0 wosf/coach/case1 }
+$limit wosf/coach/case 5
+wosf/coach/blow "sounds/coach_blow0.ogg"
+wosf/coach/shot1_0 "sounds/coach_shot1_0.ogg"
+wosf/coach/shot1_1 "sounds/coach_shot1_1.ogg"
+$random wosf/coach/shot1 { wosf/coach/shot1_0 wosf/coach/shot1_1 }
+$limit wosf/coach/shot1 0
+$pitchset wosf/coach/shot1 0.96 1.04
+wosf/maschine/fire0 "sounds/maschine_fire0.ogg"
+wosf/maschine/fire1 "sounds/maschine_fire1.ogg"
+wosf/maschine/fire2 "sounds/maschine_fire2.ogg"
+$random wosf/maschine/fire { wosf/maschine/fire0 wosf/maschine/fire1 wosf/maschine/fire2 }
+$limit wosf/maschine/fire 0
+$pitchset wosf/maschine/fire 0.96 1.04
+wosf/maschine/dry "sounds/maschine_dry0.ogg"
+wosf/maschine/up "sounds/maschine_up0.ogg"
+wosf/maschine/magin "sounds/maschine_magin0.ogg"
+wosf/maschine/magup "sounds/maschine_magup0.ogg"
+wosf/maschine/magout "sounds/maschine_magout0.ogg"
+wosf/maschine/magslap "sounds/maschine_magslap0.ogg"
+wosf/maschine/magdrop "sounds/maschine_magdrop0.ogg"
+wosf/maschine/rack "sounds/maschine_rack0.ogg"
+wosf/maschine/close "sounds/maschine_close0.ogg"
+wosf/maschine/case0 "sounds/maschine_case0.ogg"
+wosf/maschine/case1 "sounds/maschine_case1.ogg"
+wosf/maschine/case2 "sounds/maschine_case2.ogg"
+$random wosf/maschine/case { wosf/maschine/case0 wosf/maschine/case1 wosf/maschine/case2 }
+$limit wosf/maschine/case 5
+wosf/maschine/blow "sounds/maschine_blow0.ogg"
+wosf/rotary/fire "sounds/rotary_fire0.ogg"
+$limit wosf/rotary/fire 0
+$pitchset wosf/rotary/fire 0.96 1.04
+wosf/rotary/dry "sounds/rotary_dry0.ogg"
+wosf/rotary/up "sounds/rotary_up0.ogg"
+wosf/rotary/magin "sounds/rotary_magin0.ogg"
+wosf/rotary/magup "sounds/rotary_magup0.ogg"
+wosf/rotary/magout "sounds/rotary_magout0.ogg"
+wosf/rotary/magslap "sounds/rotary_magslap0.ogg"
+wosf/rotary/magdrop0 "sounds/rotary_magdrop0.ogg"
+wosf/rotary/magdrop1 "sounds/rotary_magdrop1.ogg"
+$random wosf/rotary/magdrop { wosf/rotary/magdrop0 wosf/rotary/magdrop1 }
+wosf/rotary/case0 "sounds/rotary_case0.ogg"
+wosf/rotary/case1 "sounds/rotary_case1.ogg"
+wosf/rotary/case2 "sounds/rotary_case2.ogg"
+$random wosf/rotary/case { wosf/rotary/case0 wosf/rotary/case1 wosf/rotary/case2 }
+$limit wosf/rotary/case 5
+wosf/rotary/tick "sounds/rotary_tick0.ogg"
+$limit wosf/rotary/tick 5
+wosf/rotary/blow "sounds/rotary_blow0.ogg"
+wosf/rotary/shot1_0 "sounds/rotary_shot1_0.ogg"
+wosf/rotary/shot1_1 "sounds/rotary_shot1_1.ogg"
+wosf/rotary/shot1_2 "sounds/rotary_shot1_2.ogg"
+$random wosf/rotary/shot1 { wosf/rotary/shot1_0 wosf/rotary/shot1_1 wosf/rotary/shot1_2 }
+$limit wosf/rotary/shot1 0
+$pitchset wosf/rotary/shot1 0.96 1.04
+wosf/saturnv/fire "sounds/saturnv_fire0.ogg"
+$limit wosf/saturnv/fire 0
+$pitchset wosf/saturnv/fire 0.96 1.04
+wosf/saturnv/dry "sounds/saturnv_dry0.ogg"
+wosf/saturnv/up "sounds/saturnv_up0.ogg"
+wosf/saturnv/magin "sounds/saturnv_magin0.ogg"
+wosf/saturnv/magup "sounds/saturnv_magup0.ogg"
+wosf/doom1/open "sounds/doom1_open.ogg"
+$alias wosf/saturnv/select_1 wosf/doom1/open
+$alias wosf/saturnv/select weapons/sshoto
+wosf/saturnv/tick "sounds/saturnv_tick0.ogg"
+$limit wosf/saturnv/tick 5
+wosf/saturnv/shot2 "sounds/saturnv_shot2_0.ogg"
+$limit wosf/saturnv/shot2 0
+$pitchset wosf/saturnv/shot2 0.96 1.04
+wosf/nova/fire0 "sounds/nova_fire0.ogg"
+wosf/nova/fire1 "sounds/nova_fire1.ogg"
+wosf/nova/fire2 "sounds/nova_fire2.ogg"
+$random wosf/nova/fire { wosf/nova/fire0 wosf/nova/fire1 wosf/nova/fire2 }
+$limit wosf/nova/fire 0
+$pitchset wosf/nova/fire 0.96 1.04
+wosf/nova/dry "sounds/nova_dry0.ogg"
+wosf/nova/up "sounds/nova_up0.ogg"
+wosf/nova/magin "sounds/nova_magin0.ogg"
+wosf/nova/magup "sounds/nova_magup0.ogg"
+wosf/nova/magout "sounds/nova_magout0.ogg"
+wosf/nova/magslap "sounds/nova_magslap0.ogg"
+wosf/nova/magdrop0 "sounds/nova_magdrop0.ogg"
+wosf/nova/magdrop1 "sounds/nova_magdrop1.ogg"
+$random wosf/nova/magdrop { wosf/nova/magdrop0 wosf/nova/magdrop1 }
+wosf/nova/shot1 "sounds/nova_shot1_0.ogg"
+$limit wosf/nova/shot1 0
+$pitchset wosf/nova/shot1 0.96 1.04
+wosf/titan/fire "sounds/titan_fire0.ogg"
+$limit wosf/titan/fire 0
+$pitchset wosf/titan/fire 0.96 1.04
+wosf/titan/dry "sounds/titan_dry0.ogg"
+wosf/titan/up "sounds/titan_up0.ogg"
+wosf/titan/magin "sounds/titan_magin0.ogg"
+wosf/titan/magup "sounds/titan_magup0.ogg"
+wosf/titan/magout "sounds/titan_magout0.ogg"
+wosf/titan/magslap "sounds/titan_magslap0.ogg"
+wosf/titan/magdrop0 "sounds/titan_magdrop0.ogg"
+wosf/titan/magdrop1 "sounds/titan_magdrop1.ogg"
+$random wosf/titan/magdrop { wosf/titan/magdrop0 wosf/titan/magdrop1 }
+wosf/titan/shot1 "sounds/titan_shot1_0.ogg"
+$limit wosf/titan/shot1 0
+$pitchset wosf/titan/shot1 0.96 1.04
+wosf/parts/on "sounds/parts_on_0.ogg"
+wosf/parts/off "sounds/parts_off_0.ogg"
+wosf/parts/screw_on "sounds/parts_screw_on_0.ogg"
+wosf/parts/screw_off "sounds/parts_screw_off_0.ogg"
+wosf/parts/quiet_0 "sounds/parts_quiet_0.ogg"
+wosf/parts/quiet_1 "sounds/parts_quiet_1.ogg"
+wosf/parts/quiet_2 "sounds/parts_quiet_2.ogg"
+wosf/parts/quiet_3 "sounds/parts_quiet_3.ogg"
+wosf/parts/quiet_4 "sounds/parts_quiet_4.ogg"
+$random wosf/parts/quiet { wosf/parts/quiet_0 wosf/parts/quiet_1 wosf/parts/quiet_2 wosf/parts/quiet_3 wosf/parts/quiet_4 }
+wosf/parts/launch "sounds/parts_launch_0.ogg"
+wosf/parts/stab_0 "sounds/parts_stab_0.ogg"
+wosf/parts/stab_1 "sounds/parts_stab_1.ogg"
+$random wosf/parts/stab { wosf/parts/stab_0 wosf/parts/stab_1 }
+wosf/parts/dry "sounds/parts_dry_0.wav"
+wosf/fx/boom0 "sounds/fx/boom_0.ogg"
+wosf/fx/boom1 "sounds/fx/boom_1.ogg"
+wosf/fx/boom2 "sounds/fx/boom_2.ogg"
+$random wosf/fx/boom { wosf/fx/boom0 wosf/fx/boom1 wosf/fx/boom2 }
+wosf/fx/roll0 "sounds/fx/roll_0.ogg"
+wosf/fx/roll1 "sounds/fx/roll_1.ogg"
+wosf/fx/roll2 "sounds/fx/roll_2.ogg"
+$random wosf/fx/roll { wosf/fx/roll0 wosf/fx/roll1 wosf/fx/roll2 }
+wosf/fx/plasma/hit0 "sounds/fx/plasma_hit_0.ogg"
+wosf/fx/plasma/hit1 "sounds/fx/plasma_hit_1.ogg"
+wosf/fx/plasma/hit2 "sounds/fx/plasma_hit_2.ogg"
+wosf/fx/plasma/hit3 "sounds/fx/plasma_hit_3.ogg"
+$random wosf/fx/plasma/hit { wosf/fx/plasma/hit0 wosf/fx/plasma/hit1 wosf/fx/plasma/hit2 wosf/fx/plasma/hit3 }
+wosf/fx/bfg/boom0 "sounds/fx/bfg_boom_0.ogg"
+wosf/fx/bfg/boom1 "sounds/fx/bfg_boom_1.ogg"
+$random wosf/fx/bfg/boom { wosf/fx/bfg/boom0 wosf/fx/bfg/boom1 }
+wosf/fx/hit/stone0 "sounds/fx/hit_stone_0.ogg"
+wosf/fx/hit/stone1 "sounds/fx/hit_stone_1.ogg"
+wosf/fx/hit/stone2 "sounds/fx/hit_stone_2.ogg"
+wosf/fx/hit/stone3 "sounds/fx/hit_stone_3.ogg"
+wosf/fx/hit/stone4 "sounds/fx/hit_stone_4.ogg"
+wosf/fx/hit/stone5 "sounds/fx/hit_stone_5.ogg"
+wosf/fx/hit/stone6 "sounds/fx/hit_stone_6.ogg"
+wosf/fx/hit/stone7 "sounds/fx/hit_stone_7.ogg"
+wosf/fx/hit/stone8 "sounds/fx/hit_stone_8.ogg"
+wosf/fx/hit/stone9 "sounds/fx/hit_stone_9.ogg"
+wosf/fx/hit/stone10 "sounds/fx/hit_stone_10.ogg"
+$random wosf/fx/hit/stone { wosf/fx/hit/stone0 wosf/fx/hit/stone1 wosf/fx/hit/stone2 wosf/fx/hit/stone3 wosf/fx/hit/stone4 wosf/fx/hit/stone5 wosf/fx/hit/stone6 wosf/fx/hit/stone7 wosf/fx/hit/stone8 wosf/fx/hit/stone9 wosf/fx/hit/stone10 }
+$limit wosf/fx/hit/stone 6
+$pitchset wosf/fx/hit/stone 0.92 1.08
+wosf/fx/hit/metal0 "sounds/fx/hit_metal_0.ogg"
+wosf/fx/hit/metal1 "sounds/fx/hit_metal_1.ogg"
+wosf/fx/hit/metal2 "sounds/fx/hit_metal_2.ogg"
+wosf/fx/hit/metal3 "sounds/fx/hit_metal_3.ogg"
+wosf/fx/hit/metal4 "sounds/fx/hit_metal_4.ogg"
+wosf/fx/hit/metal5 "sounds/fx/hit_metal_5.ogg"
+wosf/fx/hit/metal6 "sounds/fx/hit_metal_6.ogg"
+wosf/fx/hit/metal7 "sounds/fx/hit_metal_7.ogg"
+wosf/fx/hit/metal8 "sounds/fx/hit_metal_8.ogg"
+wosf/fx/hit/metal9 "sounds/fx/hit_metal_9.ogg"
+wosf/fx/hit/metal10 "sounds/fx/hit_metal_10.ogg"
+wosf/fx/hit/metal11 "sounds/fx/hit_metal_11.ogg"
+$random wosf/fx/hit/metal { wosf/fx/hit/metal0 wosf/fx/hit/metal1 wosf/fx/hit/metal2 wosf/fx/hit/metal3 wosf/fx/hit/metal4 wosf/fx/hit/metal5 wosf/fx/hit/metal6 wosf/fx/hit/metal7 wosf/fx/hit/metal8 wosf/fx/hit/metal9 wosf/fx/hit/metal10 wosf/fx/hit/metal11 }
+$limit wosf/fx/hit/metal 6
+$pitchset wosf/fx/hit/metal 0.92 1.08
+wosf/fx/hit/wood0 "sounds/fx/hit_wood_0.ogg"
+wosf/fx/hit/wood1 "sounds/fx/hit_wood_1.ogg"
+wosf/fx/hit/wood2 "sounds/fx/hit_wood_2.ogg"
+wosf/fx/hit/wood3 "sounds/fx/hit_wood_3.ogg"
+wosf/fx/hit/wood4 "sounds/fx/hit_wood_4.ogg"
+wosf/fx/hit/wood5 "sounds/fx/hit_wood_5.ogg"
+$random wosf/fx/hit/wood { wosf/fx/hit/wood0 wosf/fx/hit/wood1 wosf/fx/hit/wood2 wosf/fx/hit/wood3 wosf/fx/hit/wood4 wosf/fx/hit/wood5 }
+$limit wosf/fx/hit/wood 6
+$pitchset wosf/fx/hit/wood 0.92 1.08
+wosf/fx/hit/electric0 "sounds/fx/hit_electric_0.ogg"
+wosf/fx/hit/electric1 "sounds/fx/hit_electric_1.ogg"
+wosf/fx/hit/electric2 "sounds/fx/hit_electric_2.ogg"
+wosf/fx/hit/electric3 "sounds/fx/hit_electric_3.ogg"
+wosf/fx/hit/electric4 "sounds/fx/hit_electric_4.ogg"
+$random wosf/fx/hit/electric { wosf/fx/hit/electric0 wosf/fx/hit/electric1 wosf/fx/hit/electric2 wosf/fx/hit/electric3 wosf/fx/hit/electric4 }
+$limit wosf/fx/hit/electric 6
+$pitchset wosf/fx/hit/electric 0.92 1.08
+wosf/fx/hit/glass0 "sounds/fx/hit_glass_0.ogg"
+wosf/fx/hit/glass1 "sounds/fx/hit_glass_1.ogg"
+wosf/fx/hit/glass2 "sounds/fx/hit_glass_2.ogg"
+$random wosf/fx/hit/glass { wosf/fx/hit/glass0 wosf/fx/hit/glass1 wosf/fx/hit/glass2 }
+$limit wosf/fx/hit/glass 6
+$pitchset wosf/fx/hit/glass 0.92 1.08
+wosf/fx/whine0 "sounds/fx/whine_0.ogg"
+wosf/fx/whine1 "sounds/fx/whine_1.ogg"
+wosf/fx/whine2 "sounds/fx/whine_2.ogg"
+wosf/fx/whine3 "sounds/fx/whine_3.ogg"
+wosf/fx/whine4 "sounds/fx/whine_4.ogg"
+wosf/fx/whine5 "sounds/fx/whine_5.ogg"
+wosf/fx/whine6 "sounds/fx/whine_6.ogg"
+wosf/fx/whine7 "sounds/fx/whine_7.ogg"
+wosf/fx/whine8 "sounds/fx/whine_8.ogg"
+wosf/fx/whine9 "sounds/fx/whine_9.ogg"
+wosf/fx/whine10 "sounds/fx/whine_10.ogg"
+wosf/fx/whine11 "sounds/fx/whine_11.ogg"
+wosf/fx/whine12 "sounds/fx/whine_12.ogg"
+wosf/fx/whine13 "sounds/fx/whine_13.ogg"
+wosf/fx/whine14 "sounds/fx/whine_14.ogg"
+wosf/fx/whine15 "sounds/fx/whine_15.ogg"
+$random wosf/fx/whine { wosf/fx/whine0 wosf/fx/whine1 wosf/fx/whine2 wosf/fx/whine3 wosf/fx/whine4 wosf/fx/whine5 wosf/fx/whine6 wosf/fx/whine7 wosf/fx/whine8 wosf/fx/whine9 wosf/fx/whine10 wosf/fx/whine11 wosf/fx/whine12 wosf/fx/whine13 wosf/fx/whine14 wosf/fx/whine15 }
+$limit wosf/fx/whine 6
+$pitchset wosf/fx/whine 0.92 1.08
+wosf/fx/tail/pistol_int0 "sounds/fx/tail_pistol_int_0.ogg"
+wosf/fx/tail/pistol_int1 "sounds/fx/tail_pistol_int_1.ogg"
+wosf/fx/tail/pistol_int2 "sounds/fx/tail_pistol_int_2.ogg"
+$random wosf/fx/tail/pistol_int { wosf/fx/tail/pistol_int0 wosf/fx/tail/pistol_int1 wosf/fx/tail/pistol_int2 }
+wosf/fx/tail/pistol_ext0 "sounds/fx/tail_pistol_ext_0.ogg"
+wosf/fx/tail/pistol_ext1 "sounds/fx/tail_pistol_ext_1.ogg"
+wosf/fx/tail/pistol_ext2 "sounds/fx/tail_pistol_ext_2.ogg"
+$random wosf/fx/tail/pistol_ext { wosf/fx/tail/pistol_ext0 wosf/fx/tail/pistol_ext1 wosf/fx/tail/pistol_ext2 }
+wosf/fx/tail/shotgun_int0 "sounds/fx/tail_shotgun_int_0.ogg"
+wosf/fx/tail/shotgun_int1 "sounds/fx/tail_shotgun_int_1.ogg"
+wosf/fx/tail/shotgun_int2 "sounds/fx/tail_shotgun_int_2.ogg"
+$random wosf/fx/tail/shotgun_int { wosf/fx/tail/shotgun_int0 wosf/fx/tail/shotgun_int1 wosf/fx/tail/shotgun_int2 }
+wosf/fx/tail/shotgun_ext0 "sounds/fx/tail_shotgun_ext_0.ogg"
+wosf/fx/tail/shotgun_ext1 "sounds/fx/tail_shotgun_ext_1.ogg"
+wosf/fx/tail/shotgun_ext2 "sounds/fx/tail_shotgun_ext_2.ogg"
+$random wosf/fx/tail/shotgun_ext { wosf/fx/tail/shotgun_ext0 wosf/fx/tail/shotgun_ext1 wosf/fx/tail/shotgun_ext2 }
+wosf/fx/tail/super_int0 "sounds/fx/tail_super_int_0.ogg"
+wosf/fx/tail/super_int1 "sounds/fx/tail_super_int_1.ogg"
+wosf/fx/tail/super_int2 "sounds/fx/tail_super_int_2.ogg"
+$random wosf/fx/tail/super_int { wosf/fx/tail/super_int0 wosf/fx/tail/super_int1 wosf/fx/tail/super_int2 }
+wosf/fx/tail/super_ext0 "sounds/fx/tail_super_ext_0.ogg"
+wosf/fx/tail/super_ext1 "sounds/fx/tail_super_ext_1.ogg"
+wosf/fx/tail/super_ext2 "sounds/fx/tail_super_ext_2.ogg"
+$random wosf/fx/tail/super_ext { wosf/fx/tail/super_ext0 wosf/fx/tail/super_ext1 wosf/fx/tail/super_ext2 }
+wosf/fx/tail/chaingun_int0 "sounds/fx/tail_chaingun_int_0.ogg"
+wosf/fx/tail/chaingun_int1 "sounds/fx/tail_chaingun_int_1.ogg"
+wosf/fx/tail/chaingun_int2 "sounds/fx/tail_chaingun_int_2.ogg"
+$random wosf/fx/tail/chaingun_int { wosf/fx/tail/chaingun_int0 wosf/fx/tail/chaingun_int1 wosf/fx/tail/chaingun_int2 }
+wosf/fx/tail/chaingun_ext0 "sounds/fx/tail_chaingun_ext_0.ogg"
+wosf/fx/tail/chaingun_ext1 "sounds/fx/tail_chaingun_ext_1.ogg"
+wosf/fx/tail/chaingun_ext2 "sounds/fx/tail_chaingun_ext_2.ogg"
+$random wosf/fx/tail/chaingun_ext { wosf/fx/tail/chaingun_ext0 wosf/fx/tail/chaingun_ext1 wosf/fx/tail/chaingun_ext2 }
+wosf/fx/tail/rocket_int0 "sounds/fx/tail_rocket_int_0.ogg"
+wosf/fx/tail/rocket_int1 "sounds/fx/tail_rocket_int_1.ogg"
+wosf/fx/tail/rocket_int2 "sounds/fx/tail_rocket_int_2.ogg"
+$random wosf/fx/tail/rocket_int { wosf/fx/tail/rocket_int0 wosf/fx/tail/rocket_int1 wosf/fx/tail/rocket_int2 }
+wosf/fx/tail/rocket_ext0 "sounds/fx/tail_rocket_ext_0.ogg"
+wosf/fx/tail/rocket_ext1 "sounds/fx/tail_rocket_ext_1.ogg"
+wosf/fx/tail/rocket_ext2 "sounds/fx/tail_rocket_ext_2.ogg"
+$random wosf/fx/tail/rocket_ext { wosf/fx/tail/rocket_ext0 wosf/fx/tail/rocket_ext1 wosf/fx/tail/rocket_ext2 }
+wosf/fx/case_small0 "sounds/fx/case_small_0.ogg"
+wosf/fx/case_small1 "sounds/fx/case_small_1.ogg"
+wosf/fx/case_small2 "sounds/fx/case_small_2.ogg"
+wosf/fx/case_small3 "sounds/fx/case_small_3.ogg"
+wosf/fx/case_small4 "sounds/fx/case_small_4.ogg"
+wosf/fx/case_small5 "sounds/fx/case_small_5.ogg"
+wosf/fx/case_small6 "sounds/fx/case_small_6.ogg"
+wosf/fx/case_small7 "sounds/fx/case_small_7.ogg"
+wosf/fx/case_small8 "sounds/fx/case_small_8.ogg"
+$random wosf/fx/case_small { wosf/fx/case_small0 wosf/fx/case_small1 wosf/fx/case_small2 wosf/fx/case_small3 wosf/fx/case_small4 wosf/fx/case_small5 wosf/fx/case_small6 wosf/fx/case_small7 wosf/fx/case_small8 }
+$limit wosf/fx/case_small 6
+$pitchset wosf/fx/case_small 0.92 1.08
+wosf/fx/case_medium0 "sounds/fx/case_medium_0.ogg"
+wosf/fx/case_medium1 "sounds/fx/case_medium_1.ogg"
+wosf/fx/case_medium2 "sounds/fx/case_medium_2.ogg"
+wosf/fx/case_medium3 "sounds/fx/case_medium_3.ogg"
+wosf/fx/case_medium4 "sounds/fx/case_medium_4.ogg"
+wosf/fx/case_medium5 "sounds/fx/case_medium_5.ogg"
+wosf/fx/case_medium6 "sounds/fx/case_medium_6.ogg"
+wosf/fx/case_medium7 "sounds/fx/case_medium_7.ogg"
+wosf/fx/case_medium8 "sounds/fx/case_medium_8.ogg"
+$random wosf/fx/case_medium { wosf/fx/case_medium0 wosf/fx/case_medium1 wosf/fx/case_medium2 wosf/fx/case_medium3 wosf/fx/case_medium4 wosf/fx/case_medium5 wosf/fx/case_medium6 wosf/fx/case_medium7 wosf/fx/case_medium8 }
+$limit wosf/fx/case_medium 6
+$pitchset wosf/fx/case_medium 0.92 1.08
+wosf/fx/case_shell0 "sounds/fx/case_shell_0.ogg"
+wosf/fx/case_shell1 "sounds/fx/case_shell_1.ogg"
+wosf/fx/case_shell2 "sounds/fx/case_shell_2.ogg"
+wosf/fx/case_shell3 "sounds/fx/case_shell_3.ogg"
+wosf/fx/case_shell4 "sounds/fx/case_shell_4.ogg"
+wosf/fx/case_shell5 "sounds/fx/case_shell_5.ogg"
+wosf/fx/case_shell6 "sounds/fx/case_shell_6.ogg"
+wosf/fx/case_shell7 "sounds/fx/case_shell_7.ogg"
+wosf/fx/case_shell8 "sounds/fx/case_shell_8.ogg"
+$random wosf/fx/case_shell { wosf/fx/case_shell0 wosf/fx/case_shell1 wosf/fx/case_shell2 wosf/fx/case_shell3 wosf/fx/case_shell4 wosf/fx/case_shell5 wosf/fx/case_shell6 wosf/fx/case_shell7 wosf/fx/case_shell8 }
+$limit wosf/fx/case_shell 6
+$pitchset wosf/fx/case_shell 0.92 1.08

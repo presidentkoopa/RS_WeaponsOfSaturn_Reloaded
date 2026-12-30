@@ -1,0 +1,4 @@
+GameInfo
+{
+	AddEventHandlers = "RS_LocalBuzz", "RS_LocalSay"
+}

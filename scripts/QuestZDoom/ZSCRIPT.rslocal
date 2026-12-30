@@ -1,0 +1,118 @@
+version "4.14"
+// WHAT ONE PLAYER ALONE SEES OR FEELS, IN A GAME OF TWO (2026-12-28; lanes\plans\TWO PLAYERS - what parts the games.md).
+// RS Engine compares every ordinary actor of the world between the machines each tic and loads the game anew when they differ, and every
+// spawn rolls dice both machines share. So what stands on one machine only must be no ordinary actor. Two things, for anybody's use:
+//
+//   RS_Local.Show(class, place)      an actor for this machine's eyes only. Alone, or on 17.3, it is that very class. In a game of two on RS Engine it is
+//                                    the class's own one-machine version, <class>_RSL, out of RS_Two_Players.pk3 (tools/two_players.py makes that pack from
+//                                    the marker lines "two_players.py: A, B, ?C" in the scripts; ? is one that may be missing). It IS that class, so casts and
+//                                    its own functions go on working; only compare names with RS_Local.Kind(a), never with GetClassName().
+//                                    With the third word true (for a thing without any code of its own) and no such pack: one of the engine's own plain
+//                                    one-machine actors, wearing the class's look. That one is NOT of the class: dress it from outside, never cast it, and give
+//                                    A_ChangeModel RS_Local.Wears(a) as its first word.
+//   RS_Local.Buzz(who, left, ...)    a pulse in one controller, felt by that player on his own machine. No actor: the quake comes straight from him.
+//
+// RAG_Pouch is RS Engine's (zscript/rsavatar/gear/look.zs). It must stay +CLIENTSIDE and without code; the flag cannot be written here, 17.3 refuses it.
+class RS_Local play
+{
+	static clearscope Name KindOf(class<Actor> c)
+	{
+		if (!c) return 'None';
+		String n = c.GetClassName();
+		if (n.Length() > 4 && n.Mid(n.Length() - 4) ~== "_RSL") n = n.Left(n.Length() - 4);
+		return n;
+	}
+	static clearscope Name Kind(Actor a) { return a ? KindOf(a.GetClass()) : 'None'; }
+
+	static Actor Show(class<Actor> cls, Vector3 at, bool plainThing = false)
+	{
+		if (!cls) return null;
+		if (!multiplayer) return Actor.Spawn(cls, at, NO_REPLACE);
+		String own = String.Format("%s_RSL", KindOf(cls));
+		class<Actor> mine = own;
+		if (mine) return Actor.Spawn(mine, at, NO_REPLACE);
+		String plain = "RAG_Pouch";
+		class<Actor> host = plainThing ? plain : "";
+		if (!host) return Actor.Spawn(cls, at, NO_REPLACE);
+		let a = Actor.Spawn(host, at, NO_REPLACE);
+		if (!a) return null;
+		let d = GetDefaultByType(cls);
+		a.DamageType = cls.GetClassName();            // (nothing of it hurts anybody: a place to keep the name)
+		if (d.SpawnState) { a.sprite = d.SpawnState.sprite; a.frame = d.SpawnState.Frame; }
+		a.tics = -1;
+		a.A_ChangeModel(a.DamageType);
+		a.scale = d.scale;
+		a.bBright = d.bBright;
+		a.bNoTimeFreeze = d.bNoTimeFreeze;
+		a.bInterpolateAngles = d.bInterpolateAngles;
+		a.A_SetRenderStyle(d.Alpha, d.GetRenderStyle());
+		return a;
+	}
+	static Name Wears(Actor a) { return a && a.GetClassName() == 'RAG_Pouch' ? a.DamageType : 'None'; }
+
+	// left: the left controller. amp 0..1 at its start, fading over `tics`; `after`: tics before it begins; twice: a double knock that does not fade
+	static void Buzz(Actor who, bool left, double amp, int tics, int after = 0, bool twice = false)
+	{
+		if (!who || !who.player || who.player != players[consoleplayer] || amp <= 0 || tics < 1) return;
+		let h = RS_LocalBuzz(EventHandler.Find("RS_LocalBuzz"));
+		if (h) h.Add(left, amp, tics, after, twice);
+	}
+}
+
+// The pulses that are running on this machine. (It was an actor in each pack, which did the same every tic: a QF_WAVE quake whose X drives the
+// left controller and Y the right, felt with vr_quake_haptic_level over 0.)
+class RS_LocalBuzz : EventHandler
+{
+	const MANY = 16;
+	transient bool lefts[MANY], twices[MANY]; transient double amps[MANY]; transient int totals[MANY], leftTics[MANY], waits[MANY];
+
+	void Add(bool left, double amp, int tics, int after, bool twice)
+	{
+		int at = 0;
+		for (int i = 0; i < MANY; i++) { if (leftTics[i] <= 0) { at = i; break; } if (leftTics[i] < leftTics[at]) at = i; }    // (all taken: the one nearest its end makes room)
+		lefts[at] = left; twices[at] = twice; amps[at] = amp; totals[at] = tics; leftTics[at] = tics; waits[at] = after;
+	}
+	override void WorldTick()
+	{
+		let mo = players[consoleplayer].mo;
+		for (int i = 0; i < MANY; i++)
+		{
+			if (leftTics[i] <= 0) continue;
+			if (!mo) { leftTics[i] = 0; continue; }
+			if (waits[i] > 0) { waits[i]--; continue; }
+			double a = amps[i] * leftTics[i] / double(totals[i]);
+			int k = totals[i] - leftTics[i];
+			if (twices[i]) a = (k >= 4 && k < 7) ? 0.0 : amps[i];           // 4 on, 3 off, the rest on
+			leftTics[i]--;
+			a /= 3.2;                                                      // (the shake's peak is 4 times this, the controller's pulse 0.8 of that)
+			mo.A_QuakeEx(lefts[i] ? a : 0.0, lefts[i] ? 0.0 : a, 0, 2, 0, 8, "", QF_WAVE, 17.5, 17.5, 1);
+		}
+	}
+}
+
+// ONE PLAYER'S OWN VR SETTINGS, ON EVERY MACHINE. Left-handed, the room's scale, his height: engine settings that only his own machine knows, while
+// every machine works out where his hands and his shots are. His machine says them (a user setting travels to all, on the same tic), and Of reads his.
+// Alone it is the engine's setting itself.
+extend class RS_Local
+{
+	static clearscope double Of(PlayerPawn p, String n, double d)
+	{
+		let c = multiplayer && p && p.player ? CVar.GetCVar("rsl_" .. n, p.player) : CVar.FindCVar(n);
+		return c ? c.GetFloat() : d;
+	}
+	// asked of this machine only, every tic, by RS_LocalSay
+	static void Say()
+	{
+		static const string SAID[] = { "vr_control_scheme", "vr_vunits_per_meter", "vr_weaponScale", "vr_height_adjust", "vr_crouch_use_button" };
+		for (int i = 0; i < SAID.Size(); i++)
+		{
+			let real = CVar.FindCVar(SAID[i]);
+			let told = CVar.FindCVar("rsl_" .. SAID[i]);          // (this machine's own; GetCVar with a player is that player's copy, and is never written)
+			if (real && told && abs(real.GetFloat() - told.GetFloat()) > 0.00001) told.SetFloat(real.GetFloat());
+		}
+	}
+}
+class RS_LocalSay : EventHandler
+{
+	override void WorldTick() { if (multiplayer && level.maptime % 7 == 1) RS_Local.Say(); }
+}

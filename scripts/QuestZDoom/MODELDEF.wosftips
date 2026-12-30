@@ -1,0 +1,5447 @@
+// what shows on the gun when a hand is near: written by forge2/partsmenu.py
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_beretta.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_beretta.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_arm5_beretta.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX G 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY K 0 0
+	FrameIndex WFZY L 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_beretta.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_beretta.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_coach.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_coach.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_coach.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_colt.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_colt.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_arm5_colt.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX G 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY K 0 0
+	FrameIndex WFZY L 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_colt.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_colt.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_knuckles.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_maschine.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_maschine.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_maschine.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_maschine.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_nova.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_nova.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_nova.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_nova.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_riot.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_riot.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_riot.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_riot.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_rotary.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_rotary.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_rotary.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_rotary.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_saturnv.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_saturnv.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_saturnv.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_saturnv.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_schmeisser.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_schmeisser.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_schmeisser.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_schmeisser.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ A 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ B 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ C 0 0
+	FrameIndex WFZZ D 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZZ E 0 0
+	FrameIndex WFZZ F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX A 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX K 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_arm8_titan.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX J 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY Q 0 0
+	FrameIndex WFZY R 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_arm1_titan.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX C 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY C 0 0
+	FrameIndex WFZY D 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_arm4_titan.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX F 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY I 0 0
+	FrameIndex WFZY J 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_arm7_titan.md3"
+	SurfaceSkin 0 0 "tip_frame.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZX I 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFZY O 0 0
+	FrameIndex WFZY P 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfront.md3"
+	SurfaceSkin 0 0 "part_knucklesfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY0 D 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY0 E 0 0
+	FrameIndex WFY0 F 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY0 G 0 0
+	FrameIndex WFY0 H 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfront_ghost.md3"
+	SurfaceSkin 0 0 "part_knucklesfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY0 I 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfronthammer.md3"
+	SurfaceSkin 0 0 "part_knucklesfronthammer_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY1 D 0 0
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfronthammer_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY1 E 0 0
+	FrameIndex WFY1 F 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfronthammer_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY1 G 0 0
+	FrameIndex WFY1 H 0 1
+}
+
+Model WOSF_Knuckles
+{
+	Path "models/wosf"
+	Model 0 "part_knucklesfronthammer_ghost.md3"
+	SurfaceSkin 0 0 "part_knucklesfronthammer_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY1 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrel.md3"
+	SurfaceSkin 0 0 "part_sawbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY4 D 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY4 E 0 0
+	FrameIndex WFY4 F 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY4 G 0 0
+	FrameIndex WFY4 H 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_sawbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY4 I 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrelholes.md3"
+	SurfaceSkin 0 0 "part_sawbarrelholes_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY5 D 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrelholes_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY5 E 0 0
+	FrameIndex WFY5 F 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrelholes_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY5 G 0 0
+	FrameIndex WFY5 H 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawbarrelholes_ghost.md3"
+	SurfaceSkin 0 0 "part_sawbarrelholes_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY5 I 0 0
+}
+
+
+
+
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfront.md3"
+	SurfaceSkin 0 0 "part_sawfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY7 D 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY7 E 0 0
+	FrameIndex WFY7 F 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY7 G 0 0
+	FrameIndex WFY7 H 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfront_ghost.md3"
+	SurfaceSkin 0 0 "part_sawfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY7 I 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfrontguard.md3"
+	SurfaceSkin 0 0 "part_sawfrontguard_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY8 D 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfrontguard_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY8 E 0 0
+	FrameIndex WFY8 F 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfrontguard_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY8 G 0 0
+	FrameIndex WFY8 H 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawfrontguard_ghost.md3"
+	SurfaceSkin 0 0 "part_sawfrontguard_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFY8 I 0 0
+}
+
+
+
+
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawstock.md3"
+	SurfaceSkin 0 0 "part_sawstock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYA D 0 0
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYA E 0 0
+	FrameIndex WFYA F 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYA G 0 0
+	FrameIndex WFYA H 0 1
+}
+
+Model WOSF_Saw
+{
+	Path "models/wosf"
+	Model 0 "part_sawstock_ghost.md3"
+	SurfaceSkin 0 0 "part_sawstock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYA I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel.md3"
+	SurfaceSkin 0 0 "part_berettabarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD E 0 0
+	FrameIndex WFYD F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD G 0 0
+	FrameIndex WFYD H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_berettabarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel.md3"
+	SurfaceSkin 0 0 "part_berettabarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD E 0 0
+	FrameIndex WFYD F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD G 0 0
+	FrameIndex WFYD H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettabarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_berettabarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYD I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettafront.md3"
+	SurfaceSkin 0 0 "part_berettafront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYG D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettafront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYG E 0 0
+	FrameIndex WFYG F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettafront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYG G 0 0
+	FrameIndex WFYG H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettafront_ghost.md3"
+	SurfaceSkin 0 0 "part_berettafront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYG I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettastock.md3"
+	SurfaceSkin 0 0 "part_berettastock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYJ D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettastock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYJ E 0 0
+	FrameIndex WFYJ F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettastock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYJ G 0 0
+	FrameIndex WFYJ H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettastock_ghost.md3"
+	SurfaceSkin 0 0 "part_berettastock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYJ I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight.md3"
+	SurfaceSkin 0 0 "part_berettasight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM E 0 0
+	FrameIndex WFYM F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM G 0 0
+	FrameIndex WFYM H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight_ghost.md3"
+	SurfaceSkin 0 0 "part_berettasight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight.md3"
+	SurfaceSkin 0 0 "part_berettasight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM E 0 0
+	FrameIndex WFYM F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM G 0 0
+	FrameIndex WFYM H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasight_ghost.md3"
+	SurfaceSkin 0 0 "part_berettasight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYM I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot.md3"
+	SurfaceSkin 0 0 "part_berettasightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO E 0 0
+	FrameIndex WFYO F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO G 0 0
+	FrameIndex WFYO H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_berettasightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot.md3"
+	SurfaceSkin 0 0 "part_berettasightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO E 0 0
+	FrameIndex WFYO F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO G 0 0
+	FrameIndex WFYO H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_berettasightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_berettasightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYO I 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettamaglong.md3"
+	SurfaceSkin 0 0 "part_berettamaglong_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYP D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettamaglong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYP E 0 0
+	FrameIndex WFYP F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettamaglong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYP G 0 0
+	FrameIndex WFYP H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_berettamaglong_ghost.md3"
+	SurfaceSkin 0 0 "part_berettamaglong_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYP I 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel.md3"
+	SurfaceSkin 0 0 "part_coltbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ E 0 0
+	FrameIndex WFYQ F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ G 0 0
+	FrameIndex WFYQ H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_coltbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel.md3"
+	SurfaceSkin 0 0 "part_coltbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ E 0 0
+	FrameIndex WFYQ F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ G 0 0
+	FrameIndex WFYQ H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_coltbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYQ I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltfront.md3"
+	SurfaceSkin 0 0 "part_coltfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYT D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYT E 0 0
+	FrameIndex WFYT F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYT G 0 0
+	FrameIndex WFYT H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltfront_ghost.md3"
+	SurfaceSkin 0 0 "part_coltfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYT I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltstock.md3"
+	SurfaceSkin 0 0 "part_coltstock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYW D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYW E 0 0
+	FrameIndex WFYW F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYW G 0 0
+	FrameIndex WFYW H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltstock_ghost.md3"
+	SurfaceSkin 0 0 "part_coltstock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYW I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight.md3"
+	SurfaceSkin 0 0 "part_coltsight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ E 0 0
+	FrameIndex WFYZ F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ G 0 0
+	FrameIndex WFYZ H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight_ghost.md3"
+	SurfaceSkin 0 0 "part_coltsight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight.md3"
+	SurfaceSkin 0 0 "part_coltsight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ E 0 0
+	FrameIndex WFYZ F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ G 0 0
+	FrameIndex WFYZ H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsight_ghost.md3"
+	SurfaceSkin 0 0 "part_coltsight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFYZ I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot.md3"
+	SurfaceSkin 0 0 "part_coltsightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 D 0 0
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 E 0 0
+	FrameIndex WFW1 F 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 G 0 0
+	FrameIndex WFW1 H 0 1
+}
+
+Model WOSF_Beretta
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_coltsightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot.md3"
+	SurfaceSkin 0 0 "part_coltsightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 E 0 0
+	FrameIndex WFW1 F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 G 0 0
+	FrameIndex WFW1 H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltsightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_coltsightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW1 I 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltmaglong.md3"
+	SurfaceSkin 0 0 "part_coltmaglong_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW2 D 0 0
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltmaglong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW2 E 0 0
+	FrameIndex WFW2 F 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltmaglong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW2 G 0 0
+	FrameIndex WFW2 H 0 1
+}
+
+Model WOSF_Colt
+{
+	Path "models/wosf"
+	Model 0 "part_coltmaglong_ghost.md3"
+	SurfaceSkin 0 0 "part_coltmaglong_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW2 I 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrel.md3"
+	SurfaceSkin 0 0 "part_schmeisserbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW3 D 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW3 E 0 0
+	FrameIndex WFW3 F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW3 G 0 0
+	FrameIndex WFW3 H 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_schmeisserbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW3 I 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrelshort.md3"
+	SurfaceSkin 0 0 "part_schmeisserbarrelshort_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW4 D 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW4 E 0 0
+	FrameIndex WFW4 F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW4 G 0 0
+	FrameIndex WFW4 H 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserbarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_schmeisserbarrelshort_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW4 I 0 0
+}
+
+
+
+
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserfront.md3"
+	SurfaceSkin 0 0 "part_schmeisserfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW6 D 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW6 E 0 0
+	FrameIndex WFW6 F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW6 G 0 0
+	FrameIndex WFW6 H 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserfront_ghost.md3"
+	SurfaceSkin 0 0 "part_schmeisserfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW6 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserstockfolded.md3"
+	SurfaceSkin 0 0 "part_schmeisserstockfolded_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW9 D 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserstockfolded_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW9 E 0 0
+	FrameIndex WFW9 F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserstockfolded_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW9 G 0 0
+	FrameIndex WFW9 H 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeisserstockfolded_ghost.md3"
+	SurfaceSkin 0 0 "part_schmeisserstockfolded_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFW9 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightleaf.md3"
+	SurfaceSkin 0 0 "part_schmeissersightleaf_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWC D 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightleaf_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWC E 0 0
+	FrameIndex WFWC F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightleaf_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWC G 0 0
+	FrameIndex WFWC H 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightleaf_ghost.md3"
+	SurfaceSkin 0 0 "part_schmeissersightleaf_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWC I 0 0
+}
+
+
+
+
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightdot.md3"
+	SurfaceSkin 0 0 "part_schmeissersightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWE D 0 0
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWE E 0 0
+	FrameIndex WFWE F 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWE G 0 0
+	FrameIndex WFWE H 0 1
+}
+
+Model WOSF_Schmeisser
+{
+	Path "models/wosf"
+	Model 0 "part_schmeissersightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_schmeissersightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWE I 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrel.md3"
+	SurfaceSkin 0 0 "part_riotbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWF D 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWF E 0 0
+	FrameIndex WFWF F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWF G 0 0
+	FrameIndex WFWF H 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_riotbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWF I 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrellong.md3"
+	SurfaceSkin 0 0 "part_riotbarrellong_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWG D 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrellong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWG E 0 0
+	FrameIndex WFWG F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrellong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWG G 0 0
+	FrameIndex WFWG H 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotbarrellong_ghost.md3"
+	SurfaceSkin 0 0 "part_riotbarrellong_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWG I 0 0
+}
+
+
+
+
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotfront.md3"
+	SurfaceSkin 0 0 "part_riotfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWI D 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWI E 0 0
+	FrameIndex WFWI F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWI G 0 0
+	FrameIndex WFWI H 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotfront_ghost.md3"
+	SurfaceSkin 0 0 "part_riotfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWI I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstock.md3"
+	SurfaceSkin 0 0 "part_riotstock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWL D 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWL E 0 0
+	FrameIndex WFWL F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWL G 0 0
+	FrameIndex WFWL H 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstock_ghost.md3"
+	SurfaceSkin 0 0 "part_riotstock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWL I 0 0
+}
+
+
+
+
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstocknone.md3"
+	SurfaceSkin 0 0 "part_riotstocknone_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWN D 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstocknone_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWN E 0 0
+	FrameIndex WFWN F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstocknone_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWN G 0 0
+	FrameIndex WFWN H 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotstocknone_ghost.md3"
+	SurfaceSkin 0 0 "part_riotstocknone_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWN I 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotsight.md3"
+	SurfaceSkin 0 0 "part_riotsight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWO D 0 0
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWO E 0 0
+	FrameIndex WFWO F 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWO G 0 0
+	FrameIndex WFWO H 0 1
+}
+
+Model WOSF_Riot
+{
+	Path "models/wosf"
+	Model 0 "part_riotsight_ghost.md3"
+	SurfaceSkin 0 0 "part_riotsight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWO I 0 0
+}
+
+
+
+
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrel.md3"
+	SurfaceSkin 0 0 "part_coachbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWQ D 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWQ E 0 0
+	FrameIndex WFWQ F 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWQ G 0 0
+	FrameIndex WFWQ H 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_coachbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWQ I 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrellong.md3"
+	SurfaceSkin 0 0 "part_coachbarrellong_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWR D 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrellong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWR E 0 0
+	FrameIndex WFWR F 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrellong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWR G 0 0
+	FrameIndex WFWR H 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachbarrellong_ghost.md3"
+	SurfaceSkin 0 0 "part_coachbarrellong_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWR I 0 0
+}
+
+
+
+
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachfront.md3"
+	SurfaceSkin 0 0 "part_coachfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWT D 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWT E 0 0
+	FrameIndex WFWT F 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWT G 0 0
+	FrameIndex WFWT H 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachfront_ghost.md3"
+	SurfaceSkin 0 0 "part_coachfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWT I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstock.md3"
+	SurfaceSkin 0 0 "part_coachstock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWW D 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWW E 0 0
+	FrameIndex WFWW F 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWW G 0 0
+	FrameIndex WFWW H 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstock_ghost.md3"
+	SurfaceSkin 0 0 "part_coachstock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWW I 0 0
+}
+
+
+
+
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstocksteel.md3"
+	SurfaceSkin 0 0 "part_coachstocksteel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWY D 0 0
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstocksteel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWY E 0 0
+	FrameIndex WFWY F 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstocksteel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWY G 0 0
+	FrameIndex WFWY H 0 1
+}
+
+Model WOSF_Coach
+{
+	Path "models/wosf"
+	Model 0 "part_coachstocksteel_ghost.md3"
+	SurfaceSkin 0 0 "part_coachstocksteel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWY I 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrel.md3"
+	SurfaceSkin 0 0 "part_maschinebarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWZ D 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWZ E 0 0
+	FrameIndex WFWZ F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWZ G 0 0
+	FrameIndex WFWZ H 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_maschinebarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFWZ I 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrelshort.md3"
+	SurfaceSkin 0 0 "part_maschinebarrelshort_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI0 D 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI0 E 0 0
+	FrameIndex WFI0 F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI0 G 0 0
+	FrameIndex WFI0 H 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinebarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_maschinebarrelshort_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI0 I 0 0
+}
+
+
+
+
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinefront.md3"
+	SurfaceSkin 0 0 "part_maschinefront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI2 D 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinefront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI2 E 0 0
+	FrameIndex WFI2 F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinefront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI2 G 0 0
+	FrameIndex WFI2 H 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinefront_ghost.md3"
+	SurfaceSkin 0 0 "part_maschinefront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI2 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinestock.md3"
+	SurfaceSkin 0 0 "part_maschinestock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI5 D 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinestock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI5 E 0 0
+	FrameIndex WFI5 F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinestock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI5 G 0 0
+	FrameIndex WFI5 H 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinestock_ghost.md3"
+	SurfaceSkin 0 0 "part_maschinestock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI5 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesight.md3"
+	SurfaceSkin 0 0 "part_maschinesight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI8 D 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI8 E 0 0
+	FrameIndex WFI8 F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI8 G 0 0
+	FrameIndex WFI8 H 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesight_ghost.md3"
+	SurfaceSkin 0 0 "part_maschinesight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFI8 I 0 0
+}
+
+
+
+
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesightscope.md3"
+	SurfaceSkin 0 0 "part_maschinesightscope_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIA D 0 0
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesightscope_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIA E 0 0
+	FrameIndex WFIA F 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesightscope_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIA G 0 0
+	FrameIndex WFIA H 0 1
+}
+
+Model WOSF_Maschine
+{
+	Path "models/wosf"
+	Model 0 "part_maschinesightscope_ghost.md3"
+	SurfaceSkin 0 0 "part_maschinesightscope_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIA I 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrel.md3"
+	SurfaceSkin 0 0 "part_rotarybarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIB D 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIB E 0 0
+	FrameIndex WFIB F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIB G 0 0
+	FrameIndex WFIB H 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_rotarybarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIB I 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrellong.md3"
+	SurfaceSkin 0 0 "part_rotarybarrellong_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIC D 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrellong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIC E 0 0
+	FrameIndex WFIC F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrellong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIC G 0 0
+	FrameIndex WFIC H 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarybarrellong_ghost.md3"
+	SurfaceSkin 0 0 "part_rotarybarrellong_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIC I 0 0
+}
+
+
+
+
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotaryfront.md3"
+	SurfaceSkin 0 0 "part_rotaryfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIE D 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotaryfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIE E 0 0
+	FrameIndex WFIE F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotaryfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIE G 0 0
+	FrameIndex WFIE H 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotaryfront_ghost.md3"
+	SurfaceSkin 0 0 "part_rotaryfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIE I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarystock.md3"
+	SurfaceSkin 0 0 "part_rotarystock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIH D 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarystock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIH E 0 0
+	FrameIndex WFIH F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarystock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIH G 0 0
+	FrameIndex WFIH H 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarystock_ghost.md3"
+	SurfaceSkin 0 0 "part_rotarystock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIH I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysight.md3"
+	SurfaceSkin 0 0 "part_rotarysight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIK D 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIK E 0 0
+	FrameIndex WFIK F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIK G 0 0
+	FrameIndex WFIK H 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysight_ghost.md3"
+	SurfaceSkin 0 0 "part_rotarysight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIK I 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysightdot.md3"
+	SurfaceSkin 0 0 "part_rotarysightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIL D 0 0
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIL E 0 0
+	FrameIndex WFIL F 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIL G 0 0
+	FrameIndex WFIL H 0 1
+}
+
+Model WOSF_Rotary
+{
+	Path "models/wosf"
+	Model 0 "part_rotarysightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_rotarysightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIL I 0 0
+}
+
+
+
+
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrel.md3"
+	SurfaceSkin 0 0 "part_saturnvbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIN D 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIN E 0 0
+	FrameIndex WFIN F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIN G 0 0
+	FrameIndex WFIN H 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_saturnvbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIN I 0 0
+}
+
+
+
+
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrelshort.md3"
+	SurfaceSkin 0 0 "part_saturnvbarrelshort_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIP D 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIP E 0 0
+	FrameIndex WFIP F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIP G 0 0
+	FrameIndex WFIP H 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvbarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_saturnvbarrelshort_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIP I 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvfront.md3"
+	SurfaceSkin 0 0 "part_saturnvfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIQ D 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIQ E 0 0
+	FrameIndex WFIQ F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIQ G 0 0
+	FrameIndex WFIQ H 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvfront_ghost.md3"
+	SurfaceSkin 0 0 "part_saturnvfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIQ I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvstock.md3"
+	SurfaceSkin 0 0 "part_saturnvstock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIT D 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIT E 0 0
+	FrameIndex WFIT F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIT G 0 0
+	FrameIndex WFIT H 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvstock_ghost.md3"
+	SurfaceSkin 0 0 "part_saturnvstock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIT I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsight.md3"
+	SurfaceSkin 0 0 "part_saturnvsight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIW D 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIW E 0 0
+	FrameIndex WFIW F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIW G 0 0
+	FrameIndex WFIW H 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsight_ghost.md3"
+	SurfaceSkin 0 0 "part_saturnvsight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIW I 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsightdot.md3"
+	SurfaceSkin 0 0 "part_saturnvsightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIX D 0 0
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIX E 0 0
+	FrameIndex WFIX F 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIX G 0 0
+	FrameIndex WFIX H 0 1
+}
+
+Model WOSF_SaturnV
+{
+	Path "models/wosf"
+	Model 0 "part_saturnvsightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_saturnvsightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIX I 0 0
+}
+
+
+
+
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrel.md3"
+	SurfaceSkin 0 0 "part_novabarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIZ D 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIZ E 0 0
+	FrameIndex WFIZ F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIZ G 0 0
+	FrameIndex WFIZ H 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_novabarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFIZ I 0 0
+}
+
+
+
+
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrelshort.md3"
+	SurfaceSkin 0 0 "part_novabarrelshort_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH1 D 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH1 E 0 0
+	FrameIndex WFH1 F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH1 G 0 0
+	FrameIndex WFH1 H 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novabarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_novabarrelshort_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH1 I 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novafront.md3"
+	SurfaceSkin 0 0 "part_novafront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH2 D 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novafront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH2 E 0 0
+	FrameIndex WFH2 F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novafront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH2 G 0 0
+	FrameIndex WFH2 H 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novafront_ghost.md3"
+	SurfaceSkin 0 0 "part_novafront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH2 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novastock.md3"
+	SurfaceSkin 0 0 "part_novastock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH5 D 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novastock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH5 E 0 0
+	FrameIndex WFH5 F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novastock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH5 G 0 0
+	FrameIndex WFH5 H 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novastock_ghost.md3"
+	SurfaceSkin 0 0 "part_novastock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH5 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasight.md3"
+	SurfaceSkin 0 0 "part_novasight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH8 D 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH8 E 0 0
+	FrameIndex WFH8 F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH8 G 0 0
+	FrameIndex WFH8 H 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasight_ghost.md3"
+	SurfaceSkin 0 0 "part_novasight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFH8 I 0 0
+}
+
+
+
+
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasightdot.md3"
+	SurfaceSkin 0 0 "part_novasightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHA D 0 0
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHA E 0 0
+	FrameIndex WFHA F 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHA G 0 0
+	FrameIndex WFHA H 0 1
+}
+
+Model WOSF_Nova
+{
+	Path "models/wosf"
+	Model 0 "part_novasightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_novasightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHA I 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrel.md3"
+	SurfaceSkin 0 0 "part_titanbarrel_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHB D 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHB E 0 0
+	FrameIndex WFHB F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHB G 0 0
+	FrameIndex WFHB H 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_titanbarrel_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHB I 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrellong.md3"
+	SurfaceSkin 0 0 "part_titanbarrellong_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHC D 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrellong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHC E 0 0
+	FrameIndex WFHC F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrellong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHC G 0 0
+	FrameIndex WFHC H 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanbarrellong_ghost.md3"
+	SurfaceSkin 0 0 "part_titanbarrellong_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHC I 0 0
+}
+
+
+
+
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanfront.md3"
+	SurfaceSkin 0 0 "part_titanfront_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHE D 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHE E 0 0
+	FrameIndex WFHE F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHE G 0 0
+	FrameIndex WFHE H 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanfront_ghost.md3"
+	SurfaceSkin 0 0 "part_titanfront_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHE I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanstock.md3"
+	SurfaceSkin 0 0 "part_titanstock_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHH D 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHH E 0 0
+	FrameIndex WFHH F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHH G 0 0
+	FrameIndex WFHH H 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titanstock_ghost.md3"
+	SurfaceSkin 0 0 "part_titanstock_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHH I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansight.md3"
+	SurfaceSkin 0 0 "part_titansight_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHK D 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHK E 0 0
+	FrameIndex WFHK F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHK G 0 0
+	FrameIndex WFHK H 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansight_ghost.md3"
+	SurfaceSkin 0 0 "part_titansight_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHK I 0 0
+}
+
+
+
+
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansightdot.md3"
+	SurfaceSkin 0 0 "part_titansightdot_glow.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHM D 0 0
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansightdot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHM E 0 0
+	FrameIndex WFHM F 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansightdot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHM G 0 0
+	FrameIndex WFHM H 0 1
+}
+
+Model WOSF_Titan
+{
+	Path "models/wosf"
+	Model 0 "part_titansightdot_ghost.md3"
+	SurfaceSkin 0 0 "part_titansightdot_ghost.jpg"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex WFHM I 0 0
+}
