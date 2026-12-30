@@ -262,14 +262,14 @@ extend class WOSF_Game
 		}
 		switch (stuff)
 		{
-		case METAL: case PIPE:
+		case METAL: case PIPE: case TECH:                       // (tech walls are steel plate: MAP01 is full of them)
 			Sparks(at, away, int(Rnd(16, 32) * k), 0.9, 9, HOT, 1.1);
 			if (lots) Puff(KB, at + n * 2, n, 12 * Rnd(0.7, 1.4), 1.5, 3, 0.9, LIT | ADD);
 			Dust(at, n, 1, 6, 0x807C78, 0.3);
 			if (stuff == PIPE && lots) for (int i = 0; i < 5; i++) Puff(D1, at, n * Rnd(1.5, 3.5) + Any() * 0.3, 4, 0.5, 36, 0.4, MOVIE, 0xE8EEF2, (0, 0, 0.05), 0);     // it was holding steam
 			Hear(e, "hit/metal");
 			break;
-		case TECH: case SCREEN: case LAMP:
+		case SCREEN: case LAMP:
 			Sparks(at, away, int(Rnd(14, 26) * k), 1.1, 7, random[FX](0, 1) ? BLUE : GOLD);
 			Arcs(at + n * 3, lots ? 3 : 1, 11, 0xFFFFFF, 3);
 			if (stuff != TECH) Chips(GS, at, n, int(9 * k), 4, 1.6, 0xD0E4F0);
